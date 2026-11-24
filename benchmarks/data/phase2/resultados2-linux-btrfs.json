@@ -1,0 +1,345 @@
+{
+ "meta": {
+  "etiqueta": "linux-btrfs",
+  "carpeta": "/mnt/btrfs/bench2-fs",
+  "fs": "btrfs",
+  "so": "Linux-6.8.0-149-generic-x86_64-with-glibc2.39",
+  "cpus": 4,
+  "git": "git version 2.43.0",
+  "node": "v26.13.1",
+  "rg": "ripgrep 14.1.0",
+  "fecha": "2026-11-24 00:18:07"
+ },
+ "proyectos": {
+  "create-t3-app": {
+   "gestor": "pnpm@10.8.0",
+   "rondas": [
+    {
+     "git_clone": 0.5425258320001376,
+     "gestor": "pnpm@10.8.0",
+     "install_frio": 11.12248886200041,
+     "archivos_repo_mas_deps": 48531,
+     "git_status": 0.007838803000140615,
+     "rg_todo": 1.1313623549999647,
+     "rg_gitignore": 0.009132357999988017,
+     "borrar_deps": 2.2786506359998384,
+     "install_tibio": 3.5099934989998474,
+     "worktree_x5": 0.30445869400000447,
+     "borrar_todo": 2.2703395570001703
+    },
+    {
+     "git_clone": 0.5330998879999242,
+     "gestor": "pnpm@10.8.0",
+     "install_frio": 11.662655688000086,
+     "archivos_repo_mas_deps": 48531,
+     "git_status": 0.019442533000074036,
+     "rg_todo": 1.714197342999796,
+     "rg_gitignore": 0.010495285000160948,
+     "borrar_deps": 2.1950945290000163,
+     "install_tibio": 3.716223594999974,
+     "worktree_x5": 0.28298067200012156,
+     "borrar_todo": 2.271820528000262
+    },
+    {
+     "git_clone": 0.5856894170001397,
+     "gestor": "pnpm@10.8.0",
+     "install_frio": 11.24081016900027,
+     "archivos_repo_mas_deps": 48533,
+     "git_status": 0.021182249000048614,
+     "rg_todo": 1.1219500409997636,
+     "rg_gitignore": 0.009390959999564075,
+     "borrar_deps": 2.203457821000029,
+     "install_tibio": 3.5993405119997988,
+     "worktree_x5": 0.2830413410001711,
+     "borrar_todo": 2.0720687059997545
+    }
+   ],
+   "mediana": {
+    "git_clone": 0.5425258320001376,
+    "install_frio": 11.24081016900027,
+    "git_status": 0.019442533000074036,
+    "rg_todo": 1.1313623549999647,
+    "rg_gitignore": 0.009390959999564075,
+    "borrar_deps": 2.203457821000029,
+    "install_tibio": 3.5993405119997988,
+    "worktree_x5": 0.2830413410001711,
+    "borrar_todo": 2.2703395570001703
+   }
+  },
+  "t3code": {
+   "gestor": "pnpm@12.14.0",
+   "rondas": [
+    {
+     "git_clone": 29.279472382999757,
+     "gestor": "pnpm@12.14.0",
+     "install_frio": 29.975689798000076,
+     "archivos_repo_mas_deps": 227747,
+     "git_status": 1.8124357970000347,
+     "rg_todo": 8.87194413799989,
+     "rg_gitignore": 0.07726070300032006,
+     "borrar_deps": 5.360277064999991,
+     "install_tibio": 8.651641590000054,
+     "worktree_x5": 20.69812616399986,
+     "borrar_todo": 17.07953670699999
+    },
+    {
+     "git_clone": 30.111457770000015,
+     "gestor": "pnpm@12.14.0",
+     "install_frio": 27.345160420999946,
+     "archivos_repo_mas_deps": 227747,
+     "git_status": 2.19053329999997,
+     "rg_todo": 6.6452729480001835,
+     "rg_gitignore": 0.08177606200024456,
+     "borrar_deps": 5.436241654999776,
+     "install_tibio": 8.053194617999907,
+     "worktree_x5": 20.133620444999906,
+     "borrar_todo": 16.4779590119997
+    },
+    {
+     "git_clone": 29.23419704700018,
+     "gestor": "pnpm@12.14.0",
+     "install_frio": 27.616169865999836,
+     "archivos_repo_mas_deps": 227747,
+     "git_status": 0.8098141999998916,
+     "rg_todo": 6.827705467999749,
+     "rg_gitignore": 0.15133324699991135,
+     "borrar_deps": 5.539691398999821,
+     "install_tibio": 8.155770314000165,
+     "worktree_x5": 20.25993652699981,
+     "borrar_todo": 14.602891245000137
+    }
+   ],
+   "mediana": {
+    "git_clone": 29.279472382999757,
+    "install_frio": 27.616169865999836,
+    "git_status": 1.8124357970000347,
+    "rg_todo": 6.827705467999749,
+    "rg_gitignore": 0.08177606200024456,
+    "borrar_deps": 5.436241654999776,
+    "install_tibio": 8.155770314000165,
+    "worktree_x5": 20.25993652699981,
+    "borrar_todo": 16.4779590119997
+   }
+  },
+  "project-a": {
+   "gestor": "pnpm@11.5.1",
+   "rondas": [
+    {
+     "git_clone": 4.685201624000001,
+     "gestor": "pnpm@11.5.1",
+     "install_frio": 10.95458571800009,
+     "archivos_repo_mas_deps": 77130,
+     "git_status": 0.012353661999895849,
+     "rg_todo": 1.6553413420001561,
+     "rg_gitignore": 0.008576136000101542,
+     "borrar_deps": 3.43735500899993,
+     "install_tibio": 4.77721559199972,
+     "worktree_x5": 0.1985790530002305,
+     "borrar_todo": 3.765069732000029
+    },
+    {
+     "git_clone": 4.770351999000013,
+     "gestor": "pnpm@11.5.1",
+     "install_frio": 10.91450831200018,
+     "archivos_repo_mas_deps": 77130,
+     "git_status": 0.011635208999905444,
+     "rg_todo": 1.4651601100003973,
+     "rg_gitignore": 0.009239169000011316,
+     "borrar_deps": 3.5420069289998537,
+     "install_tibio": 4.823412976999862,
+     "worktree_x5": 0.14632593599981192,
+     "borrar_todo": 3.219695193000007
+    },
+    {
+     "git_clone": 4.360531567999715,
+     "gestor": "pnpm@11.5.1",
+     "install_frio": 10.70835945500039,
+     "archivos_repo_mas_deps": 77130,
+     "git_status": 0.010752675000276213,
+     "rg_todo": 1.381819059999998,
+     "rg_gitignore": 0.008951018000061595,
+     "borrar_deps": 3.6818085360000623,
+     "install_tibio": 5.454550960999768,
+     "worktree_x5": 0.14240297800006374,
+     "borrar_todo": 3.454190932000074
+    }
+   ],
+   "mediana": {
+    "git_clone": 4.685201624000001,
+    "install_frio": 10.91450831200018,
+    "git_status": 0.011635208999905444,
+    "rg_todo": 1.4651601100003973,
+    "rg_gitignore": 0.008951018000061595,
+    "borrar_deps": 3.5420069289998537,
+    "install_tibio": 4.823412976999862,
+    "worktree_x5": 0.14632593599981192,
+    "borrar_todo": 3.454190932000074
+   }
+  },
+  "project-b": {
+   "gestor": "pnpm@11.18.0",
+   "rondas": [
+    {
+     "git_clone": 0.7806125340002836,
+     "gestor": "pnpm@11.18.0",
+     "install_frio": 10.447875778999787,
+     "archivos_repo_mas_deps": 63541,
+     "git_status": 0.12240984600020965,
+     "rg_todo": 1.197846946000027,
+     "rg_gitignore": 0.014022508999914862,
+     "borrar_deps": 2.4594156180000937,
+     "install_tibio": 4.2757578179998745,
+     "worktree_x5": 0.46995165099997394,
+     "borrar_todo": 2.399372335999942
+    },
+    {
+     "git_clone": 0.6670160129997385,
+     "gestor": "pnpm@11.18.0",
+     "install_frio": 10.390742489000331,
+     "archivos_repo_mas_deps": 63541,
+     "git_status": 0.1073299429999679,
+     "rg_todo": 1.0563890100002027,
+     "rg_gitignore": 0.009483999999702064,
+     "borrar_deps": 2.5628413790000195,
+     "install_tibio": 4.236468304999562,
+     "worktree_x5": 0.47311472199999116,
+     "borrar_todo": 2.4509760959999767
+    },
+    {
+     "git_clone": 0.6798069359997498,
+     "gestor": "pnpm@11.18.0",
+     "install_frio": 10.639748923000298,
+     "archivos_repo_mas_deps": 63541,
+     "git_status": 0.1726091720001932,
+     "rg_todo": 1.055066633000024,
+     "rg_gitignore": 0.010648824000327295,
+     "borrar_deps": 2.456480964000093,
+     "install_tibio": 4.680898720999721,
+     "worktree_x5": 0.4995656409996627,
+     "borrar_todo": 2.486561667999922
+    }
+   ],
+   "mediana": {
+    "git_clone": 0.6798069359997498,
+    "install_frio": 10.447875778999787,
+    "git_status": 0.12240984600020965,
+    "rg_todo": 1.0563890100002027,
+    "rg_gitignore": 0.010648824000327295,
+    "borrar_deps": 2.4594156180000937,
+    "install_tibio": 4.2757578179998745,
+    "worktree_x5": 0.47311472199999116,
+    "borrar_todo": 2.4509760959999767
+   }
+  },
+  "project-c": {
+   "gestor": "npm@11.4.2",
+   "rondas": [
+    {
+     "git_clone": 1.0688558990000274,
+     "gestor": "npm@11.4.2",
+     "install_frio": 24.107540181999866,
+     "archivos_repo_mas_deps": 90587,
+     "git_status": 0.1744231289999334,
+     "rg_todo": 1.23369690599975,
+     "rg_gitignore": 0.013362134999624686,
+     "borrar_deps": 3.840228360999845,
+     "install_tibio": 19.083076742999765,
+     "worktree_x5": 0.8244428090001747,
+     "borrar_todo": 4.345924778000153
+    },
+    {
+     "git_clone": 1.3990288349996263,
+     "gestor": "npm@11.4.2",
+     "install_frio": 22.618953520000105,
+     "archivos_repo_mas_deps": 90587,
+     "git_status": 0.11109300699990854,
+     "rg_todo": 0.6856851740003549,
+     "rg_gitignore": 0.010221293000086007,
+     "borrar_deps": 3.794793158000175,
+     "install_tibio": 20.721507234,
+     "worktree_x5": 0.8009662980002759,
+     "borrar_todo": 4.412830317000044
+    },
+    {
+     "git_clone": 1.1285086950001642,
+     "gestor": "npm@11.4.2",
+     "install_frio": 24.415001457000017,
+     "archivos_repo_mas_deps": 90587,
+     "git_status": 0.1301086859998577,
+     "rg_todo": 0.728623209000034,
+     "rg_gitignore": 0.011138254999877972,
+     "borrar_deps": 4.157400025999777,
+     "install_tibio": 18.995882241000345,
+     "worktree_x5": 0.8628590700000132,
+     "borrar_todo": 4.988126648000161
+    }
+   ],
+   "mediana": {
+    "git_clone": 1.1285086950001642,
+    "install_frio": 24.107540181999866,
+    "git_status": 0.1301086859998577,
+    "rg_todo": 0.728623209000034,
+    "rg_gitignore": 0.011138254999877972,
+    "borrar_deps": 3.840228360999845,
+    "install_tibio": 19.083076742999765,
+    "worktree_x5": 0.8244428090001747,
+    "borrar_todo": 4.412830317000044
+   }
+  },
+  "project-d": {
+   "gestor": "npm",
+   "rondas": [
+    {
+     "git_clone": 5.662356718999945,
+     "gestor": "npm",
+     "install_frio": 5.001470498999879,
+     "archivos_repo_mas_deps": 15545,
+     "git_status": 0.36958066899978803,
+     "rg_todo": 0.12684906300000875,
+     "rg_gitignore": 0.00946694899994327,
+     "borrar_deps": 0.7091041060002681,
+     "install_tibio": 3.30485058100021,
+     "worktree_x5": 4.203098982000029,
+     "borrar_todo": 1.298064747999888
+    },
+    {
+     "git_clone": 5.46477799000013,
+     "gestor": "npm",
+     "install_frio": 4.69232446299975,
+     "archivos_repo_mas_deps": 15545,
+     "git_status": 1.0306981670000823,
+     "rg_todo": 0.12043852499982677,
+     "rg_gitignore": 0.009133887999723811,
+     "borrar_deps": 0.6185882929999025,
+     "install_tibio": 3.4193886680000105,
+     "worktree_x5": 4.10500154500005,
+     "borrar_todo": 1.2303153880002355
+    },
+    {
+     "git_clone": 5.490039076999892,
+     "gestor": "npm",
+     "install_frio": 4.704926488000183,
+     "archivos_repo_mas_deps": 15545,
+     "git_status": 1.0564302709999538,
+     "rg_todo": 0.13248780300000362,
+     "rg_gitignore": 0.009296017999986361,
+     "borrar_deps": 0.6301726000001509,
+     "install_tibio": 3.4288304830001834,
+     "worktree_x5": 4.2569545249998555,
+     "borrar_todo": 1.3791991480002253
+    }
+   ],
+   "mediana": {
+    "git_clone": 5.490039076999892,
+    "install_frio": 4.704926488000183,
+    "git_status": 1.0306981670000823,
+    "rg_todo": 0.12684906300000875,
+    "rg_gitignore": 0.009296017999986361,
+    "borrar_deps": 0.6301726000001509,
+    "install_tibio": 3.4193886680000105,
+    "worktree_x5": 4.203098982000029,
+    "borrar_todo": 1.298064747999888
+   }
+  }
+ }
+}

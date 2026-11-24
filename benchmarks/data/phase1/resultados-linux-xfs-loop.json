@@ -1,0 +1,76 @@
+{
+  "meta": {
+    "etiqueta": "linux-xfs-loop",
+    "carpeta": "/mnt/xfs/bench-fs",
+    "fs": "xfs",
+    "so": "Linux-6.8.0-149-generic-x86_64-with-glibc2.39",
+    "cpu": "x86_64",
+    "cpus": 4,
+    "python": "3.12.3",
+    "git": "git version 2.43.0",
+    "node": "v22.23.5",
+    "pnpm": "9.15.9",
+    "rg": "ripgrep 14.1.0",
+    "fecha": "2026-11-23 23:24:16"
+  },
+  "mediana": {
+    "git_clone": 0.8742217670001082,
+    "pnpm_install_frio": 11.970217611999942,
+    "git_status": 0.020329840999920634,
+    "rg_buscar": 0.9949038889999429,
+    "rg_buscar_respetando_gitignore": 0.009399891999919419,
+    "borrar_node_modules": 2.274894525000036,
+    "pnpm_install_tibio": 4.036680140000044,
+    "git_worktree_add_x5": 0.266822067000021,
+    "micro_crear_10k": 0.5447613620000311,
+    "micro_stat_10k": 0.04212373899997601,
+    "micro_borrar_10k": 0.20023256499996478
+  },
+  "rondas": [
+    {
+      "git_clone": 0.8355942449999247,
+      "sha": "4709861f7e67a15564c0460c13e7b4b6cfcae40d",
+      "pnpm_install_frio": 13.703682128999958,
+      "contar_archivos_node_modules": 47942,
+      "git_status": 0.02143274599995948,
+      "rg_buscar": 1.3264647160000322,
+      "rg_buscar_respetando_gitignore": 0.009399891999919419,
+      "borrar_node_modules": 2.274894525000036,
+      "pnpm_install_tibio": 3.9637990580000633,
+      "git_worktree_add_x5": 0.27454452399990714,
+      "micro_crear_10k": 0.5447613620000311,
+      "micro_stat_10k": 0.05266595899990989,
+      "micro_borrar_10k": 0.20954063800002132
+    },
+    {
+      "git_clone": 0.8742217670001082,
+      "sha": "4709861f7e67a15564c0460c13e7b4b6cfcae40d",
+      "pnpm_install_frio": 11.970217611999942,
+      "contar_archivos_node_modules": 47944,
+      "git_status": 0.020329840999920634,
+      "rg_buscar": 0.9949038889999429,
+      "rg_buscar_respetando_gitignore": 0.009017932000006113,
+      "borrar_node_modules": 2.806471203000001,
+      "pnpm_install_tibio": 4.596569029999955,
+      "git_worktree_add_x5": 0.2566835659999924,
+      "micro_crear_10k": 0.5042544149999912,
+      "micro_stat_10k": 0.04175001600003725,
+      "micro_borrar_10k": 0.20023256499996478
+    },
+    {
+      "git_clone": 0.9870410139999422,
+      "sha": "4709861f7e67a15564c0460c13e7b4b6cfcae40d",
+      "pnpm_install_frio": 11.850108947999956,
+      "contar_archivos_node_modules": 47942,
+      "git_status": 0.019412244000022838,
+      "rg_buscar": 0.9284349419999671,
+      "rg_buscar_respetando_gitignore": 0.01009672899999714,
+      "borrar_node_modules": 2.113142584000002,
+      "pnpm_install_tibio": 4.036680140000044,
+      "git_worktree_add_x5": 0.266822067000021,
+      "micro_crear_10k": 0.584686826000052,
+      "micro_stat_10k": 0.04212373899997601,
+      "micro_borrar_10k": 0.19641605799995432
+    }
+  ]
+}

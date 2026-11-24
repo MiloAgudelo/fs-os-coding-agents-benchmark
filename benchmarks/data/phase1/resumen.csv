@@ -1,0 +1,5 @@
+configuracion,so,fs,git_clone,pnpm_install_frio,pnpm_install_tibio,borrar_node_modules,git_worktree_add_x5,git_status,rg_buscar,rg_buscar_respetando_gitignore,micro_crear_10k,micro_stat_10k,micro_borrar_10k
+linux-ext4-nativo,Linux-6.8.0-149-generic-x86_64-with-glibc2.39,ext4,0.8286,7.8532,2.9686,0.8225,0.3025,0.0200,0.2130,0.0096,0.4932,0.0506,0.2050
+linux-ext4-loop,Linux-6.8.0-149-generic-x86_64-with-glibc2.39,ext4,0.9541,7.7583,2.8252,0.8193,0.2567,0.0240,0.2131,0.0086,0.4197,0.0459,0.2156
+linux-xfs-loop,Linux-6.8.0-149-generic-x86_64-with-glibc2.39,xfs,0.8742,11.9702,4.0367,2.2749,0.2668,0.0203,0.9949,0.0094,0.5448,0.0421,0.2002
+linux-btrfs-loop,Linux-6.8.0-149-generic-x86_64-with-glibc2.39,btrfs,1.1349,11.5357,4.2069,2.2583,0.3111,0.0213,0.8786,0.0088,0.5627,0.0502,0.3380

@@ -1,0 +1,59 @@
+{
+ "meta": {
+  "etiqueta": "win11-portatil-D-refs",
+  "carpeta": "D:\\tmp\\bench2-fs",
+  "fs": "ReFS",
+  "so": "Windows-11-10.0.26300-SP0",
+  "cpus": 16,
+  "git": "git version 2.55.0.windows.3",
+  "node": "v26.13.1",
+  "rg": "ripgrep 16.0.0 (rev 669cb4c755)",
+  "fecha": "2026-11-23 19:33:21"
+ },
+ "proyectos": {
+  "create-t3-app": {
+   "gestor": "pnpm@10.8.0",
+   "rondas": [
+    {
+     "git_clone": 2.7110862000045017,
+     "gestor": "pnpm@10.8.0",
+     "install_frio": 46.21979719999945,
+     "archivos_repo_mas_deps": 49041,
+     "archivos_vistos_por_rg": 49041,
+     "git_status": 0.09509389999584528,
+     "rg_todo": 28.078509899998608,
+     "rg_gitignore": 0.06079640000098152,
+     "borrar_deps": 39.110954499999934,
+     "install_tibio": 16.199563299996953,
+     "worktree_x5": 1.5433319000003394,
+     "borrar_todo": 50.611917000001995
+    },
+    {
+     "git_clone": 3.1397890000007465,
+     "gestor": "pnpm@10.8.0",
+     "install_frio": 89.5458890000009,
+     "archivos_repo_mas_deps": 49047,
+     "archivos_vistos_por_rg": 49047,
+     "git_status": 0.14623939999728464,
+     "rg_todo": 16.90345420000085,
+     "rg_gitignore": 0.03182550000201445,
+     "borrar_deps": 62.880396000000474,
+     "install_tibio": 7.556479399994714,
+     "worktree_x5": 1.568211000005249,
+     "borrar_todo": 12.11631540000235
+    }
+   ],
+   "mediana": {
+    "git_clone": 2.925437600002624,
+    "install_frio": 67.88284310000017,
+    "git_status": 0.12066664999656496,
+    "rg_todo": 22.49098204999973,
+    "rg_gitignore": 0.046310950001497986,
+    "borrar_deps": 50.995675250000204,
+    "install_tibio": 11.878021349995834,
+    "worktree_x5": 1.5557714500027942,
+    "borrar_todo": 31.364116200002172
+   }
+  }
+ }
+}
