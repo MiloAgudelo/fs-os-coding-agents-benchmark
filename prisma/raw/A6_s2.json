@@ -1,0 +1,182 @@
+[
+ {
+  "title": "File System Aging",
+  "year": 2024,
+  "doi": "10.48550/arXiv.2401.08858",
+  "arxiv": "2401.08858",
+  "venue": "arXiv.org",
+  "cites": 1,
+  "abstract": "File systems must allocate space for files without knowing what will be added or removed in the future. Over the life of a file system, this may cause suboptimal file placement decisions that eventually lead to slower performance, or aging. Conventional wisdom suggests that file system aging is a solved problem in the common case; heuristics to avoid aging, such as colocating related files and data blocks, are effective until a storage device fills up, at which point space pressure exacerbates fragmentation-based aging. However, this article describes both realistic and synthetic workloads that can cause these heuristics to fail, inducing large performance declines due to aging, even when the storage device is nearly empty. We argue that these slowdowns are caused by poor layout. We demonstrate a correlation between the read performance of a directory scan and the locality within a file system's access patterns, using a dynamic layout score. We complement these results with microbenchmarks that show that space pressure can cause a substantial amount of inter-file and intra-file fragmentation. However, our results suggest that the effect of free-space fragmentation on read performance is best described as accelerating the file system aging process. The effect on write performance is non-existent in some cases, and, in most cases, an order of magnitude smaller than the read degradation from fragmentation caused by normal usage. In short, many file systems are exquisitely prone to read aging after a variety of write patterns. We show, however, that aging is not inevitable. BetrFS, a file system based on write-optimized dictionaries, exhibits almost no aging in our experiments. We present a framework for understanding and predicting aging, and identify the key features of BetrFS that avoid aging."
+ },
+ {
+  "title": "Geriatrix: Aging what you see and what you don't see. A file system aging approach for modern storage systems",
+  "year": 2018,
+  "doi": null,
+  "arxiv": null,
+  "venue": "USENIX Annual Technical Conference",
+  "cites": 42,
+  "abstract": null
+ },
+ {
+  "title": "WineFS: a hugepage-aware file system for persistent memory that ages gracefully",
+  "year": 2021,
+  "doi": "10.1145/3477132.3483567",
+  "arxiv": null,
+  "venue": "Symposium on Operating Systems Principles",
+  "cites": 63,
+  "abstract": "Modern persistent-memory (PM) file systems perform well in benchmark settings, when the file system is freshly created and empty. But after being aged by usage, as will be the normal mode in practice, their memory-mapped performance degrades significantly. This paper shows that the cause is their inability to use 2MB hugepages to map files when aged, having to use 4KB pages instead and suffering many extra page faults and TLB misses as a result. We introduce WineFS, a novel hugepage-aware PM file system that largely eliminates this effect. WineFS combines a new alignment-aware allocator with fragmentation-avoiding approaches to consistency and concurrency to preserve the ability to use hugepages. Experiments show that WineFS resists the effects of aging and outperforms state-of-the-art PM file systems in both aged and un-aged settings. For example, in an aged setup, the LMDB memory-mapped database obtains 2x higher write throughput on WineFS compared to NOVA, and 70% higher throughput compared to ext4-DAX. When reading a memory-mapped persistent radix tree, WineFS results in 56% lower median latency than NOVA."
+ },
+ {
+  "title": "Filesystem Aging: It's more Usage than Fullness",
+  "year": 2019,
+  "doi": null,
+  "arxiv": null,
+  "venue": "USENIX Workshop on Hot Topics in Storage and File Systems",
+  "cites": 25,
+  "abstract": null
+ },
+ {
+  "title": "Performance-Baseline Estimation of File System Operations for Linux-Based Edge Devices",
+  "year": 2024,
+  "doi": "10.1109/TII.2024.3363090",
+  "arxiv": null,
+  "venue": "IEEE Transactions on Industrial Informatics",
+  "cites": 4,
+  "abstract": "This article proposes an approach to estimate performance baseline of file system operations for selection of optimal file system and precise optimization of file system operations for Linux-based edge devices in Industry 4.0. To demonstrate this approach, we discuss the design and implementation of an ideal-but-hypothetical file system, namely, ufs. We evaluate the performance of ufs to set the optimal lower bound on the cost of file system operations. We then evaluate and compare the performance of Linux extended file systems with the estimated baseline set by ufs to identify the file system that closely approximates ufs. Our findings suggest that graceful aging, warm caches, and readahead significantly help extended file systems approximate the estimated baseline while ext4 file system closely approximates baseline performance even during aging."
+ },
+ {
+  "title": "FragTracer: Real-Time Fragmentation Monitoring Tool for F2FS File System",
+  "year": 2023,
+  "doi": "10.3390/s23094488",
+  "arxiv": null,
+  "venue": "Italian National Conference on Sensors",
+  "cites": 1,
+  "abstract": "Emerging hardware devices (e.g., NVMe SSD, RISC-V, etc.) open new opportunities for improving the overall performance of computer systems. In addition, the applications try to fully utilize hardware resources to keep up with those improvements. However, these trends can cause significant file system overheads (i.e., fragmentation issues). In this paper, we first study the reason for the fragmentation issues on an F2FS file system and present a new tool, called FragTracer, which helps to analyze the ratio of fragmentation in real-time. For user-friendly usage, we designed FragTracer with three main modules, monitoring, pre-processing, and visualization, which automatically runs without any user intervention. We also optimized FragTracer in terms of performance to hide its overhead in tracking and analyzing fragmentation issues on-the-fly. We evaluated FragTracer with three real-world databases on the F2FS file system, so as to study the fragmentation characteristics caused by databases, and we compared the overhead of FragTracer. Our evaluation results clearly show that the overhead of FragTracer is negligible when running on commodity computing environments."
+ },
+ {
+  "title": "ENHANCING FILE TRANSFER SECURITY AND EFFICIENCY THROUGH COMPRESSION, FRAGMENTATION AND REASSEMBLING TECHNIQUES",
+  "year": 2024,
+  "doi": "10.5120/ijca2024923973",
+  "arxiv": null,
+  "venue": "International Journal of Computer Applications",
+  "cites": 0,
+  "abstract": "The transfer of digital files faces significant challenges, including security vulnerabilities, interruptions during transmission, and variable transfer speeds.This research investigates a robust mechanism to enhance file security during transmission, minimize completion times, and ensure the swift transfer of data in unreliable service environments.The proposed approach involves the encryption and compression of file content, fragmentation of the compressed files, and reassembly, as well as decompression of the sub-files upon transmission.Additionally, this method leverages the secure transmission capabilities of the File Transfer Protocol (FTP) to protect sensitive information transmitted over the internet.A Java Enterprise Application was developed to implement this method, and seven different file formats, each with a size of 10MB, were tested to evaluate system performance.Key performance metrics recorded included the execution time for compression, fragmentation, reassembly, and decompression, the size of the compressed files, and the number of fragments postcompression.The results indicated that performance metrics varied depending on the file format, with optimal performance observed for text-based files.Consequently, the developed system is recommended for secure file sharing over the web, particularly for confidential or security-sensitive data files."
+ },
+ {
+  "title": "SMRTS: A Performance and Cost-Effectiveness Optimized SSD-SMR Tiered File System with Data Deduplication",
+  "year": 2023,
+  "doi": "10.1109/ICCD58817.2023.00050",
+  "arxiv": null,
+  "venue": "ICCD",
+  "cites": 11,
+  "abstract": "Storage tiering (e.g., SSD+HDD) is designed to achieve a better tradeoff between performance and cost-effectiveness for storage systems. With the development of Shingled Magnetic Recording (SMR) drives, replacing conventional HDD with a higher density of SMR drives in tiered storage can further improve cost-effectiveness. However, with data tracks overlapped in SMR drives, the \"non-sequential' writes in SMR drives cause explicit performance penalties, which is the most challenging issue of using SMR drives in storage tiering.In this paper, we present SMRTS, a file system for SSD-SMR tiered storage with data deduplication. First, SMRTS deduplicates the files being migrated from SSD to SMR to solve the non-sequential write issue of SMR drives and further optimize the space utilization. Second, to address the performance overhead caused by deduplication, we propose file recipe reuse and refresh, hints-based container allocations, and fast container validation to address the penalties caused by data fragmentations. We conduct experimental evaluations of SMRTS using both benchmarks and real-world workloads. The evaluation results show that compared with a compatible file system on SSD+HDD tiered storage, SMRTS achieves a similar performance but provides a much larger space (at least 1.25X). The proposed optimizations improve migration performance up to 17X."
+ },
+ {
+  "title": "Smart-UFS: An Adaptive Machine Learning-Augmented EXT2 File System Simulator for Workload-Specific Optimization",
+  "year": 2026,
+  "doi": "10.1109/ICTMIM68190.2026.11506976",
+  "arxiv": null,
+  "venue": "International Conference Trends Material Science and Inventive Materials",
+  "cites": 0,
+  "abstract": "As data storage scales toward zettabyte capacities, efficient block allocation becomes critical for system performance. Traditional static methods—Contiguous, Linked, and Indexed-fail to adapt to dynamic workloads, resulting in fragmentation and increased seek latency. This paper presents Smart-UFS, a user-space EXT2-inspired file system simulator enhanced with a machine learning advisory layer. By modeling allocation as a real-time classification problem, a Random Forest model analyzes eight disk-state features to recommend optimal strategies, achieving 87.9% prediction accuracy. Experimental results demonstrate a 64.4% reduction in external fragmentation with an average inference overhead of 23.5 ms per operation. Smart-UFS enables controlled comparison of allocation strategies while providing quantitative insights into disk utilization, seek behavior, and workload adaptation. The system serves as both a research prototype and an educational platform for adaptive, intelligent file system design."
+ },
+ {
+  "title": "A High-Performance Distributed File System for Mass Data",
+  "year": 2020,
+  "doi": "10.1109/ICCC51575.2020.9344887",
+  "arxiv": null,
+  "venue": "2020 IEEE 6th International Conference on Computer and Communications (ICCC)",
+  "cites": 0,
+  "abstract": "With the rapid development of the mobile Internet and cloud computing, storage sub system's pressure increasing fast as the critical process needs more powerful engines. The paper realizes a high-performance distributed file system based on raft protocol. Our file system guarantees the reliability of data through replication. Write-Ahead Logging (WAL) and raft consensus algorithm provide atomicity, durability and file distribution. In order to solve the problem of data fragmentation in distributed systems, we design an automatic fragmentation and load balancing mechanism based on consistent hashing. Each file goes through the raft state machine so that a few machines crash without I/O error. We also implement the FUSE interface for the users to mount and work on files. Performance measurements under some typical workloads show that our file system has excellent I/O performance."
+ },
+ {
+  "title": "A Performance Study of Lustre File System Checker: Bottlenecks and Potentials",
+  "year": 2019,
+  "doi": "10.1109/MSST.2019.00-20",
+  "arxiv": null,
+  "venue": "IEEE Conference on Mass Storage Systems and Technologies",
+  "cites": 10,
+  "abstract": "Lustre, as one of the most popular parallel file systems in high-performance computing (HPC), provides POSIX interface and maintains a large set of POSIX-related metadata, which could be corrupted due to hardware failures, software bugs, configuration errors, etc. The Lustre file system checker (LFSCK) is the remedy tool to detect metadata inconsistencies and to restore a corrupted Lustre to a valid state, hence is critical for reliable HPC. Unfortunately, in practice, LFSCK runs slow in large deployment, making system administrators reluctant to use it as a routine maintenance tool. Consequently, cascading errors may lead to unrecoverable failures, resulting in significant downtime or even data loss. Given the fact that HPC is rapidly marching to Exascale and much larger Lustre file systems are being deployed, it is critical to understand the performance of LFSCK. In this paper, we study the performance of LFSCK to identify its bottlenecks and analyze its performance potentials. Specifically, we design an aging method based on real-world HPC workloads to age Lustre to representative states, and then systematically evaluate and analyze how LFSCK runs on such an aged Lustre via monitoring the utilization of various resources. From our experiments, we find out that the design and implementation of LFSCK is sub-optimal. It consists of scalability bottleneck on the metadata server (MDS), relatively high fan-out ratio in network utilization, and unnecessary blocking among internal components. Based on these observations, we discussed potential optimization and present some preliminary results."
+ },
+ {
+  "title": "Fragmentation-Less FAT-compatible File System for Internet of Things",
+  "year": 2018,
+  "doi": "10.1145/3164541.3164554",
+  "arxiv": null,
+  "venue": "International Conference on Ubiquitous Information Management and Communication",
+  "cites": 1,
+  "abstract": null
+ },
+ {
+  "title": "CacheTrimmer: Adaptive Cache File Trimming for Optimized Performance and Lifetime on Mobile Devices",
+  "year": 2024,
+  "doi": "10.1109/ICCD63220.2024.00093",
+  "arxiv": null,
+  "venue": "ICCD",
+  "cites": 0,
+  "abstract": "Mobile devices always cache numerous files during application runtime, which can be trimmed to improve the user experience. However, existing cache file trimming methods are unaware of the cleaning cost within the file system and storage devices, which degrades the system performance and storage lifetime, resulting in low benefits of trimming cache files. Motivated by this, an adaptive cache file trimming (CacheTrimmer) scheme is proposed to trim cache files for performance and lifetime improvement. The basic idea is to determine the trimming timing based on the cleaning cost of the file system and storage device, maximizing the benefit of trimming cache files. Specifically, CacheTrimmer includes two components: First, a cleaning cost-aware trimming method is proposed to trim cache files by recording the index information of cache files in a list and determining the timing and size of file trimming. Second, to avoid trimming-induced intra-segment fragmentation and improve trimming efficiency, a log-structured cache scheme is further proposed to maintain the cache files in separate segments. We prototype CacheTrimmer with a real mobile platform. Experimental results under real workloads show that CacheTrimmer achieves encourage performance and lifetime improvement compared to the state-of-the-art."
+ },
+ {
+  "title": "Recovery of Deleted Files in the NTFS File System using Python and PyTSK3",
+  "year": 2024,
+  "doi": "10.1109/ICICNIS64247.2024.10823366",
+  "arxiv": null,
+  "venue": "2024 International Conference on IoT Based Control Networks and Intelligent Systems (ICICNIS)",
+  "cites": 4,
+  "abstract": "Data loss due to accidental or malicious deletion of files poses significant challenges in digital data management and forensics. The ability to efficiently and reliably recover deleted files is crucial for maintaining data integrity, ensuring business continuity, and supporting investigative processes. This paper presents a comprehensive approach to recovering deleted files from NTFS (New Technology File System) using a Python-based tool developed with the PyTSK3 library. The proposed solution systematically traverses the NTFS architecture, specifically targeting the Master File Table (MFT) to identify and restore deleted files while ensuring data integrity and compatibility across various file types. The methodology incorporates robust error handling mechanisms to address issues such as data fragmentation and encrypted files, thereby enhancing the tool's reliability and effectiveness. Experimental evaluations were conducted using multiple NTFS disk images containing a variety of deleted files. The results demonstrate a high recovery success rate of approximately 95%, with the tool outperforming existing models in terms of speed and accuracy. Additionally, the tool's user-friendly interface minimizes the technical expertise required, making data recovery accessible to a broader audience. This research contributes to the field of digital forensics by providing a scalable and efficient solution for NTFS file recovery, with potential applications in data management, legal investigations, and cybersecurity. Future work will focus on expanding the tool's capabilities to support additional file systems and integrating advanced features such as machine learning-based file type classification to further enhance recovery performance."
+ },
+ {
+  "title": "Alleviating Deduplication-oriented Fragmentation of SSDs by Considering File Hotness and Popularity",
+  "year": 2023,
+  "doi": "10.1109/ISOCC59558.2023.10396578",
+  "arxiv": null,
+  "venue": "International SoC Design Conference",
+  "cites": 0,
+  "abstract": "Data deduplication is a highly efficient method for data storage, providing significant benefits in terms of storage utilization and cost reduction in large-scale storage systems. This research introduces a novel approach to dynamic chunk allocation in deduplication systems, aiming to minimize fragmentation and enhance read performance by leveraging supported SSD commands. The write strategy is intelligently determined based on the popularity of chunks within each die, optimizing overall system performance. Additionally, we introduce a read/write unit based on the plane level to harness the internal parallelism of SSDs. Through extensive simulations, our proposed design demonstrates an average performance improvement of 18.8%, highlighting our approach’s effectiveness and impact."
+ },
+ {
+  "title": "IFFS: An Interlaced Magnetic Recording Friendly File System",
+  "year": 2026,
+  "doi": "10.1109/TCAD.2025.3642739",
+  "arxiv": null,
+  "venue": "IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems",
+  "cites": 1,
+  "abstract": "Recently, the emerging interlaced magnetic recording (IMR) technology has substantially improved the areal density of disks by implementing an interlaced track layout. While this track layout enhances disk storage capacity, it impairs the flexibility of write positioning. To maintain stable write performance of IMR disks, operations such as read–modify–write (RMW) or garbage collection (GC) must be introduced, which inevitably incur extra I/Os. Especially in write-intensive workloads, the excessive additional I/Os exacerbate the write amplification effect, thereby severely degrading the overall performance of IMR disks. Although existing data management strategies strive to reduce extra I/Os via device drivers or system middleware, the semantic disparity between the disk and file system inherently limits these strategies to achieve the optimal performance. To address the aforementioned challenge, this article proposes IMR-friendly file system (IFFS), an innovative file system tailored for IMR disks. First, we propose a semantic-aware hotness identification algorithm based on online K-means, which redefines the data hotness metric by exploiting file system semantics to reduce the data migration induced by inaccurate data classification. Second, we introduce an I/O-overhead-minimized data placement strategy that adaptively selects between in-place and out-of-place writing modes based on data hotness metrics. Furthermore, this strategy employs a log-transition mechanism to dynamically adjust write positions, effectively mitigating I/O overhead caused by RMWs and scattered read requests. Finally, we implement a multifactor garbage collection mechanism (MFGC) that incorporates intrazone data hotness, data layout, fragmentation levels, and other contextual attributes to optimize file system data management efficiency, thereby enhancing the read performance on the IMR disk-based storage system performance. Experimental results show that IFFS achieves an average bandwidth improvement of $12.96\\times $ over EXT4, XFS, F2FS, and the state-of-the-art (SOTA) work in Fio evaluation. Under YCSB workloads, IFFS improves bandwidth by an average of 56.89% while reducing the latency by 34.46%."
+ },
+ {
+  "title": "Disk Optimization and Health Monitoring System Using Fragmentation and Defragmentation",
+  "year": 2026,
+  "doi": "10.1109/ICEI65890.2026.11447671",
+  "arxiv": null,
+  "venue": "2026 International Conference on Emerging Trends and Innovations in ICT (ICEI)",
+  "cites": 0,
+  "abstract": "Fragmentation is a significant cause of performance degradation in traditional Hard Disk Drives (HDDs) and older laptops that lack native SSD optimization or automated defragmentation features. Non-technical users often overlook regular disk maintenance, resulting in inefficiencies, longer access times, and reduced device lifespan. To address this, we developed a C++ based utility that integrates real-time fragmentation analysis, scheduled defragmentation, AES-256-GCM authenticated file encryption with PBKDF2 key derivation, and comprehensive disk health monitoring through a unified, menu-driven interface. The system features an intelligent heuristic-based optimization scheduler, SSD-aware storage optimization, and an automated maintenance system. Experimental results demonstrate the effectiveness of the system: fragmentation was reduced from 30 % to 0 %, free space blocks consolidated from $\\mathbf{2 0, 0 0 0} \\boldsymbol{+}$ to $\\mathbf{1 3, 4 6 5}$ and average free space size improved from 12.87 MB to 79.36 MB. Additionally, fragmented files decreased by 99.86% (from 9,195 to 13) folder-level fragmentation was eliminated, and overall storage efficiency and access speed improved significantly."
+ },
+ {
+  "title": "The Peculiarities of Deleted Files Recovery in FAT32 File System",
+  "year": 2023,
+  "doi": "10.1109/USBEREIT58508.2023.10158866",
+  "arxiv": null,
+  "venue": "2023 IEEE Ural-Siberian Conference on Biomedical Engineering, Radioelectronics and Information Technology (USBEREIT)",
+  "cites": 1,
+  "abstract": "The FAT 32 file system, despite its solid age, still, remains relevant and demanded by a large number of flash drives and other devices. First of all, it is caused by its simplicity and high-speed performance. At the same time, there is a number of problems revealed in the course of practical use of this file system, for example, it does not support files of 4 gigabytes in size and more. Besides, this file system has low fault tolerance and also there are essential difficulties at recovery of mistakenly or accidentally deleted files. First, it is caused by erasing of a chain of clusters in the file table during file deletion. That does not allow to discover which clusters and in what sequence the content of the deleted file was stored. Secondly, during file deletion in its file record two top bytes of the first cluster address are erased. That significantly complicates search of the first file cluster and the subsequent identification of its chain of clusters. For these problems' solution authors developed the algorithm of recovery of deleted files described earlier and received evaluation of efficient recovery of deleted files of different types by means of this algorithm."
+ },
+ {
+  "title": "An Application to Improve the Performance and Security in Cloud by File Division Technique",
+  "year": 2023,
+  "doi": "10.48175/ijarsct-13604",
+  "arxiv": null,
+  "venue": "International Journal of Advanced Research in Science, Communication and Technology",
+  "cites": 0,
+  "abstract": "Cloud computing has transformed the modern business landscape by providing scalable, flexible, and cost-effective solutions for data storage and processing. However, relying on external cloud providers to manage and protect sensitive data has raised significant security concerns, namely the risk of data breaches. To address these issues and optimize system performance concurrently, this research project introduces a novel approach that combines data fragmentation and replication in the cloud environment.\nData fragmentation involves breaking down large files into smaller fragments or pieces, each of which contains only a portion of the original data. The fragments are then dispersed across multiple cloud nodes to ensure that no single node stores an entire file. This fragmentation and replication strategy reduces the potential risk of data exposure during a security breach.\nData replication across multiple nodes improves system performance in addition to providing security benefits. Replicating data fragments facilitates more efficient data distribution and retrieval, thereby reducing response times and enhancing overall system performance.\nThis paper provides a comprehensive overview of the methodology employed in this approach, highlighting its fundamental concepts, potential benefits, and key security considerations, such as the importance of data isolation and encryption. By combining data fragmentation and replication, organizations can strengthen their cloud data security while improving system performance, providing a comprehensive answer to the challenges posed by cloud computing."
+ },
+ {
+  "title": "File fragmentation from the perspective of I/O control",
+  "year": 2022,
+  "doi": "10.1145/3538643.3539746",
+  "arxiv": null,
+  "venue": "USENIX Workshop on Hot Topics in Storage and File Systems",
+  "cites": 7,
+  "abstract": "File fragmentation has been widely studied for several decades due to its detrimental effects on I/O activities. However, most of the previous research focuses on its performance aspect in a single application. In this paper, we analyze the effect of fragmentation on I/O control in a consolidated system where multiple applications run simultaneously. Our evaluation demonstrates that all of the weight-based I/O control mechanisms supported by the Linux kernel fail to achieve fair I/O sharing for different reasons when they meet fragmentation. Also, we show that defragmentation can promptly antidote such failures by preventing request splitting and device-level resource conflicts."
+ }
+]

@@ -1,0 +1,222 @@
+[
+ {
+  "title": "Comparison of Javascript Package Managers",
+  "year": 2019,
+  "doi": null,
+  "arxiv": null,
+  "venue": "Theseus (Ammattikorkeakoulujen)",
+  "type": "dissertation",
+  "lang": "en",
+  "cites": 0,
+  "abstract": "Package managers have long been used in software development to manage third-party code libraries or as part of operating systems such as Linux to manage installed software. With the release of the first publicly available package manager for JavaScript, NPM in 2010, these tools have become a central part of modern JavaScript development. The objective of this thesis research was to compare and analyze the three most prominent package managers in use by JavaScript developers today and to observe the benefits, drawbacks and operating performance of each in an effort to determine if there is a clear favorite out of the three or if there are benefits to using each of them depending on certain circumstances. To conduct this research, a survey was conducted to gather data from developers on their opinions and experiences using the software. Secondly, I performed tests using each pack-age manager on different operating systems to measure the comparative performance. The conclusions drawn from this research was that while you may get better performance using one or the other depending on your hardware and operating system, I would recommend the usage of NPM as your main package manager because it currently has the strongest security features. I would not recommend using PNPM at this time as it lacks important security features to detect compromised packages. While some areas of pack-age managers could be improved (security, error message clarity) their use are nonetheless strongly recommended by the developers surveyed."
+ },
+ {
+  "title": "Modern JavaScript Frameworks and JavaScripts Future as a Full- Stack Programming Language",
+  "year": 2023,
+  "doi": "10.47363/jaicc/2023(2)144",
+  "arxiv": null,
+  "venue": "Journal of Artificial Intelligence & Cloud Computing",
+  "type": "article",
+  "lang": "en",
+  "cites": 24,
+  "abstract": "JavaScript, first conceptualized as a scripting language mostly used on the client side, has seen a notable transformation, emerging as a crucial programming language capable of operating on the whole software stack. This article explores the intricate trajectory of JavaScript, charting its evolution from its birth to its present-day significance. In this study, we investigate the evolutionary course of the language, with a particular focus on the influence of ECMAScript standardization and the significant contribution of ES6 in augmenting its functionalities and facilitating its maintainability. The introduction of ES6 modules has substantially transformed the arrangement of code, fostering the principles of modularity and code reuse. This article examines the importance of current JavaScript frameworks, including React, Angular, and especially Vue.js, in modern web development. These frameworks have revolutionized the field of front-end development by providing a range of tools that enable the creation of user interfaces that are both responsive and interactive. The virtual DOM and component-based architecture of React contributes to improving user experiences. At the same time, Angular's extensive framework with Vue.js's progressive approach is designed to accommodate a wide range of developer preferences. The study results validate the extensive acceptance of these discoveries, mostly attributed to their user-friendly characteristics for developers and the strong backing from a thriving community. In addition, integrating JavaScript into full-stack development, made possible by using Node.js, has resulted in more efficient workflows and decreased the challenges of handling several programming languages for front-end and back-end development. The event-driven and non-blocking I/O mechanism of Node.js has played a significant role in developing server applications with high-performance capabilities. Including the Node Package Manager (npm) has enhanced the usability of JavaScript as a full-stack language. In summary, the trajectory of JavaScript exemplifies the capacity for innovation and adaptability. The inherent flexibility, diversity, and thriving ecosystem of this technology solidify its position as a fundamental element in the realm of web development, displaying great potential for a prosperous future within the ever-evolving landscape of technology.DOM and component-based architecture of React contributes to improving user experiences. At the same time, Angular's extensive framework with Vue.js's progressive approach is designed to accommodate a wide range of developer preferences. The study results validate the extensive acceptance of these discoveries, mostly attributed to their user-friendly characteristics for developers and the strong backing from a thriving community. In addition, integrating JavaScript into full-stack development, made possible by using Node.js, has resulted in more efficient workflows and decreased the challenges of handling several programming languages for front-end and back-end development. The event-driven and non-blocking I/O mechanism of Node.js has played a significant role in developing server applications with high-performance capabilities. Including the Node Package Manager (npm) has enhanced the usability of JavaScript as a full-stack language. In summary, the trajectory of JavaScript exemplifies the capacity for innovation and adaptability. The inherent flexibility, diversity, and thriving ecosystem of this technology solidify its position as a fundamental element in the realm of web development, displaying great potential for a prosperous future within the ever-evolving landscape of technology."
+ },
+ {
+  "title": "The JavaScript Workshop",
+  "year": 2019,
+  "doi": null,
+  "arxiv": null,
+  "venue": "CERN Document Server (European Organization for Nuclear Research)",
+  "type": "article",
+  "lang": "en",
+  "cites": 0,
+  "abstract": "Cut through the noise and get real results with a step-by-step approach to beginner JavaScript development\nKey Features\nA structured, straightforward introduction to JavaScript for beginners\n\nA JavaScript tutorial with step-by-step exercises and activities that help build key skills\n\nStructured to let you progress at your own pace, on your own terms\n\nUse your physical print copy to redeem free access to the online interactive edition\nBook Description\nYou already know you want to learn JavaScript, and a smarter way to learn JavaScript is to learn by doing. The JavaScript Workshop focuses on building up your practical skills so that you can develop cutting-edge applications for web, mobile and desktop users. Alongside knowledge of HTML and CSS, JavaScript is a key skill for those looking to enter professional web development. You'll learn from real examples that lead to real results.\n\n\nThroughout The JavaScript Workshop, you'll take an engaging step-by-step approach to understanding JavaScript code. You won't have to sit through any unnecessary theory. If you're short on time you can jump into a single exercise each day or spend an entire weekend learning about functional programming and unit testing. It's your choice. Learning on your terms, you'll build up and reinforce key skills in a way that feels rewarding.\n\n\nEvery physical print copy of The JavaScript Workshop unlocks access to the interactive edition. With videos detailing all exercises and activities, you'll always have a guided solution. You can also benchmark yourself against assessments, track progress, and receive content updates. You'll even earn a secure credential that you can share and verify online upon completion. It's a premium learning experience that's included with your printed copy. To redeem, follow the instructions located at the start of your JavaScript book.\n\n\nFast-paced and direct, The JavaScript Workshop is the ideal companion for JavaScript beginners. You'll build and iterate on your JavaScript coding skills like a real software developer, learning along the way. This process means that you'll find that your new skills stick, embedded as best practice. A solid foundation for the years ahead.\nWhat you will learn\nLearn how you can work with JavaScript to develop for the modern web\n\nDiscover ways to write clean and maintainable JavaScript code\n\nLearn how to use unit testing to write bug free and stable JavaScript code\n\nSimplify your workflow with package managers like Gulp, Grunt, and Webpack\n\nImprove the performance of your web applications with server-side JavaScript\n\nExplore ways to access and process external resources within your JavaScript application\nWho this book is for\nOur goal at Packt is to help you be successful, in whatever it is you choose to do. The JavaScript Workshop is an ideal JavaScript tutorial for the JavaScript beginner who is just getting started. Pick up a Workshop today, and let Packt help you develop skills that stick with you for life."
+ },
+ {
+  "title": "Javascript na poslužiteljskoj strani",
+  "year": 2018,
+  "doi": null,
+  "arxiv": null,
+  "venue": null,
+  "type": "dissertation",
+  "lang": "hr",
+  "cites": 0,
+  "abstract": "In this master thesis we will describe use of JavaScript programming language for building\r\n web servers. From language that was used for animating web pages, JavaScript grew to\r\n mature language for building full stack web applications. We will describe client-server model\r\n that is used for modern web applications and REST principle that is almost indispensable for\r\n today’s web servers. Thanks to Node.js platform we can use JavaScript outside web browser.\r\n Node.js philosophy is small kernel that can be expanded with outside modules provided from\r\n NPM (Node package manager ) service. Combined with Express.js package for simple and\r\n fast development of HTTP servers, we can build REST web servers that will have excellent\r\n performances."
+ },
+ {
+  "title": "Study of JavaScript Static Analysis Tools for Vulnerability Detection in Node.js Packages",
+  "year": 2023,
+  "doi": "10.1109/tr.2023.3286301",
+  "arxiv": null,
+  "venue": "IEEE Transactions on Reliability",
+  "type": "article",
+  "lang": "en",
+  "cites": 62,
+  "abstract": "With the emergence of the Node.js ecosystem, JavaScript has become a widely used programming language for implementing server-side web applications. In this article, we present the first empirical study of static code analysis tools for detecting vulnerabilities in Node.js code. To conduct a comprehensive tool evaluation, we created the largest known curated dataset of Node.js code vulnerabilities. We characterized and annotated a set of 957 vulnerabilities by analyzing information contained innpmadvisory reports. We tested nine different tools and found that many important vulnerabilities appearing in the OWASP top-10 are not detected by any tool. The three best performing tools combined only detect up to 57.6% of all vulnerabilities in the dataset, but at a very low precision of 0.11%. Our curated dataset offers a new benchmark to help characterize existing Node.js code vulnerabilities and foster the development of better vulnerability detection tools for Node.js code."
+ },
+ {
+  "title": "Stubbifier: debloating dynamic server-side JavaScript applications",
+  "year": 2022,
+  "doi": "10.1007/s10664-022-10195-6",
+  "arxiv": null,
+  "venue": "Empirical Software Engineering",
+  "type": "article",
+  "lang": "en",
+  "cites": 20,
+  "abstract": null
+ },
+ {
+  "title": "Dependency Smells in JavaScript Projects",
+  "year": 2021,
+  "doi": "10.1109/tse.2021.3106247",
+  "arxiv": null,
+  "venue": "IEEE Transactions on Software Engineering",
+  "type": "article",
+  "lang": "en",
+  "cites": 95,
+  "abstract": "Dependency management in modern software development poses many challenges for developers who wish to stay up to date with the latest features and fixes whilst ensuring backwards compatibility. Project maintainers have opted for varied, and sometimes conflicting, approaches for maintaining their dependencies. Opting for unsuitable approaches can introduce bugs and vulnerabilities into the project, introduce breaking changes, cause extraneous installations, and reduce dependency understandability, making it harder for others to contribute effectively. In this paper, we empirically examine evidence of recurring dependency management issues (dependency smells). We look at the commit data for a dataset of 1,146 active JavaScript repositories to catalog, quantify and understand dependency smells. Through a series of surveys with practitioners, we identify and quantify seven dependency smells with varying degrees of popularity and investigate why they are introduced throughout project history. Our findings indicate that dependency smells are prevalent in JavaScript projects with two or more distinct smells appearing in 80 percent of the projects, but they generally infect a minority of a project’s dependencies. Our observations show that the number of dependency smells tend to increase over time. Practitioners agree that dependency smells bring about many problems including security threats, bugs, dependency breakage, runtime errors, and other maintenance issues. These smells are generally introduced as developers react to dependency misbehaviour and the shortcomings of thenpmecosystem."
+ },
+ {
+  "title": "On the usage of JavaScript, Python and Ruby packages in Docker Hub images",
+  "year": 2021,
+  "doi": "10.1016/j.scico.2021.102653",
+  "arxiv": null,
+  "venue": "Science of Computer Programming",
+  "type": "article",
+  "lang": "en",
+  "cites": 32,
+  "abstract": null
+ },
+ {
+  "title": "Complementing JavaScript in High-Performance Node.js and Web Applications with Rust and WebAssembly",
+  "year": 2022,
+  "doi": "10.3390/electronics11193217",
+  "arxiv": null,
+  "venue": "Electronics",
+  "type": "article",
+  "lang": "en",
+  "cites": 30,
+  "abstract": "We examine whether the novel systems programming language named Rust can be utilized alongside JavaScript in Node.js and Web-based applications development. The paper describes how JavaScript can be used as a high-level scripting language in combination with Rust in place of C++ in order to realize efficiency and be free of race conditions as well as memory-related software issues. Furthermore, we conducted stress tests in order to evaluate the performance of the proposed architecture in various scenarios. Rust-based implementations were able to outperform JS by 1.15 by over 115 times across the range of measurements and overpower Node.js’s concurrency model by 14.5 times or more without the need for fine-tuning. In Web browsers, the single-thread WebAssembly implementation outperformed the respective pure JS implementation by about two to four times. WebAssembly executed inside of Chromium compared to the equivalent Node.js implementations was able to deliver 93.5% the performance of the single-threaded implementation and 67.86% the performance of the multi-threaded implementation, which translates to 1.87 to over 24 times greater performance than the equivalent manually optimized pure JS implementation. Our findings provide substantial evidence that Rust is capable of providing the low-level features needed for non-blocking operations and hardware access while maintaining high-level similarities to JavaScript, aiding productivity."
+ },
+ {
+  "title": "Performance, Modularity and Usability, a Comparison of JavaScript Frameworks",
+  "year": 2020,
+  "doi": null,
+  "arxiv": null,
+  "venue": "KTH Publication Database DiVA (KTH Royal Institute of Technology)",
+  "type": "dissertation",
+  "lang": "en",
+  "cites": 6,
+  "abstract": "JavaScript frameworks have become a rapidly growing and changing industry which led to the process of choosing a suitable framework becoming increasingly difficult. This is what this project address, it takes three of the most popular frameworks and compare them concerning three aspects; performance, modularity and usability to determine the most suitable one for a modern single-page application. The purpose was to be able to give a well-founded recommendation on which framework would be most suited for a given project. To determine which framework is most suitable, three of the most popular frameworks are considered: Angular, React and Vue. These are often referred to as the big three when it comes to JavaScript frameworks and hints at the fact that they are by far the most popular frameworks. By developing and deploying a modern single-page application with a focus on the front-end in each of the frameworks and performing tests in regards to the three aspects performance, modularity and usability test data could be measured and compared. The comparison was performed by evaluating the test results of the three aspects using a method called the analytical hierarchy process. The results show that the most suitable JavaScript framework for developing a frontend heavy single-page application would be React since it performed best in regards to performance and modularity. Vue comes in second with the most notable advantage being performing best when comparing usability since it was the framework considered to be the easiest one to learn. Angular comes in at a third place with the most notable advantage being that it was considered best at DOM-manipulation. All three frameworks are considered suitable to create a single-page application but from the perspective of this project, the most suitable would be React. Further research may be done into additional frameworks to give the study even more width. It would also be interesting to go more into depth in either of the aspects to get a more extensive analyze."
+ },
+ {
+  "title": "The design space of lockfiles across package managers",
+  "year": 2026,
+  "doi": "10.1007/s10664-025-10789-w",
+  "arxiv": null,
+  "venue": "Empirical Software Engineering",
+  "type": "article",
+  "lang": "en",
+  "cites": 7,
+  "abstract": null
+ },
+ {
+  "title": "JaVerT 2.0: compositional symbolic execution for JavaScript",
+  "year": 2019,
+  "doi": "10.1145/3290379",
+  "arxiv": null,
+  "venue": "Proceedings of the ACM on Programming Languages",
+  "type": "article",
+  "lang": "en",
+  "cites": 42,
+  "abstract": "We propose a novel, unified approach to the development of compositional symbolic execution tools, bridging the gap between classical symbolic execution and compositional program reasoning based on separation logic. Using this approach, we build JaVerT 2.0, a symbolic analysis tool for JavaScript that follows the language semantics without simplifications. JaVerT 2.0 supports whole-program symbolic testing, verification, and, for the first time, automatic compositional testing based on bi-abduction. The meta-theory underpinning JaVerT 2.0 is developed modularly, streamlining the proofs and informing the implementation. Our explicit treatment of symbolic execution errors allows us to give meaningful feedback to the developer during whole-program symbolic testing and guides the inference of resource of the bi-abductive execution. We evaluate the performance of JaVerT 2.0 on a number of JavaScript data-structure libraries, demonstrating: the scalability of our whole-program symbolic testing; an improvement over the state-of-the-art in JavaScript verification; and the feasibility of automatic compositional testing for JavaScript."
+ },
+ {
+  "title": "JavaScript beyond the browser",
+  "year": 2018,
+  "doi": null,
+  "arxiv": null,
+  "venue": "Theseus (Ammattikorkeakoulujen)",
+  "type": "article",
+  "lang": "en",
+  "cites": 1,
+  "abstract": "Since 1995 JavaScript has been known as a scripting language. However, nowadays its application in web development is diverse. NodeJS inspired web professionals to create many JS frameworks and libraries. However, JS application is not limited by that. This thesis takes a look at JavaScript’s application in mobile and desktop development. This is made possible by such tools as React Native and ElectronJS, correspondingly. Yet, the opinions of web experts on JS’ readiness for mobile and desktop development vary from positive to rather negative. The main goal of this thesis is to explore how JS functions outside of the browser and assess its efficiency and potential. To achieve the goal, cross-platform application for mobile and desktop is build solely in JS. The development process is supported by recent publications and documentation of used tools. Among the topics discussed in the thesis are JS’ history, server- side JS development, different approaches of mobile and desktop development and modern web application structure. To summarize, the conducted research proved the that JavaScript can be used for a wide range of purposes with high efficiency. Also, the language has solid potential for the future implementation, however, it definitely will not replace all the existing \\nlanguages."
+ },
+ {
+  "title": "Investigation of Reason as a substitute for JavaScript",
+  "year": 2020,
+  "doi": null,
+  "arxiv": null,
+  "venue": "KTH Publication Database DiVA (KTH Royal Institute of Technology)",
+  "type": "dissertation",
+  "lang": "en",
+  "cites": 0,
+  "abstract": "JavaScript has in recent years become one of the most utilized programming languages for developing different kinds of applications. However, even though it has received a lot of praise for its simplicity, versatility and highly active community, it lacks some functionalities and features that a lot of programmers highly value, like static and strict typing, compile-time debugging, and to not be required to make use of third-party libraries to integrate crucial functionality. However, several new languages built on top of JavaScript have been developed to address and resolve these issues developers find with JavaScript without losing the benefits that come with it. One of these super- set languages is Reason, the new syntax and toolchain powered by the OCaml compiler. This thesis aims to address whether there are scenarios where Reason could act as a reasonable substitute of JavaScript by investigating how the languages compare in regards to different criteria. The criteria examined are writability, data structures and typing, reliability and testing, community support, market demand, portability, and performance. The findings show that using Reason over JavaScript could result in higher reliability and robustness due to static type checking, compile-time debugging, and other usable feature like pattern matching and explicitly defined custom data structures, which is convenient when dealing with advanced data. On the other hand, Reason’s interoperability with JavaScript is something that is not very straight-forward and makes it difficult to integrate Reason into an existing JavaScript codebase or include one of the thousand of JavaScript- written dependencies available on npm. Furthermore, with Reason being a rather young language yet to be used by a larger audience, both the community support and market demand are a lot smaller than that of JavaScript and have yet to see a significant growth, which leads to questions about the overall survival of the language. Both of the languages have a significant role and contribute with different kind of functionality. However, with the non-straightforward interoperability, Reason loses a lot of potential benefits to be gained from JavaScript, which could be problematic in the long run and could impact the future of Reason."
+ },
+ {
+  "title": "The Evolution of JavaScript Frameworks: Performance, Scalability, and Developers Experience",
+  "year": 2022,
+  "doi": null,
+  "arxiv": null,
+  "venue": "International Journal of Intelligent Systems and Applications in Engineering",
+  "type": "article",
+  "lang": "en",
+  "cites": 2,
+  "abstract": "This research paper examines the evolution of JavaScript frameworks, with a particular focus on React, Vue, Svelte, and Angular. The study analyzes how these frameworks have progressed in terms of performance optimization, scalability, and overall developer experience. By investigating the trade-offs between different frameworks and predicting future trends, this paper aims to provide valuable insights for developers and organizations navigating the complex landscape of modern web development. The research encompasses historical context, technical advancements, comparative analysis, and future projections, offering a comprehensive overview of the state of JavaScript frameworks as of March 2022."
+ },
+ {
+  "title": "A Comparative Architectural and Performance Analysis of WebAssembly and JavaScript for Computationally Intensive Web Applications",
+  "year": 2026,
+  "doi": "10.25258/ijddt.16.54s.58",
+  "arxiv": null,
+  "venue": "International Journal of Drug Delivery Technology",
+  "type": "article",
+  "lang": "en",
+  "cites": 0,
+  "abstract": "The modern web platform has evolved to host applications of unprecedented complexity, rivaling and often replacing traditional desktop software in domains such as real-time 3D graphics, multimedia editing, and large-scale scientific computing. This evolution has placed immense strain on the performance characteristics of JavaScript, the web's native scripting language. In response, WebAssembly (Wasm) was introduced as a portable, low-level binary instruction format designed to execute at near-native speeds. This paper presents a comprehensive comparative analysis of WebAssembly and JavaScript, focusing on their suitability for CPUintensive tasks within web applications. The analysis moves beyond surface-level benchmarks to deconstruct the fundamental architectural principles of each technology, including their respective compilation models, type systems, and memory management paradigms. We establish that WebAssembly's Ahead-of-Time (AOT) compilation, static typing, and linear memory model provide a deterministic and highly efficient execution environment, systematically eliminating the sources of performance unpredictability inherent in JavaScript's Just-in-Time (JIT) compiled, dynamically-typed, and garbage-collected architecture. Empirical evidence is synthesized from a wide range of benchmarks and real-world case studies in domains including data analysis, image and video processing, gaming physics, and cryptography, quantitatively demonstrating WebAssembly's significant performance advantages, which can exceed an order of magnitude in ideal scenarios. The analysis further examines the critical role of the interoperability boundary, the developer ecosystem, and future technological trajectories, such as WebAssembly's support for threading and SIMD. The paper concludes that WebAssembly does not replace JavaScript but rather complements it, creating a powerful synergistic platform where JavaScript orchestrates UI and high-level logic, while WebAssembly provides a high-performance engine for computationally demanding kernels, thereby enabling a new generation of powerful, browser-based applications."
+ },
+ {
+  "title": "The JavaScript Package Selection Task: A Comparative Experiment Using an LLM-based Approach",
+  "year": 2024,
+  "doi": "10.19153/cleiej.27.2.4",
+  "arxiv": null,
+  "venue": "CLEI electronic journal",
+  "type": "article",
+  "lang": "en",
+  "cites": 6,
+  "abstract": "When developing JavaScript (JS) applications, the assessment and selection of JS packages becomes challenging for developers due to the growing number of technology options available. Given a technology-related task, a common developers’ strategy is to query Web repositories (e.g., from GitHub) via a search engine (e.g., NPM, Google) and then shortlist candidate JS packages. However, this search might return a long list of results and not all of them might be relevant. Thus, these results often need to be (re-)ordered according to the developer’s criteria. To address these problems, in prior work, we developed a recommender system called AIDT that assists developers in the package selection task. AIDT relies on meta-search and machine learning techniques to infer the relevant packages for a query. An initial evaluation of AIDT showed good search effectiveness, but the tool was unable to explain its choices to the developer. Research on Large Language Models (LLMs) has recently opened new opportunities for this kind of recommender systems. Anyway, human developers should judge whether the recommendations (e.g., JS packages) of these tools (either AIDT or LLMs) are fit to purpose. In this paper, we propose a Retrieval Augmented Generation (RAG) architecture for using LLMs in the domain of technology selection, which enhances the AIDT original design. Furthermore, we report on a user study using both AIDT and different LLM-based variants (ChatGPT, Cohere, Llama2) on a sample of JS-related queries, in which we compared their results and also validated them against developers’ criteria for the task. Our findings show that, although the ranking capabilities of LLMs are not yet on par with AIDT or human efforts, the RAG architecture can achieve a decent performance and is good at providing explanations for the package choices in the rankings. The latter feature makes it more transparent than AIDT and, thus, potentially more flexible to support developers’ tasks."
+ },
+ {
+  "title": "An extensible approach for taming the challenges of JavaScript dead code elimination",
+  "year": 2018,
+  "doi": "10.1109/saner.2018.8330226",
+  "arxiv": null,
+  "venue": "IEEE International Conference on Software Analysis, Evolution and Reengineering (SANER)",
+  "type": "conference-paper",
+  "lang": "en",
+  "cites": 41,
+  "abstract": "JavaScript is becoming the de-facto programming language of the Web. Large-scale web applications (web apps) written in Javascript are commonplace nowadays, with big technology players (e.g., Google, Facebook) using it in their core flagship products. Today, it is common practice to reuse existing JavaScript code, usually in the form of third-party libraries and frameworks. If on one side this practice helps in speeding up development time, on the other side it comes with the risk of bringing dead code, i.e., JavaScript code which is never executed, but still downloaded from the network and parsed in the browser. This overhead can negatively impact the overall performance and energy consumption of the web app. In this paper we present Lacuna, an approach for JavaScript dead code elimination, where existing JavaScript analysis techniques are applied in combination. The proposed approach supports both static and dynamic analyses, it is extensible, and independent of the specificities of the used JavaScript analysis techniques. Lacuna can be applied to any JavaScript code base, without imposing any constraints to the developer, e.g., on her coding style or on the use of some specific JavaScript feature (e.g., modules). Lacuna has been evaluated on a suite of 29 publicly-available web apps, composed of 15,946 JavaScript functions, and built with different JavaScript frameworks (e.g., Angular, Vue.js, jQuery). Despite being a prototype, Lacuna obtained promising results in terms of analysis execution time and precision."
+ },
+ {
+  "title": "JIT-Picking: Differential Fuzzing of JavaScript Engines",
+  "year": 2022,
+  "doi": "10.1145/3548606.3560624",
+  "arxiv": null,
+  "venue": "ACM SIGSAC Conference on Computer and Communications Security (CCS)",
+  "type": "conference-paper",
+  "lang": "en",
+  "cites": 95,
+  "abstract": "Modern JavaScript engines that power websites and even full applications on the Web are driven by the need for an increasingly fast and snappy user experience. These engines use several complex and potentially error-prone mechanisms to optimize their performance. Unsurprisingly, the inevitable complexity results in a huge attack surface and varioustypes of software vulnerabilities. On the defender's side, fuzz testing has proven to be an invaluable tool for uncovering different kinds of memory safety violations. Although it is difficult to test interpreters and JIT compilers in an automated way, recent proposals for input generation based on grammars or target-specific intermediate representations helped uncovering many software faults. However, subtle logic bugs and miscomputations that arise from optimization passes in JIT engines continue to elude state-of-the-art testing methods. While such flaws might seem unremarkable at first glance, they are often still exploitable in practice. In this paper, we propose a novel technique for effectively uncovering this class of subtle bugs during fuzzing. The key idea is to take advantage of the tight coupling between a JavaScript engine's interpreter and its corresponding JIT compiler as a domain-specific and generic bug oracle, which in turn yields a highly sensitive fault detection mechanism. We have designed and implemented a prototype of the proposed approach in a tool called JIT-Picker. In an empirical evaluation, we show that our method enables us to detect subtle software faults that prior work missed. In total, we uncovered 32 bugs that were not publicly known and received a $10.000 bug bounty from Mozilla as a reward for our contributions to JIT engine security."
+ },
+ {
+  "title": "Insecure Ingredients? Exploring Dependency Update Patterns of Bundled JavaScript Packages on the Web",
+  "year": 2026,
+  "doi": "10.1145/3744916.3787780",
+  "arxiv": null,
+  "venue": "ACM/IEEE International Conference on Software Engineering: Companion Proceedings (ICSE-Companion)",
+  "type": "conference-paper",
+  "lang": "en",
+  "cites": 1,
+  "abstract": "Reusable software components, typically distributed as packages, are a central paradigm of modern software development. The JavaScript ecosystem serves as a prime example, offering millions of packages with their use being promoted as idiomatic. However, download statistics on npm raise security concerns as they indicate a high popularity of vulnerable package versions while their real prevalence on production websites remains unknown. Package version detection mechanisms fill this gap by extracting utilized packages and versions from observed artifacts on the web. Prior research focuses on mechanisms for either hand-selected popular packages in bundles or for single-file resources utilizing the global namespace. This does not allow for a thorough analysis of modern web applications' dependency update behavior at scale. In this work, we improve upon this by presenting Aletheia, a package-agnostic method which dissects JavaScript bundles to identify package versions through algorithms originating from the field of plagiarism detection. We show that this method clearly outperforms the existing approaches in practical settings. Furthermore, we crawl the Tranco top 100,000 domains to reveal that 5% - 20% of domains update their dependencies within 16 weeks. Surprisingly, from a longitudinal perspective, bundled packages are updated significantly faster than their CDN-included counterparts, with consequently up to 10 times fewer known vulnerable package versions included. Still, we observe indicators that few widespread vendors seem to be a major driving force behind timely updates, implying that quantitative measures are not painting a complete picture."
+ }
+]

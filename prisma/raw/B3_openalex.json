@@ -1,0 +1,222 @@
+[
+ {
+  "title": "Precise Performance Characterization of Antivirus on the File System Operations",
+  "year": 2019,
+  "doi": "10.3217/jucs-025-09-1089",
+  "arxiv": null,
+  "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+  "type": "article",
+  "lang": "en",
+  "cites": 2,
+  "abstract": "The Antivirus (AV) is of an important concern to the end-users community. Mainly, the AV achieves security by scanning data against its database of virus signatures. In addition, the AV tries to reach a pleasant balance between security and United States of Americability. When to scan data is an important design decision an AV has to make. Because AVs are equipped with on-access scanners that scan files when necessary, we want to have a fine-grained approach that provides us with high precision explanation of the performance impact of the AVs on different file system operations. Microsofts minifilter driver technology helps us achieve exactly what we want. By deploying a minifilter driver, we show that most overhead of the tested AVs are greatly imposed on the OPEN operation. Interestingly, we also show that the AV greatly enhances the timing for the READ operation. Finally, the WRITE and CLEANUP operations show almost no differences in terms of performance."
+ },
+ {
+  "title": "Ranking multiple antivirus software solutions: a borda-based mcdm approach to performance evaluation",
+  "year": 2026,
+  "doi": "10.1007/s10586-026-06155-0",
+  "arxiv": null,
+  "venue": "Cluster Computing",
+  "type": "article",
+  "lang": "en",
+  "cites": 0,
+  "abstract": "Driven by technological advancements, the growing prevalence of cyber threats poses a significant risk to the security of computer systems. Utilization of antivirus software is the indispensable first line of defense against such threats. With the numerous antivirus products available, though, the selection of the best product is a daunting experience for customers. While independent testing agencies like AV-Comparatives, AV-Test, and SELabs carry out serious tests, their diverse test methodologies make it hard to identify a truly effective antivirus product. To address this challenge, the present study commenced with the identification of six antivirus programs that are frequently subjected to ranking. Subsequently, the six products were assessed across twelve distinct performance criteria, which formed the basis for the evaluation. Ten Multi-Criteria Decision-Making (MCDM) methods were then employed to analyze the selected antivirus software, and the resulting rankings were aggregated using Borda’s Rule. The aim of this study is to identify the most suitable antivirus program, with the comprehensive evaluation ranking McAfee as the top-performing option."
+ },
+ {
+  "title": "AntiVirus Evasion Techniques",
+  "year": 2025,
+  "doi": null,
+  "arxiv": null,
+  "venue": "UPCommons institutional repository (Universitat Politècnica de Catalunya)",
+  "type": "dissertation",
+  "lang": "en",
+  "cites": 0,
+  "abstract": "Since the emergence of malware in the 1990s, numerous evasion techniques have been developed to avoid detection by analysts and security solutions. To combat this emerging threat, companies have started distributing Antivirus products. However, this paved the way for a never-ending cat-and-mouse game between evasion techniques used by malware, and detection strategies used by security solutions. This master's thesis focuses on Windows shellcode injection evasion techniques and provides a brief introduction to Antivirus solutions. Then, a deep dive is made into understanding the detection methods used by some real Antivirus products, ranging from static to dynamic analysis strategies, such as function hooking and kernel callback telemetry, among others. Afterward, some interesting evasion methods capable of bypassing the previously reviewed detection methods, focused on shellcode injection, are discussed. Finally, multiple PoCs are developed to showcase some of the discussed evasion strategies and prove their effectiveness in evading detection by real-world Antivirus products."
+ },
+ {
+  "title": "Simple Antivirus Scanner: A Signature-Based Malware Detection System Using Delphi",
+  "year": 2025,
+  "doi": "10.59431/jda.v4i2.665",
+  "arxiv": null,
+  "venue": "Journal Dekstop Application (JDA)",
+  "type": "article",
+  "lang": "en",
+  "cites": 0,
+  "abstract": "The Simple Antivirus Scanner was developed as an instructional model to demonstrate the core mechanisms of signature-based malware detection. Implemented using Delphi, the system integrates MD5 hashing, database-driven signature comparison, and asynchronous scanning through the TBackgroundWorker component, providing both functionality and responsiveness in a Windows environment. The project’s architecture includes recursive file traversal, efficient hash computation, and a structured virus definition database that enables accurate identification of known malware. The inclusion of a harmless test virus allows for safe experimentation and validation of the detection process, reinforcing user understanding of hash-based recognition. Results show that the system performs effectively in detecting catalogued threats, offering a predictable and transparent learning experience. However, it lacks the capabilities of modern antivirus systems such as heuristic analysis, real-time protection, and automated signature updates. As a pedagogical platform, it serves as a bridge between theory and practice—illustrating file system operations, cryptographic applications, and data-driven threat identification. Future development may expand the scanner into a more comprehensive framework incorporating multi-layered detection, cloud-based updates, and AI-based classification. Ultimately, the project emphasizes clarity and accessibility, making it a valuable resource for students, educators, and cybersecurity enthusiasts seeking practical insight into antivirus design principles and malware detection logic."
+ },
+ {
+  "title": "Evaluating the Necessity of Third-Party Antivirus Software",
+  "year": 2018,
+  "doi": null,
+  "arxiv": null,
+  "venue": "University Library of Skövde (University of Skövde)",
+  "type": "dissertation",
+  "lang": "en",
+  "cites": 1,
+  "abstract": "Some may assume that it is essential to purchase and install antivirus software to protect the underlying layers of an IT infrastructure. However, nowadays the Windows 10 operating system is shipped with a built-in antivirus feature by default. With Microsoft being a large contender in the antivirus market it raises the question if it is necessary to use third-party antivirus software in a Windows 10 environment. The aim of this research is to determine the necessity of third-party antivirus software by examining the detection capabilities and measuring the performance impact caused by third-party antivirus software, in comparison with the antivirus service that is integrated with the Windows 10 operating system. This was done by measuring the response time of certain user activities to determine how the user-experience is affected differently by using third-party antivirus software. In addition to the effect on performance, the documentation of the tested products was studied to determine if there is value in using non-integrated antivirus software. The results of the performance benchmarks showed that overall there was a significant performance increase when using third-party antivirus. Additionally, the study showed that some third-party antivirus software offers more ways to detect malicious activities than Windows Defender Antivirus. These two facts put together suggests that using third-party antivirus software in a Windows 10 environment is necessary if there is a desire to increase the efficiency of performing certain user activities and if there is a desire to have more detection capabilities available."
+ },
+ {
+  "title": "Next-Generation Ransomware Defense: High-Performance Computing Strategies for Monitoring Disk I/O and CPU Performance",
+  "year": 2024,
+  "doi": "10.55041/ijsrem39917",
+  "arxiv": null,
+  "venue": "INTERANTIONAL JOURNAL OF SCIENTIFIC RESEARCH IN ENGINEERING AND MANAGEMENT",
+  "type": "article",
+  "lang": "en",
+  "cites": 0,
+  "abstract": "Ransomware frequently bypasses antivirus tools, encrypting files and making data inaccessible. Traditional detection methods, which involve monitoring processes, system calls, and file activities, have high overhead and can be disrupted by sophisticated ransomware. This Researchintroduces a method for detecting ransomware on a virtual machine by collecting specific processor and disk I/O event data from the host machine and using a machine learning classifier. The random forest model excelled among seven classifiers, achieving 0.98 accuracy within 400 milliseconds across various user loads and 22 ransomware types. INDEX TERMS Deep learning, disk statistics, hardware performance counters, machine learning, ransomware, virtual machines."
+ },
+ {
+  "title": "Breaking the Black Box: Byte-Level Boundary Inference of Real-World Antivirus Systems",
+  "year": 2026,
+  "doi": "10.48550/arxiv.2609.31012",
+  "arxiv": null,
+  "venue": "arXiv",
+  "type": "preprint",
+  "lang": "en",
+  "cites": 1,
+  "abstract": "Existing approaches for understanding the detection logic of real-world antivirus (AV) software infer only binary malware/benign decisions from black-box queries, providing limited insight into the fine-grained decision-critical regions that govern AV detection. In this paper, we present \\textbf{AVHunter}, the first framework for inferring byte-level decision-critical regions of real-world AV products under a black-box threat model. AVHunter constructs the first large-scale Byte-Level AV Boundary Dataset (BABD) by systematically probing 11 real-world AV products, revealing that modern AV detections are largely associated with a small number of compact decision-critical byte regions. Leveraging BABD, AVHunter trains AV-specific models that not only reproduce binary AV decisions, but also localize the decision-critical byte regions underlying these decisions, achieving an average boundary prediction recall of 85.07% while maintaining 97.43% detection agreement with the target AVs. We further validate that the predicted regions capture genuine AV decision knowledge through boundary-guided malware evasion, false-positive induction on benign executables, and a seven-month longitudinal study demonstrating that the inferred regions remain largely stable as AV products evolve. Overall, AVHunter moves beyond conventional binary-label AV modeling by enabling fine-grained boundary-region localization and revealing a new form of AV knowledge leakage with important implications for malware analysis, AV security, and boundary-aware defenses."
+ },
+ {
+  "title": "AVScan2Vec: Feature Learning on Antivirus Scan Data for Production-Scale Malware Corpora",
+  "year": 2023,
+  "doi": "10.1145/3605764.3623907",
+  "arxiv": null,
+  "venue": "ACM Workshop on Artificial Intelligence and Security (AISec)",
+  "type": "conference-paper",
+  "lang": "en",
+  "cites": 18,
+  "abstract": "When investigating a malicious file, searching for related files is a common task that malware analysts must perform. Given that production malware corpora may contain over a billion files and consume petabytes of storage, many feature extraction and similarity search approaches are computationally infeasible. Our work explores the potential of antivirus (AV) scan data as a scalable source of features for malware. This is possible because AV scan reports are widely available through services such as VirusTotal and are ~100x smaller than the average malware sample. The information within an AV scan report is abundant with information and can indicate a malicious file's family, behavior, target operating system, and many other characteristics. We introduce AVScan2Vec, a neural model trained to comprehend the semantics of AV scan data. AVScan2Vec ingests AV scan data for a malicious file and outputs a meaningful vector representation. AVScan2Vec vectors are ~3 to 85x smaller than popular alternatives in use today, enabling faster vector comparisons and lower memory usage. By incorporating Dynamic Continuous Indexing, we show that nearest-neighbor queries on AVScan2Vec vectors can scale to even the largest malware production datasets. We also demonstrate that AVScan2Vec vectors are superior to other leading malware feature vector representations across nearly all classification, clustering, and nearest-neighbor lookup algorithms that we evaluated."
+ },
+ {
+  "title": "Nation Guard Antivirus: A Hybrid Multi-Stage Detection System for Nation-State Malware and Advanced Persistent Threats",
+  "year": 2026,
+  "doi": "10.59256/indjcst.20260502008",
+  "arxiv": null,
+  "venue": "Indian Journal of Computer Science and Technology",
+  "type": "article",
+  "lang": "en",
+  "cites": 0,
+  "abstract": "Nation Guard Antivirus is a hybrid cybersecurity system engineered to detect nation-state sponsored malware and Advanced Persistent Threats (APTs) that systematically evade conventional antivirus tools. This paper presents the complete architecture, methodology, implementation, and evaluation of Nation Guard, integrating three complementary detection methodologies: static analysis, dynamic sandbox-based analysis, and real-time behavioral monitoring. The system employs a layered, five-stage pipeline that progressively escalates suspicious files through increasingly resource-intensive analysis stages. Static analysis using YARA rules, hash verification, PE header inspection, and entropy analysis achieved a detection rate exceeding 87% for known APT signatures in controlled evaluation. The dynamic sandbox, built on QEMU/KVM virtualization, captures file system activity, registry modifications, network communications, and process behavior across configurable execution windows. The behavioral monitoring engine, implemented as a kernel-level driver, provides continuous system-wide surveillance capable of detecting fileless malware, living-off-the-land (LotL) attacks, and sophisticated persistence mechanisms. All five development phases have been completed, yielding a fully integrated detection engine capable of generating composite threat scores and triggering automated response actions. Future enhancements include machine learning classifiers, MITRE ATT&CK framework mapping, and SOAR platform integration. Nation Guard represents a significant advancement toward enterprise-grade, adaptive defense against state- sponsored cyber intrusions."
+ },
+ {
+  "title": "Antivirus security: A comprehensive overview of detection techniques, system architecture, and security-conscious defense measures.",
+  "year": 2026,
+  "doi": null,
+  "arxiv": null,
+  "venue": "International Journal of Engineering Research and Science & Technology",
+  "type": "article",
+  "lang": "en",
+  "cites": 0,
+  "abstract": "Malware continues to threaten data integrity, privacy, and system availability in private, business, and government IT environments. Traditional signature-based antivirus programs are increasingly being superseded by polymorphic, fileless, and zero-day malware. This article examines the evolution of antivirus security, summarizing signaturebased, heuristic, behavioral, and machine learning detection methods, as well as proactive vulnerability analysis using sources such as the National Vulnerability Database (NVD). Starting with a summary of a proposed antivirus system and an expanded review of current literature, this article presents a multi-layered system architecture, a realtime detection and response workflow, and a comparative evaluation of detection techniques. Furthermore, it discusses the risks of attackers circumventing security measures, the rise of next-generation antivirus (NGAV) and endpoint detection and response (EDR) platforms, and ongoing challenges such as minimizing false positives and resource-efficient deployment. The study concludes that a hybrid, vulnerability-focused architecture that combines multiple detection levels offers the most resilient path to adaptive, resource-efficient protection against current and emerging cyber threats."
+ },
+ {
+  "title": "Challenging Antivirus against Elusive Android Malware over Time",
+  "year": 2025,
+  "doi": null,
+  "arxiv": null,
+  "venue": "CEUR Workshop Proceedings",
+  "type": "conference-paper",
+  "lang": "en",
+  "cites": 3,
+  "abstract": "This empirical study evaluates the ability of commercial Android antivirus (AV) solutions to detect malware concealed using four specific techniques: code obfuscation and repackaging through encryption, compression, and steganography. Using real-world malware samples spanning 14 years, we developed a structured testing pipeline to transform each sample into a less-detectable version systematically. Leading antivirus engines on VirusTotal, which reliably detect the original malware, were tested against the altered malware. Although the effectiveness of the repackaging techniques varies, they all significantly reduce detection rates. While obfuscation reduces detection rates, most AV engines remain resilient to state-of-the-art obfuscation tools. We conducted the same tests at five intervals, demonstrating that AV systems quickly adapt to these hiding techniques. However, this adaptation often results in inadequate signatures. In some cases, engines misclassified the original host application as malicious, even without a hidden payload. While VirusTotal remains a valuable resource for malware analysis, our experiments highlight several limitations. These findings underscore the need for more robust threat-neutralizing techniques and advanced detection strategies to address the evolving challenges of malware in Android ecosystems. To improve the reliability of such studies, we propose best practices for conducting experiments."
+ },
+ {
+  "title": "Design and Development of a Privacy-Preserving On-Device Antivirus for CSAM Detection and Secure Reporting",
+  "year": 2026,
+  "doi": "10.36948/ijfmr.2026.v08i03.78074",
+  "arxiv": null,
+  "venue": "International Journal For Multidisciplinary Research",
+  "type": "article",
+  "lang": "en",
+  "cites": 0,
+  "abstract": "Child Sexual Abuse Material (CSAM) continues to pose a major challenge for cybersecurity professionals, digital platforms, and law-enforcement agencies worldwide. At the same time, increasing concerns regarding digital privacy and mass surveillance have created a need for detection systems that can operate without unnecessarily exposing users’ personal data. This research proposes the design and development of a privacy-preserving on-device antivirus framework capable of detecting known CSAM locally on a device through secure matching techniques while minimizing external data transmission. The proposed approach focuses on local analysis, controlled processing, and secure reporting mechanisms to reduce privacy risks commonly associated with cloud-based scanning systems. The study further examines methods for improving detection reliability through false-positive reduction techniques, encrypted reporting channels, and strict access-control measures for lawful reporting to authorized agencies. In addition to the technical framework, the research discusses the ethical and legal considerations associated with deploying such systems in real-world environments. The paper aims to demonstrate that effective child-protection technologies and user privacy can coexist through transparent safeguards, accountable system architecture, and responsible cybersecurity practices, thereby contributing to ongoing research in Cybersecurity, Privacy Engineering, and Digital Forensics."
+ },
+ {
+  "title": "The Aho-Corasick Paradigm in Modern Antivirus Engines: A Cornerstone of Signature-Based Malware Detection",
+  "year": 2025,
+  "doi": "10.3390/a18120742",
+  "arxiv": null,
+  "venue": "Algorithms",
+  "type": "article",
+  "lang": "en",
+  "cites": 7,
+  "abstract": "The Aho-Corasick (AC) algorithm remains one of the most influential developments in deterministic multi-pattern matching due to its ability to recognize multiple strings in linear time within a single data stream. Originally conceived for bibliographic text retrieval, the structure of the algorithm is based on a trie augmented with failure links and output functions, which has proven to be remarkably adaptable across computational domains. This review presents a comprehensive synthesis of the AC algorithm, with details on its theoretical foundations, formal automaton structure, and operational principles, as well as tracing its historical evolution from text-search systems to large-scale malware detection. This work further explores the integration of Aho-Corasick automata within modern antivirus architectures, describing mechanisms of signature compilation, real-time scanning pipelines, and large-scale deployment in contemporary cybersecurity systems. The deterministic structure of the Aho-Corasick automaton provides linear-time pattern recognition relative to input size, while practical performance characteristics reflect memory and architecture constraints in large signature sets. This linear-time property enables predictable and efficient malware detection, where each byte of input induces a constant computational cost. Such deterministic efficiency makes the algorithm ideally suited for real-time antivirus scanning and signature-based threat identification. Thus, nearly fifty years after its inception, AC continues to bridge formal automata theory and modern cybersecurity practice."
+ },
+ {
+  "title": "How to Train your Antivirus: RL-based Hardening through the Problem Space",
+  "year": 2024,
+  "doi": "10.1145/3678890.3678912",
+  "arxiv": null,
+  "venue": "International Symposium on Research in Attacks, Intrusions and Defenses (RAID)",
+  "type": "conference-paper",
+  "lang": "en",
+  "cites": 15,
+  "abstract": "ML-based malware detection on dynamic analysis reports is vulnerable to both evasion and spurious correlations. In this work, we investigate a specific ML architecture employed in the pipeline of a widely-known commercial antivirus, with the goal to harden it against adversarial malware. Adversarial training, the most reliable defensive technique that can confer empirical robustness, is not applicable out of the box in this domain, for the principal reason that gradient-based perturbations rarely map back to feasible problem-space programs. We introduce a novel Reinforcement Learning approach for constructing adversarial examples, a constituent part of adversarially training a model against evasion. Our approach comes with multiple advantages. It performs modifications that are feasible in the problem-space, and only those; thus it circumvents the inverse mapping problem. It also makes it possible to provide theoretical guarantees on the robustness of the model against a well-defined set of adversarial capabilities. Our empirical exploration validates our theoretical insights, where we can consistently reach 0% Attack Success Rate after a few adversarial retraining iterations."
+ },
+ {
+  "title": "TRADITIONAL VS NEXT GENERATION ANTIVIRUS: EVALUATING THEIR ROLE IN MODERN CYBER SECURITY",
+  "year": 2025,
+  "doi": "10.70382/hijert.v8i5.010",
+  "arxiv": null,
+  "venue": "Harvard International Journal of Engineering Research and Technology",
+  "type": "article",
+  "lang": "en",
+  "cites": 1,
+  "abstract": "The rapid evolution of malware has raised questions about the adequacy of traditional antivirus software, which primarily relies on signature-based detection. While effective against known threats, this approach is insufficient for addressing emerging risks such as ransomware, zero-day exploits, and advanced persistent threats (APTs). This study investigates the comparative effectiveness of traditional antivirus solutions and next-generation antivirus (NGAV) systems. Using a review of scholarly literature, industry reports, and case studies, the paper evaluates how artificial intelligence, behavioral analytics, and global threat intelligence contribute to NGAV’s resilience against modern attacks. Findings indicate that NGAV significantly outperforms traditional antivirus in detecting and mitigating advanced threats. The study contributes to the cybersecurity discourse by recommending a hybrid defense framework that leverages the strengths of both approaches to deliver cost-effective and comprehensive endpoint protection."
+ },
+ {
+  "title": "Signature Knowledge Shielding: Protecting Antivirus Detection Knowledge through Robust Embedding Matching",
+  "year": 2026,
+  "doi": "10.48550/arxiv.2610.26207",
+  "arxiv": null,
+  "venue": "arXiv",
+  "type": "preprint",
+  "lang": "en",
+  "cites": 0,
+  "abstract": "Antivirus (AV) signatures encode valuable detection knowledge accumulated through expert analysis, yet repeated black-box queries can expose this knowledge for unauthorized reuse and targeted evasion. We propose Signature Knowledge Shielding (SKS), a design paradigm that protects existing AV rules, termed Protected Signatures (PS), through auxiliary Shielding Signatures (SS). SKS uses AV-supervised importance ranking to discover candidate byte blocks, filters and selects them through negative-sample calibration, and combines SS matches with original AV verdicts through logical OR. SS matching introduces additional positive responses and verdict changes during probing, making detection feedback less directly attributable to PS and increasing the difficulty of localizing signature-related content, while preserving original positive verdicts. Within SKS, we integrate five individually tuned non-learning matching methods and further propose Robust Embedding Matching (REM), a lightweight learned matcher trained with random context and byte perturbations. REM provides stronger and more consistent protection against content modifications and scanning-alignment changes. We develop and open-source a ClamAV-based prototype and evaluate it against five probing methods. With an observed additional test false-positive rate below 0.1%, REM raises the mean query count of state-of-the-art probing to as much as 282.57 times the unprotected baseline, while introducing only 0.67% GPU scanning overhead. These results demonstrate that SKS can substantially increase signature-extraction costs with limited impact on detection utility and scanning efficiency."
+ },
+ {
+  "title": "Evading Antivirus Detection Using Fountain Code-Based Techniques for Executing Shellcodes",
+  "year": 2025,
+  "doi": "10.3390/s25020460",
+  "arxiv": null,
+  "venue": "Sensors",
+  "type": "article",
+  "lang": "en",
+  "cites": 3,
+  "abstract": "In this study, we propose a method for successfully evading antivirus detection by encoding malicious shellcode with fountain codes. The Meterpreter framework for Microsoft Windows 32-bit and 64-bit architectures was used to produce the shellcode used in this investigation. The experimental results proved that detection rates were substantially decreased. Specifically, the number of detected instances using antivirus vendors for 32-bit shellcode decreased from 18 to 3, while for 64-bit shellcode, it decreased from 16 to 1. This method breaks up a malicious payload into many packets, each with their own distinct structure, and then encodes them. This obfuscation approach maintains the shellcode's integrity, ensuring correct code execution. However, in the persistence phase of the penetration testing process, this method offers an additional means of evading antivirus techniques."
+ },
+ {
+  "title": "Application of pseudo-morphological extreme learning machines to detect malware of APT category",
+  "year": 2026,
+  "doi": "10.1007/s43674-026-00094-4",
+  "arxiv": null,
+  "venue": "Advances in Computational Intelligence",
+  "type": "article",
+  "lang": "en",
+  "cites": 0,
+  "abstract": null
+ },
+ {
+  "title": "Anti ransomware file backup system",
+  "year": 2026,
+  "doi": "10.65752/smy3jb37",
+  "arxiv": null,
+  "venue": "Nature Journal of Emerging Sciences Technologies and Innovations",
+  "type": "article",
+  "lang": "en",
+  "cites": 0,
+  "abstract": "Ransomware has emerged as one of the most destructive cyber threats, causing extensive data loss, operational disruption, and financial damage across critical sectors. This research proposes an Anti-Ransomware File Backup System designed to mitigate the impact of ransomware attacks through the integration of real-time detection, dual-database protection, and structured user education. The system employs machine learning–based behavioral analysis to identify ransomware activity at an early stage, while leveraging SSD-level and cloud-isolated backups to ensure rapid recovery and data continuity. Key challenges in existing mitigation strategies, such as the trade-off between detection accuracy and system performance, backup system vulnerability, and the neglect of human factors, are addressed through a unified framework. Experimental evaluation demonstrates effective detection accuracy of about 99% and 99.5% precision with 591 true positives out of 600 and 597 true negatives out of 600, near-instantaneous failover, and significant reduction in user susceptibility to phishing-based attacks. The findings highlight the importance of combining technical defenses with user awareness to achieve end-to-end ransomware resilience. Recommendations for future work include hybrid detection models, edge-device optimization, and improved explainability of machine learning decisions."
+ },
+ {
+  "title": "Early mitigation of CPU-optimized ransomware using monitoring encryption instructions",
+  "year": 2024,
+  "doi": "10.1007/s10207-024-00892-2",
+  "arxiv": null,
+  "venue": "International Journal of Information Security",
+  "type": "article",
+  "lang": "en",
+  "cites": 11,
+  "abstract": "Ransomware attacks pose a significant threat to information systems. Server hosts, including cloud infrastructure as a service, are prime targets for ransomware developers. To address this, security mechanisms, such as antivirus software, have proven effective. Moreover, research on ransomware detection advocates for behavior-based finding mechanisms while ransomware is in operation. In response to evolving detections, ransomware developers are now adapting an optimized design tailored for CPU architecture (CPU-optimized ransomware). This variant can rapidly encrypt files, potentially evading detection by traditional antivirus methods that rely on fixed time intervals for file scans. In ransomware detection research, numerous files can be encrypted by CPU-optimized ransomware until malicious activity is detected. This study proposes an early mitigation mechanism named CryptoSniffer, which is designed specifically to counter CPU-optimized ransomware attacks on server hosts. CryptoSniffer focuses on the misuse of CPU architecture-specific encryption instructions for swift file encryption by CPU-optimized ransomware. This can be achieved by capturing the ciphertext in user processes and thwarting file encryption by scrutinizing the content intended for writing. To demonstrate the efficacy of CryptoSniffer, the mechanism was implemented in the latest Linux kernel, and its security and performance were systematically evaluated. The experimental results demonstrate that CryptoSniffer successfully prevents real-world CPU-optimized ransomware, and the performance overhead is well-suited for practical applications."
+ }
+]

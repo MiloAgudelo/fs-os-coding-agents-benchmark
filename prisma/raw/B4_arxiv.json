@@ -1,0 +1,142 @@
+[
+ {
+  "title": "A characterization of strictly APF extensions",
+  "arxiv": "1403.6693v1",
+  "doi": null,
+  "year": 2014,
+  "abstract": "Let K denote a finite extension of Qp. We give necessary and sufficient conditions for an infinite totally wildly ramified extension L/K to be strictly APF in the sense of Fontaine-Wintenberger. Our conditions are phrased in terms of the existence of a certain tower of intermediate subfields. These conditions are well-suited to producing examples of strictly APF extensions, and in particular, our main theorem proves that the phi-iterate extensions previously considered by the first two authors are strictly APF."
+ },
+ {
+  "title": "APF+: Boosting adaptive-potential function reinforcement learning methods with a W-shaped network for high-dimensional games",
+  "arxiv": "2503.13557v1",
+  "doi": null,
+  "year": 2025,
+  "abstract": "Studies in reward shaping for reinforcement learning (RL) have flourished in recent years due to its ability to speed up training. Our previous work proposed an adaptive potential function (APF) and showed that APF can accelerate the Q-learning with a Multi-layer Perceptron algorithm in the low-dimensional domain. This paper proposes to extend APF with an encoder (APF+) for RL state representation, allowing applying APF to the pixel-based Atari games using a state-encoding method that projects high-dimensional game's pixel frames to low-dimensional embeddings. We approach by designing the state-representation encoder as a W-shaped network (W-Net), by using which we are able to encode both the background as well as the moving entities in the game frames. Specifically, the embeddings derived from the pre-trained W-Net consist of two latent vectors: One represents the input state, and the other represents the deviation of the input state's representation from itself. We then incorporate W-Net into APF to train a downstream Dueling Deep Q-Network (DDQN), obtain the APF-WNet-DDQN, and demonstrate its effectiveness in Atari game-playing tasks. To evaluate the APF+W-Net module in such high-dimensional tasks, we compare with two types of baseline methods: (i) the basic DDQN; and (ii) two encoder-replaced APF-DDQN methods where we replace W-Net by (a) an unsupervised state representation method called Spatiotemporal Deep Infomax (ST-DIM) and (b) a ground truth state representation provided by the Atari Annotated RAM Interface (ARI). The experiment results show that out of 20 Atari games, APF-WNet-DDQN outperforms DDQN (14/20 games) and APF-STDIM-DDQN (13/20 games) significantly. In comparison against the APF-ARI-DDQN which employs embeddings directly of the detailed game-internal state information, the APF-WNet-DDQN achieves a comparable performance."
+ },
+ {
+  "title": "APF - The Lick Observatory Automated Planet Finder",
+  "arxiv": "1402.6684v1",
+  "doi": null,
+  "year": 2014,
+  "abstract": "The Automated Planet Finder (APF) is a facility purpose-built for the discovery and characterization of extrasolar planets through high-cadence Doppler velocimetry of the reflex barycentric accelerations of their host stars. Located atop Mt. Hamilton, the APF facility consists of a 2.4-m telescope and its Levy spectrometer, an optical echelle spectrometer optimized for precision Doppler velocimetry. APF features a fixed format spectral range from 374 nm - 970 nm, and delivers a \"Throughput\" (resolution * slit width product) of 114,000 arc-seconds, with spectral resolutions up to 150,000. Overall system efficiency (fraction of photons incident on the primary mirror that are detected by the science CCD) on blaze at 560 nm in planet-hunting mode is 15%. First-light tests on the RV standard stars HD 185144 and HD 9407 demonstrate sub-meter per second precision (RMS per observation) held over a 3-month period. This paper reviews the basic features of the telescope, dome, and spectrometer, and gives a brief summary of first-light performance."
+ },
+ {
+  "title": "The Bulldozer Technique: Efficient Elimination of Local Minima Traps for APF-Based Robot Navigation",
+  "arxiv": "2512.23672v1",
+  "doi": null,
+  "year": 2025,
+  "abstract": "Path planning is a fundamental component in autonomous mobile robotics, enabling a robot to navigate from its current location to a desired goal while avoiding obstacles. Among the various techniques, Artificial Potential Field (APF) methods have gained popularity due to their simplicity, real-time responsiveness, and low computational requirements. However, a major limitation of conventional APF approaches is the local minima trap problem, where the robot becomes stuck in a position with no clear direction toward the goal. This paper proposes a novel path planning technique, termed the Bulldozer, which addresses the local minima issue while preserving the inherent advantages of APF. The Bulldozer technique introduces a backfilling mechanism that systematically identifies and eliminates local minima regions by increasing their potential values, analogous to a bulldozer filling potholes in a road. Additionally, a ramp-based enhancement is incorporated to assist the robot in escaping trap areas when starting within a local minimum. The proposed technique is experimentally validated using a physical mobile robot across various maps with increasing complexity. Comparative analyses are conducted against standard APF, adaptive APF, and well-established planning algorithms such as A*, PRM, and RRT. Results demonstrate that the Bulldozer technique effectively resolves the local minima problem while achieving superior execution speed and competitive path quality. Furthermore, a kinematic tracking controller is employed to assess the smoothness and traceability of the planned paths, confirming their suitability for real-world execution."
+ },
+ {
+  "title": "Collision-Free Trajectory Planning and control of Robotic Manipulator using Energy-Based Artificial Potential Field (E-APF)",
+  "arxiv": "2508.07323v1",
+  "doi": null,
+  "year": 2025,
+  "abstract": "Robotic trajectory planning in dynamic and cluttered environments remains a critical challenge, particularly when striving for both time efficiency and motion smoothness under actuation constraints. Traditional path planner, such as Artificial Potential Field (APF), offer computational efficiency but suffer from local minima issue due to position-based potential field functions and oscillatory motion near the obstacles due to Newtonian mechanics. To address this limitation, an Energy-based Artificial Potential Field (APF) framework is proposed in this paper that integrates position and velocity-dependent potential functions. E-APF ensures dynamic adaptability and mitigates local minima, enabling uninterrupted progression toward the goal. The proposed framework integrates E-APF with a hybrid trajectory optimizer that jointly minimizes jerk and execution time under velocity and acceleration constraints, ensuring geometric smoothness and time efficiency. The entire framework is validated in simulation using the 7-degree-of-freedom Kinova Gen3 robotic manipulator. The results demonstrate collision-free, smooth, time-efficient, and oscillation-free trajectory in the presence of obstacles, highlighting the efficacy of the combined trajectory optimization and real-time obstacle avoidance approach. This work lays the foundation for future integration with reactive control strategies and physical hardware deployment in real-world manipulation tasks."
+ },
+ {
+  "title": "The infinite base change lifting associated to an APF extension of a $p$-adic field",
+  "arxiv": "1509.01684v1",
+  "doi": null,
+  "year": 2015,
+  "abstract": "In this paper, the author proved that the base change lifting associated to a totally ramified extension of a non-archimedean local field coincides with a map coming from the close fields theory of Kazhdan under some conditions. As a corollary, we can construct a base change lifting for an APF extension of a mixed characteristic local field."
+ },
+ {
+  "title": "Multi-UAV Formation Cooperative Obstacle Avoidance and Adaptive Shape Deformation Control in Complex Environments Based on BI-APF-RRT and Affine Transformation",
+  "arxiv": "2606.29755v1",
+  "doi": null,
+  "year": 2026,
+  "abstract": "Aiming at the problem that obstacle avoidance flexibility and formation integrity are difficult to coexist in multi-UAV formation motion in complex obstacle environments , and that the traditional artificial potential field (APF) method easily falls into local optima, a cooperative obstacle avoidance algorithm for multi-UAV formations integrating BI-APF-RRT and affine transformation is proposed. First, abandoning the traditional APF centroid path planning method , a goal-biased Bidirectional Artificial Potential Field method RRT (BI-APF-RRT) algorithm is adopted to conduct global collision-free path planning for the centroid of the leader formation. By introducing an improved artificial potential field and cubic B-spline interpolation, the smoothness and rapid convergence of the global path are ensured. Secondly, using the generated global path as the guiding trajectory for the formation's centroid , combined with an affine transformation matrix (including non-uniform scaling and rotation) , the formation can adaptively deform based on the distance to obstacles while moving along the optimal path. Finally, the followers track the leaders through a distributed control law , enabling the entire formation to safely cross complex obstacle areas without disassembling."
+ },
+ {
+  "title": "Developing Adaptive Secondary Mirror Concepts for the APF and W.M. Keck Observatory Based on HVR Technology",
+  "arxiv": "2110.01692v1",
+  "doi": null,
+  "year": 2021,
+  "abstract": "An Adaptive secondary mirror (ASM) allows for the integration of adaptive optics (AO) into the telescope itself. Adaptive secondary mirrors, based on hybrid variable reluctance (HVR) actuator technology, developed by TNO, provide a promising path to telescope-integrated AO. HVR actuators have the advantage of allowing mirrors that are stiffer, more power efficient, and potentially less complex than similar, voice-coil based ASM's. We are exploring the application of this technology via a laboratory testbed that will validate the technical approach. In parallel, we are developing conceptual designs for ASMs at several telescopes including the Automated Planet Finder Telescope (APF) and for Keck Observatory. An ASM for APF has the potential to double the light through the slit for radial velocity measurements, and dramatically improved the image stability. An ASM for WMKO enables ground layer AO correction and lower background infrared AO observations, and provides for more flexible deployment of instruments via the ability to adjust the location of the Cassegrain focus."
+ },
+ {
+  "title": "Crash-Consistent Checkpointing for AI Training on macOS/APFS",
+  "arxiv": "2511.18323v1",
+  "doi": null,
+  "year": 2025,
+  "abstract": "Deep learning training relies on periodic checkpoints to recover from failures, but unsafe checkpoint installation can leave corrupted files on disk. This paper presents an experimental study of checkpoint installation protocols and integrity validation for AI training on macOS/APFS. We implement three write modes with increasing durability guarantees: unsafe (baseline, no fsync), atomic_nodirsync (file-level durability via fsync()), and atomic_dirsync (file + directory durability). We design a format-agnostic integrity guard using SHA-256 checksums with automatic rollback. Through controlled experiments including crash injection (430 unsafe-mode trials) and corruption injection (1,600 atomic-mode trials), we demonstrate that the integrity guard detects 99.8-100% of corruptions with zero false positives. Performance overhead is 56.5-108.4% for atomic_nodirsync and 84.2-570.6% for atomic_dirsync relative to the unsafe baseline. Our findings quantify the reliability-performance trade-offs and provide deployment guidance for production AI infrastructure."
+ },
+ {
+  "title": "APF-PF: Probabilistic Depth Perception for 3D Reactive Obstacle Avoidance",
+  "arxiv": "2010.08063v2",
+  "doi": null,
+  "year": 2020,
+  "abstract": "This paper proposes a framework for 3D obstacle avoidance in the presence of partial observability of environment obstacles. The method focuses on the utility of the Artificial Potential Function (APF) controller in a practical setting where noisy and incomplete information about the proximity is inevitable. We propose a Particle Filter (PF) approach to estimate potential obstacle locations in an input depth image stream. The probable candidates are then used to generate an action that maneuvers the robot towards the negative gradient of potential at each time instant. Rigorous experimental validation on a quadrotor UAV highlights the robustness and reliability of the method when robot's sensitivity to incorrect perception information can be concerning. The proposed perception and control stack is run onboard the UAV, demonstrating the computational feasibility for real-time applications and agile robots."
+ },
+ {
+  "title": "Comparative Analysis of Control Barrier Functions and Artificial Potential Fields for Obstacle Avoidance",
+  "arxiv": "2010.09819v1",
+  "doi": null,
+  "year": 2020,
+  "abstract": "Artificial potential fields (APFs) and their variants have been a staple for collision avoidance of mobile robots and manipulators for almost 40 years. Its model-independent nature, ease of implementation, and real-time performance have played a large role in its continued success over the years. Control barrier functions (CBFs), on the other hand, are a more recent development, commonly used to guarantee safety for nonlinear systems in real-time in the form of a filter on a nominal controller. In this paper, we address the connections between APFs and CBFs. At a theoretic level, we prove that APFs are a special case of CBFs: given a APF one obtains a CBFs, while the converse is not true. Additionally, we prove that CBFs obtained from APFs have additional beneficial properties and can be applied to nonlinear systems. Practically, we compare the performance of APFs and CBFs in the context of obstacle avoidance on simple illustrative examples and for a quadrotor, both in simulation and on hardware using onboard sensing. These comparisons demonstrate that CBFs outperform APFs."
+ },
+ {
+  "title": "Reconfigurable Microwave Photonic All-Pass Filters based on Optical Kerr Microcombs",
+  "arxiv": "2611.29115v1",
+  "doi": null,
+  "year": 2026,
+  "abstract": "Microwave photonic (MWP) all pass filters (APFs), which enable phase manipulation without altering signal amplitudes, are essential for phase engineering in high bandwidth microwave signal processing. However, achieving a high degree of reconfigurability in the filter order and characteristic parameters of APFs remains challenging for conventional methods. Here, we propose and experimentally demonstrate a new strategy for realizing MWP APFs based on a microcomb driven transversal filter system, enabling high reconfigurability, sharp phase transitions with high group delays, and low loss. We experimentally demonstrate both 1st and 2nd order APFs, achieving a maximum amplitude variation (MAV) of 1.95 dB and a maximum group delay (MGD) of 580 ps for the former, and a MAV of 2.01 dB and an MGD of 1740 ps for the latter. In addition, both independent and joint tuning of APF characteristic parameters are demonstrated by simply programming the tap coefficients without changing any hardware, enabling highly reconfigurable filter response for diverse phase engineering functionalities. These results highlight the potential of our approach for implementing MWP APFs with both high performance and reconfigurability for practical applications requiring dynamic and versatile phase control."
+ },
+ {
+  "title": "An optical all-pass filter realized by using self-compensation of loss",
+  "arxiv": "1905.10020v1",
+  "doi": null,
+  "year": 2019,
+  "abstract": "Filters are key devices in optical systems and are usually applied to signal suppression or selection based on their amplitude frequency responses. Different from amplitude filtering, an all-pass filter (APF) is a unique type of filter that exhibits a uniform amplitude and variable phase in the frequency response. Traditionally, an APF is designed to be ideal and lossless, which is impossible in practice. Here we demonstrate a method of realizing an APF even when transmission loss exists, and a possible structure for realizing the lossy APF is proposed. The method indicates that a lossy APF can be realized by introducing self-compensation of loss to the structure of an ideal single-stage APF, and an APF based on silicon-on-insulator (SOI) foundry is fabricated and demonstrated. The method of self-compensation of loss can also be used to realize APFs in the electrical domain. We anticipate that our work will inspire realizations of more APF-related devices that once seemed impossible in practice."
+ },
+ {
+  "title": "A Comparative Study of Artificial Potential Fields and Reciprocal Control Barrier Function-based Safety Filters",
+  "arxiv": "2403.15743v2",
+  "doi": null,
+  "year": 2024,
+  "abstract": "In this paper, we demonstrate that controllers designed by artificial potential fields (APFs) can be derived from reciprocal control barrier function quadratic program (RCBF-QP) safety filters. By integrating APFs within the RCBF-QP framework, we explicitly establish the relationship between these two approaches. Specifically, we first introduce the concepts of tightened control Lyapunov functions (T-CLFs) and tightened reciprocal control barrier functions (T-RCBFs), each of which incorporates a flexible auxiliary function. We then utilize an attractive potential field as a T-CLF to guide the nominal controller design, and a repulsive potential field as a T-RCBF to formulate an RCBF-QP safety filter. With appropriately chosen auxiliary functions, we show that controllers designed by APFs and those derived by RCBF-QP safety filters are equivalent. Based on this insight, we further generalize the APF-based controllers (equivalently, RCBF-QP safety filter-based controllers) to more general scenarios without restricting the choice of auxiliary functions. Finally, we present a collision avoidance example to clearly illustrate the connection and equivalence between the two methods."
+ },
+ {
+  "title": "Enhancing Lifelong Multi-Agent Path-finding by Using Artificial Potential Fields",
+  "arxiv": "2505.22753v1",
+  "doi": null,
+  "year": 2025,
+  "abstract": "We explore the use of Artificial Potential Fields (APFs) to solve Multi-Agent Path Finding (MAPF) and Lifelong MAPF (LMAPF) problems. In MAPF, a team of agents must move to their goal locations without collisions, whereas in LMAPF, new goals are generated upon arrival. We propose methods for incorporating APFs in a range of MAPF algorithms, including Prioritized Planning, MAPF-LNS2, and Priority Inheritance with Backtracking (PIBT). Experimental results show that using APF is not beneficial for MAPF but yields up to a 7-fold increase in overall system throughput for LMAPF."
+ },
+ {
+  "title": "Optimized Auxiliary Particle Filters: adapting mixture proposals via convex optimization",
+  "arxiv": "2011.09317v2",
+  "doi": null,
+  "year": 2020,
+  "abstract": "Auxiliary particle filters (APFs) are a class of sequential Monte Carlo (SMC) methods for Bayesian inference in state-space models. In their original derivation, APFs operate in an extended state space using an auxiliary variable to improve inference. In this work, we propose optimized auxiliary particle filters, a framework where the traditional APF auxiliary variables are interpreted as weights in an importance sampling mixture proposal. Under this interpretation, we devise a mechanism for proposing the mixture weights that is inspired by recent advances in multiple and adaptive importance sampling. In particular, we propose to select the mixture weights by formulating a convex optimization problem, with the aim of approximating the filtering posterior at each timestep. Further, we propose a weighting scheme that generalizes previous results on the APF (Pitt et al. 2012), proving unbiasedness and consistency of our estimators. Our framework demonstrates significantly improved estimates on a range of metrics compared to state-of-the-art particle filters at similar computational complexity in challenging and widely used dynamical models."
+ },
+ {
+  "title": "Connectivity Preserving Decentralized UAV Swarm Navigation in Obstacle-laden Environments without Explicit Communication",
+  "arxiv": "2411.19019v1",
+  "doi": null,
+  "year": 2024,
+  "abstract": "This paper presents a novel control method for a group of UAVs in obstacle-laden environments while preserving sensing network connectivity without data transmission between the UAVs. By leveraging constraints rooted in control barrier functions (CBFs), the proposed method aims to overcome the limitations, such as oscillatory behaviors and frequent constraint violations, of the existing method based on artificial potential fields (APFs). More specifically, the proposed method first determines desired control inputs by considering CBF-based constraints rather than repulsive APFs. The desired inputs are then minimally modified by solving a numerical optimization problem with soft constraints. In addition to the optimization-based method, we present an approximate method without numerical optimization. The effectiveness of the proposed methods is evaluated by extensive simulations to compare the performance of the CBF-based methods with an APF-based approach. Experimental results using real quadrotors are also presented."
+ },
+ {
+  "title": "Nonlinear Model Predictive Control for Enhanced Navigation of Autonomous Surface Vessels",
+  "arxiv": "2403.19028v1",
+  "doi": null,
+  "year": 2024,
+  "abstract": "This article proposes an approach for collision avoidance, path following, and anti-grounding of autonomous surface vessels under consideration of environmental forces based on Nonlinear Model Predictive Control (NMPC). Artificial Potential Fields (APFs) set the foundation for the cost function of the optimal control problem in terms of collision avoidance and anti-grounding. Depending on the risk of a collision given by the resulting force of the APFs, the controller optimizes regarding an adapted heading and travel speed by additionally following a desired path. For this purpose, nonlinear vessel dynamics are used for the NMPC. To extend the situational awareness concerning environmental disturbances impacted by wind, waves, and sea currents, a nonlinear disturbance observer is coupled to the entire NMPC scheme, allowing for the correction of an incorrect vessel motion due to external forces. In addition, the most essential rules according to the Convention on the International Regulations for Preventing Collisions at Sea (COLREGs) are considered. The results of the simulations show that the proposed framework can control an autonomous surface vessel under various challenging scenarios, including environmental disturbances, to avoid collisions and follow desired paths."
+ },
+ {
+  "title": "Boosting Reinforcement Learning Algorithms in Continuous Robotic Reaching Tasks using Adaptive Potential Functions",
+  "arxiv": "2402.04581v1",
+  "doi": null,
+  "year": 2024,
+  "abstract": "In reinforcement learning, reward shaping is an efficient way to guide the learning process of an agent, as the reward can indicate the optimal policy of the task. The potential-based reward shaping framework was proposed to guarantee policy invariance after reward shaping, where a potential function is used to calculate the shaping reward. In former work, we proposed a novel adaptive potential function (APF) method to learn the potential function concurrently with training the agent based on information collected by the agent during the training process, and examined the APF method in discrete action space scenarios. This paper investigates the feasibility of using APF in solving continuous-reaching tasks in a real-world robotic scenario with continuous action space. We combine the Deep Deterministic Policy Gradient (DDPG) algorithm and our proposed method to form a new algorithm called APF-DDPG. To compare APF-DDPG with DDPG, we designed a task where the agent learns to control Baxter's right arm to reach a goal position. The experimental results show that the APF-DDPG algorithm outperforms the DDPG algorithm on both learning speed and robustness."
+ },
+ {
+  "title": "Research on a new active power filter topology based on chopper circuit",
+  "arxiv": "1504.00729v1",
+  "doi": null,
+  "year": 2015,
+  "abstract": "The active power filter (APF) is attracting more and more attention for its outstanding performance in current and voltage ripple compensation. As modern high-energy accelerators are demanding much more stringent current ripple guideline, the APF is introduced to the magnet power supply (MPS) in accelerator system. However, the conventional APF has a lot of shortages and drawbacks due to its traditional topology, such as complex structure, nonadjustable working voltage, requirement of power supply, and so on. This paper proposes a new topology of APF, which is working as two types of chopper circuits. This APF need not extra electricity, but to use the power of the MPS current ripple to realize ripple depressing. At the end of this paper, the experiment result proves its feasibility and effect."
+ }
+]

@@ -1,0 +1,222 @@
+[
+ {
+  "title": "TýrFS: Increasing Small Files Access Performance with Dynamic Metadata Replication",
+  "year": 2018,
+  "doi": "10.1109/ccgrid.2018.00072",
+  "arxiv": null,
+  "venue": "IEEE/ACM International Symposium on Cluster, Cloud and Grid Computing (CCGrid)",
+  "type": "conference-paper",
+  "lang": "en",
+  "cites": 13,
+  "abstract": "Small files are known to pose major performance challenges for file systems. Yet, such workloads are increasingly common in a number of Big Data Analytics workflows or large-scale HPC simulations. These challenges are mainly caused by the common architecture of most state-of-the-art file systems needing one or multiple metadata requests before being able to read from a file. Small input file size causes the overhead of this metadata management to gain relative importance as the size of each file decreases. In this paper we propose a set of techniques leveraging consistent hashing and dynamic metadata replication to significantly reduce this metadata overhead. We implement such techniques inside a new file system named TýrFS, built as a thin layer above the Týr object store. We prove that TýrFS increases small file access performance up to one order of magnitude compared to other state-of-the-art file systems, while only causing a minimal impact on file write throughput."
+ },
+ {
+  "title": "Explicit Data Correlations-Directed Metadata Prefetching Method in Distributed File Systems",
+  "year": 2019,
+  "doi": "10.1109/tpds.2019.2921760",
+  "arxiv": null,
+  "venue": "IEEE Transactions on Parallel and Distributed Systems",
+  "type": "article",
+  "lang": "en",
+  "cites": 34,
+  "abstract": "Metadata performance in distributed file systems (DFS) is critical, due to the following trends: (a) the growing size of modern storage systems is expected to exceed billions of files and most files are small; (b) over half of the file accesses are metadata operations. In this work, we present SMeta, a metadata prefetching method that is seamlessly integrated into DFS for easy-of-use and significantly scales the metadata performance. Previous prefetching proposals primarily focus on mining groups of files that tend to be accessed together from the access history. Nevertheless, our study discovered that these solutions likely miss a huge number of correlated files whose co-occurrence frequency is not high enough. Unlike access correlations, we take a novel and completely different approach to explore explicit data correlations by understanding the reference relationships between files encoded in some forms of hyperlinks, which naturally exist in many applications. To embrace this new concept, SMeta explores correlations upon files are written via a light-weight pattern matching algorithm, stores correlations in the reserved extended attributes of file metadata to avoid changes in DFS APIs, and collapses multiple I/O rounds for accessing metadata of the target file and its data-correlated files into one round. A cost-efficient adaptive feedback mechanism is introduced to improve prefetching accuracy. We implemented SMeta atop of Ceph and evaluated it using synthetic and real system workloads. Compared to baselines, SMeta provides better metadata performance in terms of latency, throughput and scalability."
+ },
+ {
+  "title": "Facilitating the Efficiency of Secure File Data and Metadata Deletion on SMR-based Ext4 File System",
+  "year": 2021,
+  "doi": "10.1145/3394885.3431517",
+  "arxiv": null,
+  "venue": "Asia and South Pacific Design Automation Conference (ASP-DAC)",
+  "type": "conference-paper",
+  "lang": "en",
+  "cites": 6,
+  "abstract": "The efficiency of secure deletion is highly dependent on the data layout of underlying storage devices. In particular, owing to the sequential-write constraint of the emerging Shingled Magnetic Recording (SMR) technology, an improper data layout could lead to serious write amplification and hinder the performance of secure deletion. The performance degradation of secure deletion on SMR drives is further aggravated with the need to securely erase the file system metadata of deleted files due to the small-size nature of file system metadata. Such an observation motivates us to propose a secure-deletion and SMR-aware space allocation (SSSA) strategy to facilitate the process of securely erasing both the deleted files and their metadata simultaneously. The proposed strategy is integrated within the widely-used extended file system 4 (ext4) and is evaluated through a series of experiments to demonstrate the effectiveness of the proposed strategy. The evaluation results show that the proposed strategy can reduce the secure deletion latency by 91.3% on average when compared with naive SMR-based ext4 file system."
+ },
+ {
+  "title": "Metal: A Metadata-Hiding File-Sharing System",
+  "year": 2020,
+  "doi": "10.14722/ndss.2020.24095",
+  "arxiv": null,
+  "venue": "Network and Distributed System Security Symposium",
+  "type": "conference-paper",
+  "lang": "en",
+  "cites": 57,
+  "abstract": "File-sharing systems like Dropbox offer insufficient privacy because a compromised server can see the file contents in the clear.Although encryption can hide such contents from the servers, metadata leakage remains significant.The goal of our work is to develop a file-sharing system that hides metadataincluding user identities and file access patterns.Metal is the first file-sharing system that hides such metadata from malicious users and that has a latency of only a few seconds.The core of Metal consists of a new two-server multi-user oblivious RAM (ORAM) scheme, which is secure against malicious users, a metadata-hiding access control protocol, and a capability sharing protocol.Compared with the state-of-the-art malicious-user filesharing scheme PIR-MCORAM (Maffei et al.'17), which does not hide user identities, Metal hides the user identities and is 500× faster (in terms of amortized latency) or 10 5 × faster (in terms of worst-case latency)."
+ },
+ {
+  "title": "CFS: Enhancing Metadata Management in Cross-Domain File Systems with CRDTs",
+  "year": 2024,
+  "doi": "10.18293/seke2024-074",
+  "arxiv": null,
+  "venue": "Proceedings/Proceedings of the ... International Conference on Software Engineering and Knowledge Engineering",
+  "type": "conference-paper",
+  "lang": "en",
+  "cites": 0,
+  "abstract": "Traditional local disk file systems like Ext4, XFS, and Btrfs excel in managing file data but struggle with metadata-intensive workloads and small file accesses, especially across distributed and cross-domain environments.In this paper, we present CrossFS (CFS), a new cross-domain file system designed to overcome these challenges.CrossFS leverages Conflict-free Replicated Data Types (CRDTs) for efficient metadata synchronization and merging, enhancing both performance and consistency across systems.We organize metadata into a single sparse table using a Log-Structured Merge Tree (LSMT), minimizing metadata overhead and optimizing access efficiency.Additionally, by stacking another local file system as an object store, our system ensures efficient large file allocation and access, while preserving local performance through FUSE integration and rest rpc framework, for cross-regional capabilities.Experimental evaluations demonstrate significant performance enhancements over existing solutions, with our system achieving up to 2× the performance of traditional local file systems and a 40% improvement over distributed systems."
+ },
+ {
+  "title": "The Composite-File File System: Decoupling One-to-One Mapping of Files and Metadata for Better Performance",
+  "year": 2020,
+  "doi": "10.1145/3366684",
+  "arxiv": null,
+  "venue": "ACM Transactions on Storage",
+  "type": "article",
+  "lang": "en",
+  "cites": 8,
+  "abstract": "The design and implementation of traditional file systems typically use the one-to-one mapping of logical files to their physical metadata representations. File system optimizations generally follow this rigid mapping and miss opportunities for an entire class of optimizations. We designed, implemented, and evaluated a composite-file file system, which allows many-to-one mappings of files to metadata. Through exploring different mapping strategies, our empirical evaluation shows up to a 27% performance improvement under web server and software development workloads, for both disks and SSDs. This result demonstrates that our approach of relaxing file-to-metadata mapping is promising."
+ },
+ {
+  "title": "An Improved Small File Storage Strategy in Ceph File System",
+  "year": 2018,
+  "doi": "10.1109/cis2018.2018.00116",
+  "arxiv": null,
+  "venue": "International Conference on Computational Intelligence and Security (CIS)",
+  "type": "conference-paper",
+  "lang": "en",
+  "cites": 13,
+  "abstract": "As the double-write and backup strategies cause low efficiency of storing massive small files in Ceph FS (file system), we design a framework SFPS (Small File Process System) which adopted three technologies, including: k-means, Simhash and Analytic Hierarchy Process (AHP). The designed method can reduce the quantity and redundant data of massive small files by merging similar files after the deduplication with adaptive block skipping. Due to the associated files have high probability to be read in the next time, we also design a pre-fetching mechanism and metadata management module based on the high-efficiency database Redis to guarantee a high efficiency of read rate. The proposed scheme aims to achieve a better trade-off among the utilization of space of hard-disk and bandwidth resources, file access time, hard-disk I/O as well as the cluster performance in Ceph FS by eliminating duplicate copies of repeating data, merging similar small files, and introducing the cache module. Experimental results show that the method presented in this paper can not only effectively improve the utilization of bandwidth resources and space of device storage as well as the small file read rate, but also significantly reduce the amount of disk I/O generated by reading and writing files."
+ },
+ {
+  "title": "GekkoFS - A Temporary Distributed File System for HPC Applications",
+  "year": 2018,
+  "doi": "10.1109/cluster.2018.00049",
+  "arxiv": null,
+  "venue": "IEEE International Conference on Cluster Computing (CLUSTER)",
+  "type": "conference-paper",
+  "lang": "en",
+  "cites": 93,
+  "abstract": "We present GekkoFS, a temporary, highly-scalable burst buffer file system which has been specifically optimized for new access patterns of data-intensive High-Performance Computing (HPC) applications. The file system provides relaxed POSIX semantics, only offering features which are actually required by most (not all) applications. It is able to provide scalable I/O performance and reaches millions of metadata operations already for a small number of nodes, significantly outperforming the capabilities of general-purpose parallel file systems."
+ },
+ {
+  "title": "BFO: Batch-File Operations on Massive Files for Consistent Performance Improvement",
+  "year": 2019,
+  "doi": "10.1109/msst.2019.00-17",
+  "arxiv": null,
+  "venue": "Digest of papers - IEEE Symposium on Mass Storage Systems",
+  "type": "conference-paper",
+  "lang": "en",
+  "cites": 5,
+  "abstract": "Existing local file systems, designed to support a typical single-file access pattern only, can lead to poor performance when accessing a batch of files, especially small files. This single-file pattern essentially serializes accesses to batched files one by one, resulting in a large number of non-sequential, random, and often dependent I/Os between file data and metadata at the storage ends. We first experimentally analyze the root cause of such inefficiency in batch-file accesses. Then, we propose a novel batch-file access approach, referred to as BFO for its set of optimized Batch-File Operations, by developing novel BFOr and BFOw operations for fundamental read and write processes respectively, using a two-phase access for metadata and data jointly. The BFO offers dedicated interfaces for batch-file accesses and additional processes integrated into existing file systems without modifying their structures and procedures. We implement a BFO prototype on ext4, one of the most popular file systems. Our evaluation results show that the batch-file read and write performances of BFO are consistently higher than those of the traditional approaches regardless of access patterns, data layouts, and storage media, with synthetic and real-world file sets. BFO improves the read performance by up to 22.4× and 1.8× with HDD and SSD respectively; and boosts the write performance by up to 111.4× and 2.9× with HDD and SSD respectively. BFO also demonstrates consistent performance advantages when applied to four representative applications, Linux cp, Tar, GridFTP, and Hadoop."
+ },
+ {
+  "title": "LightFS: A Lightweight Host-CSD Coordinated File System Optimizing for Heavy Small File Accesses",
+  "year": 2024,
+  "doi": "10.1109/tcad.2024.3443010",
+  "arxiv": null,
+  "venue": "IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems",
+  "type": "article",
+  "lang": "en",
+  "cites": 2,
+  "abstract": "Computational storage drive (CSD) improves the data processing efficiency by processing the data within the storage. However, existing CSDs rely on the host-centric file systems to manage the data, where the layouts of files are retrieved by the host and sent to the CSD, resulting in additional I/O overhead and reduced processing efficiency, especially in heavy small file accesses. Moreover, the lack of consistency mechanisms poses potential consistency issues. To address these challenges, we propose LightFS, a lightweight host-CSD coordinated file system for the CSD file management. To reduce task offloading overhead, LightFS builds an index file$.ndpmeta$which summarizes the files’ metadata and shares between the host and CSD to enable CSD to retrieve the file layout in storage directly. To ensure consistency, LightFS employs a metadata locker and an update synchronizer. The metadata locker leverages the out-of-place update feature of the flash to capture a snapshot of the file to be written without any data copy, while the update synchronizer triggers metadata updates by monitoring the addresses of written blocks to ensure that the modified file is successfully written to the CSD. We implement and evaluate LightFS on a real testbed, and the results demonstrate that LightFS achieves$3.66\\times $performance improvement on the average in real-world operations."
+ },
+ {
+  "title": "Design and Implementation of The Metadata Modification Concept Minimizing File Modification",
+  "year": 2018,
+  "doi": "10.1109/tencon.2018.8650123",
+  "arxiv": null,
+  "venue": "IEEE Region 10 Conference (TENCON)",
+  "type": "conference-paper",
+  "lang": "en",
+  "cites": 1,
+  "abstract": "In recent years, the capacity of files such as documents and multimedia has been greatly increased. The user not only stores and reads data, but also performs various activities such as adding or deleting contents to an existing file. For editing, the file system copies all the contents of the disk into memory, and the user modifies this data using the application. Then, when storing the data again, the user application is using the write function to rewrite it all over the disk from beginning to end. In the vim editor, even when some data is modified, all data is saved again, resulting in slower performance as the file size increases. An example of another method is tar. tar consists of several sub-files, and if you delete one of these sub-files, all the sub-files after the deleted file are pulled forward and rewritten. This approach requires a lot of disk-write requests despite the small number of data changes, and it takes a long time to execute. In this paper, we proposed the Metadata Modification technique, which is a new concept of modifying part of a file quickly through some metadata modification. In this modification we will use a function call sys_meta_modification(). This function is a prototype, assuming a situation in which a portion of the file is deleted, and although it is a limited function, it treats the file in a way that is fundamentally different from the API of the original primitive file system. This function modifies the pointer in the metadata when the data is deleted on a block-by-block basis and returns the block to be deleted to the kernel. In other words, because there is no need to write back data to a disc from beginning to end, it was very quick to delete the contents of the file. It also shows that if you create a user application that imitates tar using this system call and deletes the sub-file, the data will be deleted quickly."
+ },
+ {
+  "title": "New Lustre features to improve Lustre metadata and small‐file performance",
+  "year": 2019,
+  "doi": "10.1002/cpe.5649",
+  "arxiv": null,
+  "venue": "Concurrency and Computation Practice and Experience",
+  "type": "article",
+  "lang": "en",
+  "cites": 12,
+  "abstract": "Summary As HPC I/O evolves beyond the challenges of large I/O performance, several new Lustre features ‐ Distributed Namespace (DNE) 2, Progressive File Layout (PFL), and Data on Metadata (DoM), when combined with flash‐based Lustre targets, can provide metadata and small‐file performance improvements to applications transparently. To improve the execution of single‐directory operations and increase the scalability of overall metadata operations, Striped or Remote Directories with DNE2 can be configured with multiple MDTs. For small‐file I/O, Progressive File Layout with flash and disks can be used to optimize small‐ and large‐I/O by seamlessly storing files on flash‐based MDTs or specific flash OSTs. This paper will share performance results that demonstrate the scalability benefits of metadata performance using striped or remote directories as well as small‐file performance with DoM and Flash OSTs with PFL, both with and without Cray's block I/O accelerator (NXD) configured."
+ },
+ {
+  "title": "Enhancing HDFS with a full-text search system for massive small files",
+  "year": 2021,
+  "doi": "10.1007/s11227-020-03526-1",
+  "arxiv": null,
+  "venue": "The Journal of Supercomputing",
+  "type": "article",
+  "lang": "en",
+  "cites": 12,
+  "abstract": null
+ },
+ {
+  "title": "Efficient small file management in Hadoop distributed file system for enhanced e-government services",
+  "year": 2025,
+  "doi": "10.1108/techs-08-2024-0114",
+  "arxiv": null,
+  "venue": "Technological Sustainability",
+  "type": "article",
+  "lang": "en",
+  "cites": 5,
+  "abstract": "Purpose This paper introduces the Efficient Small File Management Algorithm (ESFMA) to overcome the challenge of small file inefficiency of Hadoop distributed file system (HDFS) for e-government services. Design/methodology/approach ESFMA is designed with the following features: hierarchical metadata architecture, caching, block aggregation, prefetching and locality-aware data placement. These are intended to optimize NameNode memory usage, metadata handling, data block management, I/O and network performance. The algorithm was implemented in experiments on HDFS with real e-government small files. Findings The experiments showed that ESFMA saves 10% of NameNode memory, 12% of metadata requests, 3.8% of data block use, 15% of read latency, 17% of write latency and 10% of network traffic. Practical implications This study suggests that implementation of ESFMA has the potential to enable better e-government services in HDFS to be run efficiently and effectively. Originality/value This paper presents an algorithm for small file management in HDFS, filling an important need in improving service efficiency and performance in e-government services."
+ },
+ {
+  "title": "Enhancing Storage Efficiency of HDFS for Small Files by Dynamic File Pooling",
+  "year": 2024,
+  "doi": "10.1109/pdgc64653.2024.10984072",
+  "arxiv": null,
+  "venue": "International Conference on Parallel, Distributed and Grid Computing (PDGC)",
+  "type": "conference-paper",
+  "lang": "en",
+  "cites": 1,
+  "abstract": "The technology is evolving fast. The data is growing faster. Apache Hadoop comes up as a capable platform to foster this rapidly progressing data. However, it is quite evident that the framework for Hadoop has been designed to manage large files. As soon as it has to face a lot of small files, the performance sinks. This further leads to metadata overheads, processing overheads, network clogging and a list of other issues. This paper proposes a novel framework for merging these small files into large files known as pools. These pools can be updated dynamically whenever subsequent datasets are fed into the system according to the empty space available. Dynamic file pooling significantly improves the storage efficiency of Hadoop Distributed File System (HDFS). The results are obtained over a smaller dataset which can be scaled for over a million of files in real scenario."
+ },
+ {
+  "title": "GekkoFS — A Temporary Burst Buffer File System for HPC Applications",
+  "year": 2020,
+  "doi": "10.1007/s11390-020-9797-6",
+  "arxiv": null,
+  "venue": "Journal of Computer Science and Technology",
+  "type": "article",
+  "lang": "en",
+  "cites": 66,
+  "abstract": null
+ },
+ {
+  "title": "An Optimized Storage Method for Small Files in Ceph System",
+  "year": 2023,
+  "doi": "10.1109/ispds58840.2023.10235504",
+  "arxiv": null,
+  "venue": "International Conference on Information Science, Parallel and Distributed Systems (ISPDS)",
+  "type": "conference-paper",
+  "lang": "en",
+  "cites": 2,
+  "abstract": "In the scene of massive small files, there are a lot of data holes and redundant metadata in the distributed storage system based on Ceph, resulting in a waste of storage space. And the network consumption, PG(placement group) mutex and IO order preservation in the IO path will affect the IO performance. In order to solve the above problems, an online small file merging storage method is proposed. This method uses the relevance judgment module based on Crush (controlled replication under scalable hashing) to group the small files, and merges the small file data in the request context. When merging, the CV(condition variable) pool method is used to synchronize the threads in the same merging group. After merging, small files are stored sequentially and share the same metadata. In addition, this method optimizes the deletion of merged small files, and only records GC(garbage collection) logs when deleting, and garbage data is cleaned asynchronously by GC threads. The experimental results show that this method can improve the writing performance of small files by 62%, reduce data holes by 80% and reduce metadata by 50%."
+ },
+ {
+  "title": "LHF: A New Archive Based Approach to Accelerate Massive Small Files Access Performance in HDFS",
+  "year": 2019,
+  "doi": "10.1109/bigdataservice.2019.00012",
+  "arxiv": null,
+  "venue": "IEEE International Conference on Big Data Computing Service and Applications (BigDataService)",
+  "type": "conference-paper",
+  "lang": "en",
+  "cites": 24,
+  "abstract": "As one of the most popular open source projects, Hadoop is considered nowadays as the de-facto framework for managing and analyzing huge amounts of data. HDFS (Hadoop Distributed File System) is one of the core components in Hadoop framework to store big data, especially semi-structured and unstructured data. HDFS provides high scalability and reliability when handling large files across thousands of machines. But the performance will be severely degraded while dealing with massive small files. Although some effort was spent to investigate this well-known issue, existing approaches, such as HAR, SequenceFile, and MapFile, are limited in their ability to reduce the memory consumption of the NameNode and optimize the access performance in the meantime. In this paper, we presented LHF, a solution to handle massive small files in HDFS by merging small files into big files and building a linear hashing based extendable index to speed up the process of locating a small file. The advantages of our approach are (1) it significantly reduces the size of the metadata, (2) it does not require sorting the files at the client side, (3) it supports appending more small files to the merged file afterwards and (4) it achieves good access performance. A series of experiments were performed to demonstrate the effectiveness and efficiency of LHF as well, which takes less time while accessing files compared with other methods."
+ },
+ {
+  "title": "Hadoop Perfect File: A fast and memory-efficient metadata access archive file to face small files problem in HDFS",
+  "year": 2021,
+  "doi": "10.1016/j.jpdc.2021.05.011",
+  "arxiv": null,
+  "venue": "Journal of Parallel and Distributed Computing",
+  "type": "article",
+  "lang": "en",
+  "cites": 32,
+  "abstract": null
+ },
+ {
+  "title": "Forensic Recovery of File System Metadata for Digital Forensic Investigation",
+  "year": 2022,
+  "doi": "10.1109/access.2022.3213030",
+  "arxiv": null,
+  "venue": "IEEE Access",
+  "type": "article",
+  "lang": "en",
+  "cites": 33,
+  "abstract": "File system forensics is one of the most important elements in digital forensic investigations. To date, various file system forensic methods, such as analysis of tree structure and the recovery of deleted file data, have been studied. Among these file system forensic methods, the recovery of file system metadata is a key technique that makes digital forensic investigations possible by recovering metadata when it is not possible to obtain metadata in a regular manner because the file system structure is damaged due to an accident/disaster or cyber terrorism. Previous studies mainly focused on recovering record or entry data, which are the basic units of metadata, using carving techniques via a fixed values or values capable of range prediction at the beginning of the data. However, no studies have been conducted on metadata without such fixed values or values capable of range prediction. $LogFile, which is a metadata file of the New Technology File System (NTFS) that is one of the most used file systems at present, contains very important metadata that provide a history of all file system operations during a specific period. However, since there is no fixed value or a value capable of range prediction at the start position of the record, which is the basic unit of $LogFile, there have been no studies on recovery using record units, and only recovery by file and page have been possible. If the file header or page header of $LogFile is damaged, existing recovery methods cannot properly recover the metadata; in such cases, a record-level recovery method is required to recover the metadata. In this context, we investigated the mechanisms of record storage through a detailed analysis of the $LogFile structure and proposed a recovery method for records without fixed values. Our proposed method was implemented as a tool and verified through comparative experiments with existing forensic tools that recover $LogFile data. The experimental results showed that the proposed recovery method was able recover all the data that existing tools are unable to recover in situations where the $LogFile data were damaged. The implemented tools are released free of charge to contribute digital forensic community. Finally, we explained what important role $LogFile played in solving real-world cases and confirm the importance of recovering $LogFile data in situations where file systems may be damaged due to accidents and disasters."
+ }
+]

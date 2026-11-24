@@ -1,0 +1,222 @@
+[
+ {
+  "title": "ReFuzz - Structure Aware Fuzzing of the Resilient File System (ReFS)",
+  "year": 2022,
+  "doi": "10.1145/3488932.3523260",
+  "arxiv": null,
+  "venue": "ACM Asia Conference on Computer and Communications Security (ASIA CCS)",
+  "type": "conference-paper",
+  "lang": "en",
+  "cites": 3,
+  "abstract": "The Resilient File System (ReFS) from Microsoft promises new features such as increased performance and resilience compared to the New Technology File System (NTFS). On the downside, the ReFS drivers are growing more extensive and more complex, increasing the attack surface of the Windows kernel. Attackers can often use security-critical bugs in file system drivers to escalate privileges by mounting a file system. In this work, we present ReFuzz, a structure-aware fuzzer that uses hardware-assisted code coverage to identify bugs in the ReFS driver. The ReFS file system offers several challenges to fuzzing because first, while ReFS is not documented, it exhaustively uses checksums. Second, the minimal size of a ReFS partition is 2GB, notably decreasing the performance of naive fuzzing approaches. We demonstrate the effectiveness of our fuzzing approach by finding 27 unique payloads that panic the Windows kernel when mounting or accessing ReFS partitions. Furthermore, we find 162 unique payloads that lead to a system hang-up. Microsoft confirmed those bugs and acknowledged ten unique issues which are security-critical, eight of them allowing remote code execution attacks and got assigned with a CVE number."
+ },
+ {
+  "title": "RanAway: A Novel Ransomware-Resilient ReFS File System",
+  "year": 2024,
+  "doi": "10.21203/rs.3.rs-3960276/v1",
+  "arxiv": null,
+  "venue": "Research Square",
+  "type": "preprint",
+  "lang": "en",
+  "cites": 12,
+  "abstract": "Ransomware has emerged as a pervasive threat in the cybersecurity landscape, characterized by its ability to encrypt critical data and demand ransom for its release. Traditional cybersecurity defenses often fall short against sophisticated ransomware attacks due to their reliance on signature-based detection mechanisms and inadequate preventive measures. This paper introduces RanAway, an innovative solution designed to enhance ransomware resilience by leveraging the advanced features of the Microsoft Resilient File System (ReFS). Unlike conventional file systems, ReFS offers enhanced data integrity, automatic error correction, and robust resistance to data degradation—features that are crucial for mitigating the impact of ransomware attacks. RanAway integrates with ReFS to provide real-time monitoring of file system operations, employing heuristic and behavior-based algorithms to detect and prevent ransomware activities effectively. Our findings demonstrate RanAway's significant potential in reducing the risk of ransomware attacks, highlighting its contributions to the field of cybersecurity through innovative use of file system technologies for threat resilience. The deployment of RanAway represents a paradigm shift towards a more integrated and system-level approach in combating ransomware, offering a blueprint for future developments in cybersecurity defenses."
+ },
+ {
+  "title": "Forensic Analysis of the Resilient File System (ReFS) Version 3.4",
+  "year": 2020,
+  "doi": "10.1016/j.fsidi.2020.300915",
+  "arxiv": null,
+  "venue": "Forensic Science International Digital Investigation",
+  "type": "article",
+  "lang": "en",
+  "cites": 14,
+  "abstract": "ReFS is a modern file system that is developed by Microsoft and its internal structures and behavior is not officially documented. Even so there exist some analysis efforts in deciphering its data structures, some of these findings have yet become deprecated and cannot be applied to current ReFS versions anymore. In this work, general concepts and internal structures found in ReFS are examined and documented. Based on the structures and the processes by which they are modified, approaches to recover (deleted) files from ReFS formatted file systems are shown. We also evaluated our implementation and the allocation strategy of ReFS with respect to accuracy, runtime and the ability to recover older file states."
+ },
+ {
+  "title": "Forensic analysis of ReFS journaling",
+  "year": 2021,
+  "doi": "10.1016/j.fsidi.2021.301136",
+  "arxiv": null,
+  "venue": "Forensic Science International Digital Investigation",
+  "type": "article",
+  "lang": "en",
+  "cites": 3,
+  "abstract": "Since the analysis of file system is a fundamental step in forensic investigation, file system forensics has been steadily researched. Especially, NTFS forensics has been mainstream research as it is used by Windows, a globally most-used operating system. When investigating NTFS, journaling analysis is an important procedure as it can identify which files are created, modified, and deleted. Meanwhile, Microsoft developed the Resilient File System (ReFS), which is also used in Windows, to maximize data availability; ReFS is also expected to be a popular file system. Similar to the $Logfile and the $UsnJrnl of NTFS, there are artifacts in ReFS: the Logfile and the Change Journal that document information regarding changes to the system. In this paper, we present the structure and operation of the Logfile and the Change Journal. By kernel reverse engineering, we identify that the ReFS artifacts related to journaling are quite different from the NTFS artifacts; the ReFS artifacts use new record formats, named Log Record and USN_RECORD_V3, and the metadata of ReFS handling journaling files is distinct from that of NTFS. Through experiments, we identify logging patterns of transaction record and examine the mechanism of ReFS journaling. In this process, we enhance the knowledge of the metadata and structure of ReFS presented by previous research. Based on the result of our research, we also propose a forensic methodology of ReFS journaling and develop a tool, Awesome ReFS Investigation tool (ARIN), which is an open-source for analyzing the ReFS journal. These outcomes may provide considerable assistance to a forensic examiner trying to investigate ReFS volumes."
+ },
+ {
+  "title": "Reverse engineering of ReFS",
+  "year": 2019,
+  "doi": "10.1016/j.diin.2019.07.004",
+  "arxiv": null,
+  "venue": "Digital Investigation",
+  "type": "article",
+  "lang": "en",
+  "cites": 17,
+  "abstract": "File system forensics is an important part of Digital Forensics. Investigators of storage media have traditionally focused on the most commonly used file systems such as NTFS, FAT, ExFAT, Ext2-4, HFS+, APFS, etc. NTFS is the current file system used by Windows for the system volume, but this may change in the future. In this paper we will show the structure of the Resilient File System (ReFS), which has been available since Windows Server 2012 and Windows 8. The main purpose of ReFS is to be used on storage spaces in server systems, but it can also be used in Windows 8 or newer. Although ReFS is not the current standard file system in Windows, while users have the option to create ReFS file systems, digital forensic investigators need to investigate the file systems identified on a seized media. Further, we will focus on remnants of non-allocated metadata structures or attributes. This may allow metadata carving, which means searching for specific attributes that are not allocated. Attributes found can then be used for file recovery. ReFS uses superblocks and checkpoints in addition to a VBR, which is different from other Windows file systems. If the partition is reformatted with another file system, the backup superblocks can be used for partition recovery. Further, it is possible to search for checkpoints in order to recover both metadata and content. Another concept not seen for Windows file systems, is the sharing of blocks. When a file is copied, both the original and the new file will share the same content blocks. If the user changes the copy, new data runs will be created for the modified content, but unchanged blocks remain shared. This may impact file carving, because part of the blocks previously used by a deleted file might still be in use by another file. The large default cluster size, 64 KiB, in ReFS v1.2 is an advantage when carving for deleted files, since most deleted files are less than 64 KiB and therefore only use a single cluster. For ReFS v3.2 this advantage has decreased because the standard cluster size is 4 KiB. Preliminary support for ReFS v1.2 has been available in EnCase 7 and 8, but the implementation has not been documented or peer-reviewed. The same is true for Paragon Software, which recently added ReFS support to their forensic product. Our work documents how ReFS v1.2 and ReFS v3.2 are structured at an abstraction level that allows digital forensic investigation of this new file system. At the time of writing this paper, Paragon Software is the only digital forensic tool that supports ReFS v3.x. It is the most recent version of the ReFS file system that is most relevant for digital forensics, as Windows automatically updates the file system to the latest version on mount. This is why we have included information about ReFS v3.2. However, it is possible to change a registry value to avoid updating. The latest ReFS version observed is 3.4, but the information presented about 3.2 is still valid. In any criminal case, the investigator needs to investigate the file system version found."
+ },
+ {
+  "title": "Towards climate resilient urban energy systems: a review",
+  "year": 2020,
+  "doi": "10.1093/nsr/nwaa134",
+  "arxiv": null,
+  "venue": "National Science Review",
+  "type": "review",
+  "lang": "en",
+  "cites": 217,
+  "abstract": "Climate change and increased urban population are two major concerns for society. Moving towards more sustainable energy solutions in the urban context by integrating renewable energy technologies supports decarbonizing the energy sector and climate change mitigation. A successful transition also needs adequate consideration of climate change including extreme events to ensure the reliable performance of energy systems in the long run. This review provides an overview of and insight into the progress achieved in the energy sector to adapt to climate change, focusing on the climate resilience of urban energy systems. The state-of-the-art methodology to assess impacts of climate change including extreme events and uncertainties on the design and performance of energy systems is described and discussed. Climate resilience is an emerging concept that is increasingly used to represent the durability and stable performance of energy systems against extreme climate events. However, it has not yet been adequately explored and widely used, as its definition has not been clearly articulated and assessment is mostly based on qualitative aspects. This study reveals that a major limitation in the state-of-the-art is the inadequacy of climate change adaptation approaches in designing and preparing urban energy systems to satisfactorily address plausible extreme climate events. Furthermore, the complexity of the climate and energy models and the mismatch between their temporal and spatial resolutions are the major limitations in linking these models. Therefore, few studies have focused on the design and operation of urban energy infrastructure in terms of climate resilience. Considering the occurrence of extreme climate events and increasing demand for implementing climate adaptation strategies, the study highlights the importance of improving energy system models to consider future climate variations including extreme events to identify climate resilient energy transition pathways."
+ },
+ {
+  "title": "Detecting Ransomware via Gaussian Algorithm-Based Analysis of File System IRP Patterns on Windows OS",
+  "year": 2024,
+  "doi": "10.36227/techrxiv.172902599.98290951/v1",
+  "arxiv": null,
+  "venue": "TechRxiv",
+  "type": "preprint",
+  "lang": "en",
+  "cites": 0,
+  "abstract": "The rapid evolution of ransomware poses an increasing threat to information security, with malicious actors deploying advanced techniques to evade traditional detection systems. Introducing a method for ransomware detection that leverages Gaussian algorithms for classifying low-level file system I/O Request Packet (IRP) patterns offers a novel and statistically grounded approach to identify deviations in system behavior. The methodology captures abnormal IRP sequences that signify ransomware activity, outperforming conventional signaturebased and heuristic detection techniques, especially when dealing with zero-day ransomware variants. A controlled experimental environment demonstrated the effectiveness of this approach, achieving high detection rates and minimizing false positives. Additionally, the model's adaptability to dynamic ransomware behavior positions it as a robust solution for environments where early intervention is critical. Results indicate that the Gaussian algorithm-based model provides a scalable and efficient method for real-time detection of ransomware, significantly enhancing the capabilities of modern cybersecurity frameworks."
+ },
+ {
+  "title": "Ransomware Detection on Windows Systems Using File System Activity Monitoring and a Hybrid XGBoost-Isolation Forest Approach",
+  "year": 2024,
+  "doi": "10.22541/au.172893916.67101182/v1",
+  "arxiv": null,
+  "venue": "Authorea",
+  "type": "preprint",
+  "lang": "en",
+  "cites": 45,
+  "abstract": "Ransomware has rapidly evolved into one of the most significant cybersecurity threats, with the ability to encrypt critical data and demand ransoms, causing substantial financial and operational damage to organizations worldwide. The novel approach presented in this paper addresses the limitations of traditional signature-based detection methods through a hybrid model that combines supervised and unsupervised machine learning techniques, offering enhanced accuracy in identifying both known and previously unseen ransomware variants. Through real-time monitoring of file system activities on Windows environments, the model utilizes XGBoost for classifying known ransomware behaviors while leveraging Isolation Forest to detect anomalous activities indicative of novel threats. The experimental results demonstrate that the hybrid model achieves high detection accuracy, reduces false positives, and scales efficiently in dynamic environments with varying system loads, making it a viable solution for proactive ransomware mitigation. Moreover, the ability to generalize across zero-day ransomware variants provides a robust defense mechanism against evolving cyber threats. Overall, the proposed hybrid model offers a significant advancement in the field of ransomware detection, bridging the gap between traditional and contemporary detection strategies."
+ },
+ {
+  "title": "Dynamic games for secure and resilient control system design",
+  "year": 2020,
+  "doi": "10.1093/nsr/nwz218",
+  "arxiv": null,
+  "venue": "National Science Review",
+  "type": "article",
+  "lang": "en",
+  "cites": 68,
+  "abstract": "Modern control systems are featured by their hierarchical structure composed of cyber, physical and human layers. The intricate dependencies among multiple layers and units of modern control systems require an integrated framework to address cross-layer design issues related to security and resilience challenges. To this end, game theory provides a bottom-up modeling paradigm to capture the strategic interactions among multiple components of the complex system and enables a holistic view to understand and design cyber-physical-human control systems. In this review, we first provide a multi-layer perspective toward increasingly complex and integrated control systems and then introduce several variants of dynamic games for modeling different layers of control systems. We present game-theoretic methods for understanding the fundamental tradeoffs of robustness, security and resilience and developing a cross-layer approach to enhance the system performance in various adversarial environments. This review also includes three quintessential research problems that represent three research directions where dynamic game approaches can bridge between multiple research areas and make significant contributions to the design of modern control systems. The paper is concluded with a discussion on emerging areas of research that crosscut dynamic games and control systems."
+ },
+ {
+  "title": "Ransomware Detection on Windows Using File System Activity Monitoring and a Hybrid Isolation Forest-XGBoost Model",
+  "year": 2024,
+  "doi": "10.21203/rs.3.rs-5257558/v1",
+  "arxiv": null,
+  "venue": "Research Square",
+  "type": "preprint",
+  "lang": "en",
+  "cites": 49,
+  "abstract": "Ransomware has become one of the most prevalent and dangerous cybersecurity threats, capable of encrypting critical files and demanding ransom payments within minutes of infection. A novel hybrid detection system is proposed that combines Isolation Forest for anomaly detection with XGBoost for classification, addressing the limitations of traditional signature-based approaches and enhancing early-stage detection capabilities. The system continuously monitors file system activities, extracting features indicative of ransomware behavior, and processes them through a machine learning pipeline designed to identify both known and novel ransomware variants in real-time. Experimental evaluation demonstrates that the system achieves high accuracy in detecting ransomware with minimal false positives and low detection latency, making it suitable for deployment in enterprise environments where rapid response is critical. The ability to handle large volumes of file system data while maintaining precision and adaptability highlights the system's scalability and robustness in combating evolving ransomware threats. This research significantly contributes to the field of cybersecurity, offering a practical and efficient approach for protecting Windows-based systems from ransomware attacks."
+ },
+ {
+  "title": "Storage",
+  "year": 2018,
+  "doi": "10.1002/9781119549277.ch4",
+  "arxiv": null,
+  "venue": "Wiley eBooks",
+  "type": "book-chapter",
+  "lang": "en",
+  "cites": 0,
+  "abstract": "This chapter helps the readers to understand the what/why/how of new storage technologies in Windows Server 2016. These technologies include file systems, data deduplication, storage spaces, storage replica, and storage quality of service (QoS). The two primary file systems for use in Windows Server 2016 are new technology file system (NTFS) and resilient file system (ReFS). Storage Spaces is the virtualized storage solution built into Windows Server. It integrates with failover clustering and cluster shared volumes (CSVs) for scale-out file server implementations. Storage replica is a data replication technology that syncs data from server to server or from cluster to cluster. It has several prerequisites and the chapter describes all these. The developers need to pay close attention to the prerequisites before they start their deployment. After developers deploy new storage technologies, they need to keep them running. The chapter finally explains the readers about how to maintain the storage technologies."
+ },
+ {
+  "title": "Climate resilient interconnected infrastructure: Co-optimization of energy systems and urban morphology",
+  "year": 2021,
+  "doi": "10.1016/j.apenergy.2020.116430",
+  "arxiv": null,
+  "venue": "Applied Energy",
+  "type": "article",
+  "lang": "en",
+  "cites": 162,
+  "abstract": "Co-optimization of urban morphology and distributed energy systems is key to curb energy consumption and optimally exploit renewable energy in cities. Currently available optimization techniques focus on either buildings or energy systems, mostly neglecting the impact of their interactions, which limits the renewable energy integration and robustness of the energy infrastructure; particularly in extreme weather conditions. To move beyond the current state-of-the-art, this study proposes a novel methodology to optimize urban energy systems as interconnected urban infrastructures affected by urban morphology. A set of urban morphologies representing twenty distinct neighborhoods is generated based on fifteen influencing parameters. The energy performance of each urban morphology is assessed and optimized for typical and extreme warm and cold weather datasets in three time periods from 2010 to 2039, 2040 to 2069, and 2070 to 2099 for Athens, Greece. Pareto optimization is conducted to generate an optimal energy system and urban morphology. The results show that a thus optimized urban morphology can reduce the levelized cost for energy infrastructure by up to 30%. The study reveals further that the current building form and urban density of the modelled neighborhoods will lead to an increase in the energy demand by 10% and 27% respectively. Furthermore, extreme climate conditions will increase energy demand by 20%, which will lead to an increment in the levelized cost of energy infrastructure by 40%. Finally, it is shown that co-optimization of both urban morphology and energy system will guarantee climate resilience of urban energy systems with a minimum investment."
+ },
+ {
+  "title": "Conceptualising a resilient cooling system: A socio-technical approach",
+  "year": 2021,
+  "doi": "10.1016/j.cacint.2021.100065",
+  "arxiv": null,
+  "venue": "City and Environment Interactions",
+  "type": "article",
+  "lang": "en",
+  "cites": 39,
+  "abstract": "Prolonged and/or extreme heat has become a natural hazard that presents a significant risk to humans and the buildings, technologies, and infrastructure on which they have previously relied on to provide cooling. This paper presents a conceptual model of a resilient cooling system centred on people, the socio-cultural-technical contexts they inhabit, and the risks posed by the temperature hazard. An integrative literature review process was used to undertake a critical and comprehensive evaluation of published research and grey literature with the objective of adding clarity and detail to the model. Two databases were used to identify risk management and natural hazard literature in multiple disciplines that represent subcomponents of community resilience (social, economic, institutional, infrastructure and environment systems). This review enabled us to characterise in more detail the nature of the temperature hazard, the functionality characteristics of a resilient cooling system, and key elements of the four subsystems: people, buildings, cooling technologies and energy infrastructure. Six key messages can be surmised from this review, providing a guide for future work in policy and practice."
+ },
+ {
+  "title": "Improving the resiliency of IoT systems",
+  "year": 2021,
+  "doi": "10.17077/etd.006011",
+  "arxiv": null,
+  "venue": null,
+  "type": "dissertation",
+  "lang": "en",
+  "cites": 1,
+  "abstract": "Internet of Things (IoT), as a new emerging technology, has gained a foothold in many different domains such as smart home, health care, and industrial manufacturing for its customization capability to meet varying application domain needs. Such customization is mostly realized through programmable IoT platforms, where seamless automation tasks are performed using various IoT apps to increase the productivity of the systems. Prior work has shown that there are several vulnerabilities associated with the misbehavior in these IoT apps which expose such IoT platforms to a variety of security, privacy, and safety threats. In an attempt to identify/prevent such misbehavior, however, those solutions suggested so far still suffer from one or more of the following limitations: (a) requiring a significant amount of human intervention; (b) only designed for analyzing IoT apps in isolation and thus not suitable for mitigating misbehavior involving multiple apps in concert; (c) lacking more precise analysis (i.e., they tend to have higher false positives); (d) only addressing a limited number of misbehavior classes; and (e) using a restricted form of ground truth (representing the misbehavior) make them not expressive enough to capture the complexities of misbehaviors.In this study, we first propose two techniques, called EXPAT and PATRIoT, addressing those limitations in the prior solutions and demonstrate some empirical evaluation of our techniques indicating that they can effectively mitigate the misbehavior in the programmable IoT systems while incurring only a moderate overhead. We then investigate a class of vulnerabilities in the implementations of a security mechanism — RSA PKCS#1-v1.5 signature verification — that underlies many security guarantees in the loT systems. These vulnerabilities are variants of Bleichenbacher-style low public exponent RSA signature forgery, which occurs when a signature verification implementation leaves a significant area of the signature’s encoded message unchecked, while the signer’s public key uses a low public exponent. To detect such vulnerabilities, our proposed approach, called MORPHEUS, features a formally verified implementation of RSA PKCS#1-v1.5 signature verification, acting as the oracle to detect bugs in implementation under test. MORPHEUS works in a black box fashion and thus is a programming language agnostic framework to target various implementations. We have used MORPHEUS to test against 45 PKCS#1-v1.5 signature verification implementations and dis- covered 6 implementations are susceptible to the variants of the Bleichenbacher-style low public exponent RSA signature forgery, 1 implementation with buffer overflow attack, 33 implementations with incompatibility issue, and 8 implementations with minor leniencies. All our findings have been responsibly disclosed to the affected vendors and 12 new CVEs have been assigned to the immediately exploitable ones."
+ },
+ {
+  "title": "Efficient Recovery of Deleted Data and Metadata from NTFS and ReFS File",
+  "year": 2026,
+  "doi": "10.55041/ijsrem55975",
+  "arxiv": null,
+  "venue": "INTERANTIONAL JOURNAL OF SCIENTIFIC RESEARCH IN ENGINEERING AND MANAGEMENT",
+  "type": "article",
+  "lang": "en",
+  "cites": 0,
+  "abstract": "Data loss resulting from accidental deletion, file system corruption, malware attacks, ransomware incidents, and unexpected system failures continues to present a significant challenge in modern Windows-based computing environments. As digital storage systems increasingly support critical personal, organizational, and enterprise data, the consequences of data loss have become more severe, affecting operational continuity, legal compliance, and forensic investigations. Although numerous data recovery solutions are currently available, the majority of these tools focus primarily on restoring raw file content and often neglect the recovery of associated metadata such as file names, timestamps, directory hierarchy, access permissions, ownership details, and security descriptors. Metadata plays a vital role in preserving contextual accuracy, forensic validity, and auditability of recovered data, particularly in investigative and compliance-driven scenarios. This paper presents a comprehensive metadata-aware recovery framework specifically designed for Windows file systems, namely NTFS and ReFS. The proposed approach leverages file system–specific internal structures, including the Master File Table (MFT) in NTFS and copy-on-write metadata trees in ReFS, to recover deleted files along with their associated metadata. A unified metadata correlation and validation engine is employed to ensure consistency, accuracy, and forensic reliability of recovered records by cross-verifying multiple metadata attributes. The framework operates in a read-only manner to maintain forensic integrity and prevent evidence contamination. Key Terms - NTFS, ReFS, Metadata Recovery, Data Recovery, Digital Forensics, Windows File Systems, Master File Table (MFT), Copy-on-Write, File System Metadata, Integrity Streams."
+ },
+ {
+  "title": "Behavioral malware detection and classification using Windows Prefetch files",
+  "year": 2019,
+  "doi": "10.17918/xxb4-yt36",
+  "arxiv": null,
+  "venue": "iDEA - Drexel University Institutional Repository",
+  "type": "dissertation",
+  "lang": "en",
+  "cites": 1,
+  "abstract": "The advent of modern polymorphic and metamorphic malware, which encrypt or change their code when they replicate, rendered static signature detectors and classifiers less effective and gave rise to techniques that analyze the behavior of programs to detect and classify malware. Behavioral malware detectors and classifiers use run-time features to capture execution characteristics of running applications and are designed to overcome the shortcomings of static signature techniques. However, behavioral techniques introduce new challenges, for example, they need to be a) effective at attaining low false positive rates in a realistic setting, b) adaptive at maintaining their effectiveness as hosts change over time, and c) resilient against evasive malware that imitate the behavior of benign programs to avoid detection. This dissertation describes an adaptive and resilient malware detector and classifier based on behavioral data extracted from Microsoft Windows Prefetch files. The system detects and classifies malware with high accuracy, few false positives, and low overhead, but also adapts to changes in the monitored hosts, and is resilient against evasive malware. The malware detector uses an online algorithm to adapt to changes in the host Windows platforms over time. Moreover, the detector includes a defense mechanism against evasive mimicry malware. The malware classifier aims to improve on the state-of-art by classifying common and rare families with high classification accuracy and adapting to newly discovered malware samples and families. Extensive experiments are conducted to evaluate the effectiveness and performance of the detector and classifier, the efficiency of the online adaptation algorithm to learn new behavioral signatures, and the resilience of the techniques against mimicry malware. The novelty of the work lies in a) building a behavioral malware detector and classifier using dynamic features extracted from Microsoft Windows Prefetch files, b) creating a malware detector that is robust to mimicry attacks, and c) building an extensive experimental framework to evaluate the malware detector and classifier on a large collection of data."
+ },
+ {
+  "title": "Automated Ransomware Detection Using Windows File System Activity Monitoring and a Novel Machine Learning Approach",
+  "year": 2024,
+  "doi": "10.22541/au.172893987.71304373/v1",
+  "arxiv": null,
+  "venue": "Authorea",
+  "type": "preprint",
+  "lang": "en",
+  "cites": 7,
+  "abstract": "Ransomware has become a significant cybersecurity threat, targeting users and organizations through the encryption of critical files and demanding ransom payments for their recovery. Traditional detection methods, relying heavily on static signatures, often fail to identify novel ransomware variants, necessitating more adaptive and behavior-based approaches. In this work, a hybrid detection system combining Isolation Forest for anomaly detection and XGBoost for classification is proposed, enabling real-time monitoring of file system activities to detect ransomware with high precision. This method leverages the unique behaviors of ransomware, such as abnormal file modifications and encryption, allowing it to identify threats before significant damage occurs. The results demonstrate the system's ability to detect a wide range of ransomware variants, even those previously unseen, while maintaining low false positive rates, making it suitable for deployment in both enterprise and smaller-scale environments. Additionally, the system's architecture ensures scalability and efficient performance, enabling its integration into diverse operational settings where real-time detection is critical."
+ },
+ {
+  "title": "Resilient cooling strategies – A critical review and qualitative assessment",
+  "year": 2021,
+  "doi": "10.1016/j.enbuild.2021.111312",
+  "arxiv": null,
+  "venue": "Energy and Buildings",
+  "type": "article",
+  "lang": "en",
+  "cites": 216,
+  "abstract": "The global effects of climate change will increase the frequency and intensity of extreme events such as heatwaves and power outages, which have consequences for buildings and their cooling systems. Buildings and their cooling systems should be designed and operated to be resilient under such events to protect occupants from potentially dangerous indoor thermal conditions. This study performed a critical review on the state-of-the-art of cooling strategies, with special attention to their performance under heatwaves and power outages. We proposed a definition of resilient cooling and described four criteria for resilience—absorptive capacity, adaptive capacity, restorative capacity, and recovery speed —and used them to qualitatively evaluate the resilience of each strategy. The literature review and qualitative analyses show that to attain resilient cooling, the four resilience criteria should be considered in the design phase of a building or during the planning of retrofits. The building and relevant cooling system characteristics should be considered simultaneously to withstand extreme events. A combination of strategies with different resilience capacities, such as a passive envelope strategy coupled with a low-energy space-cooling solution, may be needed to obtain resilient cooling. Finally, a further direction for a quantitative assessment approach has been pointed out."
+ },
+ {
+  "title": "Reliability validation for file system interpretation",
+  "year": 2021,
+  "doi": "10.1016/j.fsidi.2021.301174",
+  "arxiv": null,
+  "venue": "Forensic Science International Digital Investigation",
+  "type": "article",
+  "lang": "en",
+  "cites": 18,
+  "abstract": "This paper examines current best practices for Digital Forensic (DF) tool and method validation in the context of file system interpretation for digital evidence. In order to meet the legal and scientific requirements in criminal procedures file system (FS) reverse engineering (RE) is a necessity. Currently, there is no standard procedure for reliability testing of FS RE. Ideal validation requirements exist, but they are on high-level and practical implementation is missing. In this paper we propose a formal reliability validation procedure for file system reverse engineering, documenting the forensic process, including the tools used, ensuring reliability and reproducibility of the method and the results. The procedure is based on legal and scientific criteria and tested against file system reverse engineering methods. It is applicable to all types of reverse engineering methods in digital forensics."
+ },
+ {
+  "title": "Oxygen evolution electrocatalysis resilient to voltage fluctuations",
+  "year": 2025,
+  "doi": "10.1038/s41893-025-01665-y",
+  "arxiv": null,
+  "venue": "Nature Sustainability",
+  "type": "article",
+  "lang": "en",
+  "cites": 50,
+  "abstract": "Renewable energy sources, such as solar and wind power, fluctuate on timescales of seconds to hours. Harnessing such intermittent energy to drive chemical synthesis represents a major challenge, as conventional 3 d -block metal catalysts are prone to degradation even under small variations in operating potential. Here we report an electrochemical oxygen evolution reaction system that is tolerant to voltage fluctuations through the design of catalytic pathways. By leveraging the redox chemistry of manganese oxide, we integrated the Guyard reaction (4Mn 2+ + Mn 7+ → 5Mn 3+ ) as a regeneration pathway into the catalytic cycle. Unlike other 3 d -block metal catalysts, which rapidly degrade under fluctuating conditions, the constructed manganese oxide system shows resilience to voltage fluctuations by alternating between decomposition and regeneration. When the voltage is switched between 1.68 and 3.00 V repeatedly, the catalyst can maintain an oxygen evolution reaction at pH 2 for more than 2,000 h, highlighting the importance of pathway design for sustainable energy conversion from intermittent renewable sources."
+ }
+]

@@ -1,0 +1,156 @@
+[
+ {
+  "id": "A1",
+  "query": "file system performance benchmark ext4 XFS Btrfs",
+  "url": "https://api.openalex.org/works?search=file+system+performance+benchmark+ext4+XFS+Btrfs&filter=from_publication_date%3A2018-01-01&per-page=20",
+  "total": 97,
+  "retrieved": 20
+ },
+ {
+  "id": "A2",
+  "query": "small file metadata performance file system",
+  "url": "https://api.openalex.org/works?search=small+file+metadata+performance+file+system&filter=from_publication_date%3A2018-01-01&per-page=20",
+  "total": 129738,
+  "retrieved": 20
+ },
+ {
+  "id": "A3",
+  "query": "NTFS file system performance",
+  "url": "https://api.openalex.org/works?search=NTFS+file+system+performance&filter=from_publication_date%3A2018-01-01&per-page=20",
+  "total": 2151,
+  "retrieved": 20
+ },
+ {
+  "id": "A4",
+  "query": "ReFS resilient file system Windows",
+  "url": "https://api.openalex.org/works?search=ReFS+resilient+file+system+Windows&filter=from_publication_date%3A2018-01-01&per-page=20",
+  "total": 4960,
+  "retrieved": 20
+ },
+ {
+  "id": "A5",
+  "query": "copy-on-write file system performance",
+  "url": "https://api.openalex.org/works?search=copy-on-write+file+system+performance&filter=from_publication_date%3A2018-01-01&per-page=20",
+  "total": 99694,
+  "retrieved": 20
+ },
+ {
+  "id": "A6",
+  "query": "file system aging fragmentation performance",
+  "url": "https://api.openalex.org/works?search=file+system+aging+fragmentation+performance&filter=from_publication_date%3A2018-01-01&per-page=20",
+  "total": 64993,
+  "retrieved": 20
+ },
+ {
+  "id": "B1",
+  "query": "Windows Subsystem for Linux performance",
+  "url": "https://api.openalex.org/works?search=Windows+Subsystem+for+Linux+performance&filter=from_publication_date%3A2018-01-01&per-page=20",
+  "total": 7909,
+  "retrieved": 20
+ },
+ {
+  "id": "B2",
+  "query": "WSL2 file system 9P virtualization file sharing performance",
+  "url": "https://api.openalex.org/works?search=WSL2+file+system+9P+virtualization+file+sharing+performance&filter=from_publication_date%3A2018-01-01&per-page=20",
+  "total": 4,
+  "retrieved": 4
+ },
+ {
+  "id": "B3",
+  "query": "antivirus overhead file system performance",
+  "url": "https://api.openalex.org/works?search=antivirus+overhead+file+system+performance&filter=from_publication_date%3A2018-01-01&per-page=20",
+  "total": 2069,
+  "retrieved": 20
+ },
+ {
+  "id": "B4",
+  "query": "APFS Apple file system performance",
+  "url": "https://api.openalex.org/works?search=APFS+Apple+file+system+performance&filter=from_publication_date%3A2018-01-01&per-page=20",
+  "total": 223,
+  "retrieved": 20
+ },
+ {
+  "id": "C1",
+  "query": "npm dependency node_modules",
+  "url": "https://api.openalex.org/works?search=npm+dependency+node_modules&filter=from_publication_date%3A2018-01-01&per-page=20",
+  "total": 275,
+  "retrieved": 20
+ },
+ {
+  "id": "C2",
+  "query": "package manager performance JavaScript",
+  "url": "https://api.openalex.org/works?search=package+manager+performance+JavaScript&filter=from_publication_date%3A2018-01-01&per-page=20",
+  "total": 8528,
+  "retrieved": 20
+ },
+ {
+  "id": "C3",
+  "query": "software build performance file system",
+  "url": "https://api.openalex.org/works?search=software+build+performance+file+system&filter=from_publication_date%3A2018-01-01&per-page=20",
+  "total": 453004,
+  "retrieved": 20
+ },
+ {
+  "id": "C4",
+  "query": "git performance large repositories monorepo",
+  "url": "https://api.openalex.org/works?search=git+performance+large+repositories+monorepo&filter=from_publication_date%3A2018-01-01&per-page=20",
+  "total": 155,
+  "retrieved": 20
+ },
+ {
+  "id": "D1",
+  "query": "LLM coding agents software engineering",
+  "url": "https://api.openalex.org/works?search=LLM+coding+agents+software+engineering&filter=from_publication_date%3A2018-01-01&per-page=20",
+  "total": 50757,
+  "retrieved": 20
+ },
+ {
+  "id": "D2",
+  "query": "SWE-agent agent-computer interface",
+  "url": "https://api.openalex.org/works?search=SWE-agent+agent-computer+interface&filter=from_publication_date%3A2018-01-01&per-page=20",
+  "total": 6427,
+  "retrieved": 20
+ },
+ {
+  "id": "D3",
+  "query": "OpenHands software development agents",
+  "url": "https://api.openalex.org/works?search=OpenHands+software+development+agents&filter=from_publication_date%3A2018-01-01&per-page=20",
+  "total": 1557,
+  "retrieved": 20
+ },
+ {
+  "id": "D4",
+  "query": "SWE-bench",
+  "url": "https://api.openalex.org/works?search=SWE-bench&filter=from_publication_date%3A2018-01-01&per-page=20",
+  "total": 9833,
+  "retrieved": 20
+ },
+ {
+  "id": "D5",
+  "query": "agentic software development environment",
+  "url": "https://api.openalex.org/works?search=agentic+software+development+environment&filter=from_publication_date%3A2018-01-01&per-page=20",
+  "total": 972528,
+  "retrieved": 20
+ },
+ {
+  "id": "D6",
+  "query": "sandbox execution environment LLM agents",
+  "url": "https://api.openalex.org/works?search=sandbox+execution+environment+LLM+agents&filter=from_publication_date%3A2018-01-01&per-page=20",
+  "total": 8208,
+  "retrieved": 20
+ },
+ {
+  "id": "D7",
+  "query": "parallel coding agents git worktree",
+  "url": "https://api.openalex.org/works?search=parallel+coding+agents+git+worktree&filter=from_publication_date%3A2018-01-01&per-page=20",
+  "total": 124,
+  "retrieved": 20
+ },
+ {
+  "id": "D8",
+  "query": "terminal benchmark shell agents tool use",
+  "url": "https://api.openalex.org/works?search=terminal+benchmark+shell+agents+tool+use&filter=from_publication_date%3A2018-01-01&per-page=20",
+  "total": 5779,
+  "retrieved": 20
+ }
+]

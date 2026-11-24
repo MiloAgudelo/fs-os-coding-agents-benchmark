@@ -1,0 +1,222 @@
+[
+ {
+  "title": "Investigation and Optimization of File Hierarchy Size Estimation Methods in APFS (Apple File System)",
+  "year": 2025,
+  "doi": "10.18523/2617-3808.2025.8.205-212",
+  "arxiv": null,
+  "venue": "NaUKMA Research Papers Computer Science",
+  "type": "article",
+  "lang": "en",
+  "cites": 0,
+  "abstract": "File systems are an integral part of modern operating systems, providing the foundation for organizing, storing, and accessing data. The efficiency of a file system plays a critical role in determining software performance, particularly when handling large volumes of data. This study focuses on the research and analysis of optimization methods for scanning the Apple File System (APFS), a modern file system developed by Apple to enhance data access, integrity, and storage management. APFS introduces advanced features such as shared space allocation, B-tree structures, and support for snapshots, which, while improving performance, also pose challenges for efficient scanning.The article explores a range of scanning strategies, including top-level traversal, full system bypass, interactive bypass, and stop-word filtering, as well as serial and parallel processing approaches using Swift Concurrency and Grand Central Dispatch (GCD). Various tools for accessing APFS, such as NSFileManager, URLResourceKey, and du, were utilized to facilitate this analysis. To enable a systematic evaluation of these methods across various file hierarchies, a specialized tool for scanning APFS was developed. The research aims to assess key performance aspects such as speed, scalability, and resource utilization, offering insights into optimizing APFS scanning for improved efficiency.Testing was conducted on four types of file hierarchies: Breadth-First Structure (BFS), Depth-First Structure (DFS), Balanced Tree Structure, and Unbalanced Tree Structure. The results demonstrated the effectiveness of the proposed methods, highlighting their ability to adapt to different structural complexities while maintaining high performance. This validation underscores the practical utility of the developed tool and the potential for these optimization techniques to enhance APFS scanning in real-world applications."
+ },
+ {
+  "title": "INFORMATION ANALYSIS OF THE APFS AND HFS+ FILE SYSTEMS IN THE macOS OPERATING SYSTEM",
+  "year": 2026,
+  "doi": "10.20998/2413-4295.2026.03.02",
+  "arxiv": null,
+  "venue": "Bulletin of the National Technical University «KhPI» Series New solutions in modern technologies",
+  "type": "article",
+  "lang": "en",
+  "cites": 1,
+  "abstract": "This paper presents a comprehensive analysis of the HFS+ and APFS file systems used in the macOS operating system. The architectural features, data organization principles, mechanisms for ensuring data integrity and security, and approaches to disk space management are examined. The structure of HFS+ volumes, journaling mechanisms, and the write-in-place model are analyzed, and their advantages and limitations in the context of modern solid-state storage devices are identified. Particular attention is paid to the innovative features of APFS, including its container-volume hierarchy, Copy-on-Write technology, Space Sharing, snapshots, file cloning, and native multi-key encryption. A comparative analysis of HFS+ and APFS is conducted based on performance, scalability, reliability, support for modern storage media, and data protection capabilities. The practical part of the study was carried out on a macOS 26 Tahoe system equipped with an Apple M1 processor. Using standard macOS utilities such as Disk Utility, diskutil, tmutil, and fdesetup, the APFS container structure, Space Sharing mechanism, snapshots, FileVault encryption, and Signed System Volume functionality were investigated. Based on the obtained results, practical recommendations for administration, monitoring, and disk space optimization in the macOS environment are proposed."
+ },
+ {
+  "title": "A study on the APFS timestamps in MACOS",
+  "year": 2018,
+  "doi": "10.14419/ijet.v7i2.33.13870",
+  "arxiv": null,
+  "venue": "International Journal of Engineering & Technology",
+  "type": "article",
+  "lang": "en",
+  "cites": 2,
+  "abstract": "Background/Objectives: There are not many time analysis studies on High Sierra, the latest macOS (10.13) that has changed the file system from HFS+ toAPFS (Apple File System).Methods/Statistical analysis: In this experiment, we tried various actions of the file and the directory with using the Sierra version of the internal drive and the High Sierra version of the external drive. The ‘mdls’ command and the time attributes of the Finder are used for comparing the metadata.The ‘log show’ command is also used for checking the system time modification. For analyzing the .DS_Store and the db.sqlite files, we used .DS_Store Parser and DB Browser for SQLite.Findings: First of all, we briefly review time synchronization and APFS. And then, we compare the time records of HFS+ with those of APFS with differences. The unified logging file (tracev3) file with using the ‘log show’ command is analyzed and it is confirmed that the relevant log is left when the system time is changed. Next, we performed various actions on the files and directories of Sierra and High Sierra, and compiled the results as the tables. As a result, we found that the accessed time values were not updated well at high Sierra for the performance purpose. Finally, we also found the file attribute values in the DS_Store file in the RecycleBin and the database files in Document Revisions by default, and found that they can be used in forensic analysis.Improvements/Applications: Furthermore, it is necessary to examine and analyze the change of the time attribute of the file when the file and folder are moved or copied with APFS formatted external storage device."
+ },
+ {
+  "title": "ІНФОРМАЦІЙНИЙ АНАЛІЗ ФАЙЛОВИХ СИСТЕМ APFS ТА HFS+ ОПЕРАЦІЙНОЇ СИСТЕМИ macOS",
+  "year": 2026,
+  "doi": null,
+  "arxiv": null,
+  "venue": "Scientific periodicals of Ukraine",
+  "type": "article",
+  "lang": "uk",
+  "cites": 0,
+  "abstract": "This paper presents a comprehensive analysis of the HFS+ and APFS file systems used in the macOS operating system. The architectural features, data organization principles, mechanisms for ensuring data integrity and security, and approaches to disk space management are examined. The structure of HFS+ volumes, journaling mechanisms, and the write-in-place model are analyzed, and their advantages and limitations in the context of modern solid-state storage devices are identified. Particular attention is paid to the innovative features of APFS, including its container-volume hierarchy, Copy-on-Write technology, Space Sharing, snapshots, file cloning, and native multi-key encryption. A comparative analysis of HFS+ and APFS is conducted based on performance, scalability, reliability, support for modern storage media, and data protection capabilities. The practical part of the study was carried out on a macOS 26 Tahoe system equipped with an Apple M1 processor. Using standard macOS utilities such as Disk Utility, diskutil, tmutil, and fdesetup, the APFS container structure, Space Sharing mechanism, snapshots, FileVault encryption, and Signed System Volume functionality were investigated. Based on the obtained results, practical recommendations for administration, monitoring, and disk space optimization in the macOS environment are proposed."
+ },
+ {
+  "title": "File System Forensics: A Comparative Analysis across Operating Systems",
+  "year": 2026,
+  "doi": "10.32628/ijsrst26133178",
+  "arxiv": null,
+  "venue": "International Journal of Scientific Research in Science and Technology",
+  "type": "article",
+  "lang": "en",
+  "cites": 1,
+  "abstract": "File system forensics is a critical area within digital forensics, focusing on the acquisition, examination, and interpretation of data stored within various file systems. Given the centrality of file systems to data storage and access, understanding their structures and behaviors is essential for effective forensic investigations. This paper gives a comprehensive comparative analysis of file system forensics within three leading operating system environments: Windows (NTFS), Linux (ext4), and macOS (APFS). We evaluate each file system based on metadata handling, timestamp resolution, data deletion and recovery processes, journaling, and vulnerability to anti-forensics methods. Our study highlights the forensic strengths and weaknesses inherent in each system and proposes best practices for forensic analysts. These insights aim to guide future developments in forensic tools and methodologies [1][2][3]."
+ },
+ {
+  "title": "Fuzzing File Systems via Two-Dimensional Input Space Exploration",
+  "year": 2019,
+  "doi": "10.1109/sp.2019.00035",
+  "arxiv": null,
+  "venue": "IEEE Symposium on Security and Privacy (S&P)",
+  "type": "conference-paper",
+  "lang": "en",
+  "cites": 124,
+  "abstract": "File systems, a basic building block of an OS, are too big and too complex to be bug free. Nevertheless, file systems rely on regular stress-testing tools and formal checkers to find bugs, which are limited due to the ever-increasing complexity of both file systems and OSes. Thus, fuzzing, proven to be an effective and a practical approach, becomes a preferable choice, as it does not need much knowledge about a target. However, three main challenges exist in fuzzing file systems: mutating a large image blob that degrades overall performance, generating image-dependent file operations, and reproducing found bugs, which is difficult for existing OS fuzzers. Hence, we present JANUS, the first feedback-driven fuzzer that explores the two-dimensional input space of a file system, i.e., mutating metadata on a large image, while emitting image-directed file operations. In addition, JANUS relies on a library OS rather than on traditional VMs for fuzzing, which enables JANUS to load a fresh copy of the OS, thereby leading to better reproducibility of bugs. We evaluate JANUS on eight file systems and found 90 bugs in the upstream Linux kernel, 62 of which have been acknowledged. Forty-three bugs have been fixed with 32 CVEs assigned. In addition, JANUS achieves higher code coverage on all the file systems after fuzzing 12 hours, when compared with the state-of-the-art fuzzer Syzkaller for fuzzing file systems. JANUS visits 4.19x and 2.01x more code paths in Btrfs and ext4, respectively. Moreover, JANUS is able to reproduce 88-100% of the crashes, while Syzkaller fails on all of them."
+ },
+ {
+  "title": "Сравнительный анализ криптографической стойкости и производительности файловых шифрующих систем: ext4/crypto, APFS Encryption и BitLocker",
+  "year": 2026,
+  "doi": null,
+  "arxiv": null,
+  "venue": "CyberLeninK (CyberLeninka)",
+  "type": "article",
+  "lang": "ru",
+  "cites": 0,
+  "abstract": "Relevance. File-system-level encryption has become an integral element of confidential data protection on personal computers and servers. The three dominant operating systems — Linux, macOS, and Windows — provide deeply integrated transparent encryption mechanisms based on different architectural principles and cryptographic primitives. Increasing security requirements for critical information infrastructure facilities and growing volumes of processed data necessitate a systematic comparison of these solutions. Goal. To conduct a comparative analysis of cryptographic strength and to evaluate the performance impact of three widely adopted file encryption systems: ext4/crypto (fscrypt), APFS Encryption, and Microsoft BitLocker. Methods. The study relies on a systematic analysis of architectural models, encryption algorithms, and key management hierarchies. Cryptographic strength is assessed against current attack classes (brute force, integrity manipulation, side-channel attacks, cold boot). The experimental part was carried out using the cross-platform FIO tool on a unified hardware testbed; throughput, IOPS, and latency were measured under typical workloads. Results. It is established that all three systems, in modern configurations employing AES-256-XTS, provide a comparably high level of confidentiality. APFS Encryption demonstrates the strongest key material protection due to hardware isolation within the Secure Enclave; ext4/crypto leads in flexibility of multi-user differentiation; BitLocker excels in centralized administration convenience. The experiments show that encryption overhead is most pronounced under random small-block writes (up to 14.7 % degradation for BitLocker) and minimal under sequential read. Conclusions. The effective choice of an encryption system cannot be based solely on cryptographic properties; it is necessary to consider the hardware platform, user isolation requirements, organizational management model, and acceptable performance degradation. Practical recommendations for deploying the examined mechanisms in governmental and corporate information systems are formulated."
+ },
+ {
+  "title": "Disks, Partitions and File Systems",
+  "year": 2025,
+  "doi": "10.1002/9781394289820.ch4",
+  "arxiv": null,
+  "venue": "Wiley eBooks",
+  "type": "book-chapter",
+  "lang": "en",
+  "cites": 0,
+  "abstract": "To understand file systems it is necessary to understand the physical and logical structures in which they reside. This chapter introduces the physical storage technologies that might be encountered during investigation and also the logical containers, called partitions, in which file systems are generally found. This chapter also introduces the reader to the most common partition table structures, master boot record (MBR) and GUID Partition Table (GPT), which are used to describe the layout of partitions on disk. The chapter also introduces a number of general file system concepts and compares the file systems in this book in terms of their features and storage capacity. This chapter concludes with an introduction to the Sleuth Kit, a set of command line tools available for all major operating systems which perform file system forensics. For those file systems supported by Sleuth Kit, the tool is used to validate the results of the manual analysis conducted in the text."
+ },
+ {
+  "title": "Legal and technical questions of file system reverse engineering",
+  "year": 2022,
+  "doi": "10.1016/j.clsr.2022.105725",
+  "arxiv": null,
+  "venue": "Computer law & security review",
+  "type": "article",
+  "lang": "en",
+  "cites": 10,
+  "abstract": "Reverse engineering of file systems is indispensable for tool testing, accurate evidence acquisition, and correct interpretation of data structures by law enforcement in criminal investigations. This position paper examines emerging techno-legal challenges from the practice of reverse engineering for law enforcement purposes. We demonstrate that this new context creates uncertainties about the legality of tools and methods used for evidence acquisition and the compliance of law enforcement with obligations to protect intellectual property and confidential information. Further identified are gaps between legal provisions and practice related to disclosure and peer-review of sensitive digital forensic methodology, trade secrets in investigations, and governmental vulnerability disclosure. It is demonstrated that reverse engineering of file systems is insufficiently addressed by legislators, which results in a lack of file system interpretation and validation information for law enforcement and their dependence on tools. Outlined are recommendations for further developments of digital forensic regulation."
+ },
+ {
+  "title": "Development of a file system for storing data of an intelligent video surveillance system",
+  "year": 2025,
+  "doi": "10.17586/2226-1494-2025-25-2-253-26",
+  "arxiv": null,
+  "venue": "Scientific and technical journal of information technologies mechanics and optics",
+  "type": "article",
+  "lang": "en",
+  "cites": 0,
+  "abstract": "The article considers the problem of creating a file system with characteristics different from universal ones for storing data of intelligent video surveillance systems. Access to the file system is a determining factor on which the performance of the entire system depends. A fast data bus and a modern processor do not always determine the speed of data operations, but also the hard disk access driver which, accordingly, can limit the system ability to perform basic functions: surveillance, image analysis, detection of images and events. It is necessary to select a more productive server which is expensive, or use a specialized driver to increase the speed of writing and reading on the hard disk. The use of a specialized file system focused on solving one or a limited number of problems can significantly increase the speed of systems in cases where the server is used with the same technical characteristics. In intelligent video surveillance systems, the use of a specialized file system can provide an increase in the speed of image processing and the accuracy of object detection in the video stream, due to the increased speed of reading and writing from the disk. An analysis of existing file systems has shown that the existing solutions do not provide the required speed of working with data in intelligent video surveillance systems when using technical means with the same computing characteristics. In this article, the authors propose a specialized file system for storing data in intelligent video surveillance systems. A file system has been developed that is focused on solving one problem: storing data in intelligent surveillance systems. The developed driver increases the speed of accessing the data on the hard drive. The new file system for storing data in an intelligent video surveillance system works together with a database for one, separate task. A comparison of the speed of writing and reading data using the developed driver and using existing universal drivers made. As a result of the comparison, it has been established that the use of the new driver has increased the speed of writing and reading by 43.4 % relative to NTFS file system. As part of the study, a file system for intelligent video surveillance systems was developed, but similar specialized file systems can be developed for use in other areas where it is necessary to increase the speed (reduce the time) of writing and reading data from the file system."
+ },
+ {
+  "title": "Ext4 and XFS File System Forensic Framework Based on TSK",
+  "year": 2021,
+  "doi": "10.3390/electronics10182310",
+  "arxiv": null,
+  "venue": "Electronics",
+  "type": "article",
+  "lang": "en",
+  "cites": 19,
+  "abstract": "Recently, the number of Internet of Things (IoT) devices, such as artificial intelligence (AI) speakers and smartwatches, using a Linux-based file system has increased. Moreover, these devices are connected to the Internet and generate vast amounts of data. To efficiently manage these generated data and improve the processing speed, the function is improved by updating the file system version or using new file systems, such as an Extended File System (XFS), B-tree file system (Btrfs), or Flash-Friendly File System (F2FS). However, in the process of updating the existing file system, the metadata structure may be changed or the analysis of the newly released file system may be insufficient, making it impossible for existing commercial tools to extract and restore deleted files. In an actual forensic investigation, when deleted files become unrecoverable, important clues may be missed, making it difficult to identify the culprit. Accordingly, a framework for extracting and recovering files based on The Sleuth Kit (TSK) is proposed by deriving the metadata changed in Ext4 file system journal checksum v3 and XFS file system v5. Thereafter, by comparing the accuracy and recovery rate of the proposed framework with existing commercial tools using the experimental dataset, we conclude that sustained research on file systems should be conducted from the perspective of forensics."
+ },
+ {
+  "title": "Forensic Analysis of IoT File Systems for Linux-Compatible Platforms",
+  "year": 2022,
+  "doi": "10.3390/electronics11193219",
+  "arxiv": null,
+  "venue": "Electronics",
+  "type": "article",
+  "lang": "en",
+  "cites": 9,
+  "abstract": "Due to recent developments in IT technology, various IoT devices have been developed for use in various environments, such as card smart TVs, and smartphones Communication between IoT devices has become possible. Various IoT devices are found in homes and in daily life, and IoT technologies are being combined with vehicles, power, and wearables, amongst others. Although the usage of IoT devices has increased, the level of security technology applied to IoT devices is still insufficient. There is sensitive information stored inside IoT devices, such as personal information and usage history, so if security accidents happen, such as data leakage, it can be very damaging for users. Since research on data storage and acquisition in IoT devices is very important, in this paper we conducted a security analysis, from a forensic perspective, on IoT platform file systems used in various environments. The analysis was conducted on two mechanical platforms: Tizen (VDFS) and Linux (JFFS2 and UBIFS). Through file system metadata analysis, file system type, size, list of files and folders, deleted file information were obtained so that we could analyze file system structure with the obtained information. We also used the obtained information to check the recoverability of deleted data to investigate the recovery plan. In this study, we explain the characteristics of platforms used in various environments, and the characteristics of data stored in each platform. By analyzing the security issues of data stored during platform communications, we aimed to help in solving the problems affecting devices. In addition, we explain the analysis method for file system forensics so that it can be referred to in other platform forensics."
+ },
+ {
+  "title": "Implementation of High Integrity File System for Serial Flash Memories",
+  "year": 2019,
+  "doi": null,
+  "arxiv": null,
+  "venue": "Theseus (Ammattikorkeakoulujen)",
+  "type": "dissertation",
+  "lang": "en",
+  "cites": 0,
+  "abstract": "The invention of flash memory at Toshiba in 1980 had a great effect on development of computer storages. Accessing performance was improved with flash storage over hard disk drive, and the new type of storage quickly became the popular choice for secondary storage. With the new type of storage device, new file systems were designed specifically to get the most optimization of its characteristics. One important attribute flash technology has is that the number of erase cycles for each memory block is limited; passing this limit, the memory cell is no longer reliable to store data. In embedded systems, the host should have a scheme to deal with this limitation of flash storage, to prolong the lifetime of the device. It is only logical to implement a such feature along with the file system, thus allowing files organization and wear issue awareness in the same design. \\n \\nThe objective of this thesis is to propose a file system design that is not only simple and does not require much resources in embedded systems, but also provide an approach for wear leveling in flash memory. Embedded systems are prone to unexpected power failure, thus another goal the file system design needs to address is ensuring data integrity in such conditions. \\n \\nThe hardware used for the development were Raspberry Pi as computer host and raw NOR flash which can be controlled over SPI communication lines. The file system was written in C programming language, thus a C SPI library for Raspberry Pi was required to provide API for communicate over SPI protocol, which was WiringPi library. \\n \\nDifferences in the design of the file systems can affect the performance and functionality of the underlying storage medium. With the correct choice of design, certain file systems are more suitable for flash storages than others. Therefore, choosing the file system for a system must always comply with the purpose of the application as well as the targeted storage de-vice in use."
+ },
+ {
+  "title": "The Security War in File Systems: An Empirical Study from A Vulnerability-centric Perspective",
+  "year": 2023,
+  "doi": "10.1145/3606020",
+  "arxiv": null,
+  "venue": "ACM Transactions on Storage",
+  "type": "article",
+  "lang": "en",
+  "cites": 4,
+  "abstract": "This article presents a systematic study on the security of modern file systems, following a vulnerability-centric perspective. Specifically, we collected 377 file system vulnerabilities committed to the CVE database in the past 20 years. We characterize them from four dimensions: why the vulnerabilities appear, how the vulnerabilities can be exploited, what consequences can arise, and how the vulnerabilities are fixed. This way, we build a deep understanding of the attack surfaces faced by file systems, the threats imposed by the attack surfaces, and the good and bad practices in mitigating the attacks in file systems. We envision that our study will bring insights towards the future development of file systems, the enhancement of file system security, and the relevant vulnerability-mitigating solutions."
+ },
+ {
+  "title": "Apples, oranges and lemons: public sector debt statistics in the 21st century",
+  "year": 2020,
+  "doi": "10.1186/s40854-020-00193-2",
+  "arxiv": null,
+  "venue": "Financial Innovation",
+  "type": "article",
+  "lang": "en",
+  "cites": 6,
+  "abstract": "In both academic research and policymaking, public sector debt and debt-to-GDP ratios are relied on for a multitude of important economic, political and socioeconomic decisions, especially as public sector balance sheets expand to an unprecedented size in the midst of the 2019–2020 COVID pandemic. The reliance on available data from reputable sources often overlooks the question of whether the denominator in this ratio is accurately measured or how well the denominator is understood by the audience interpreting it. Building on past work in international financial statistics, and making use of a unique and newly created dataset on media reporting of public sector debt, the purpose of this article is to examine the quality, accuracy, interpretation and overall meaningfulness of public sector financial statistics. The main findings suggest thati)most of the world’s governments still do not seem to feel sufficient pressure to voluntarily provide comprehensive financial statistics based on well-defined modern methodological frameworks andii)high profile financial statistics, which are reported, have become increasingly numerous and complicated, making it difficult for non-experts to know which is most appropriate in the context of their analysis."
+ },
+ {
+  "title": "Mind the slack? Reassessing the relevance of file slack in modern forensic investigations",
+  "year": 2026,
+  "doi": "10.1016/j.fsidi.2026.302123",
+  "arxiv": null,
+  "venue": "Forensic Science International Digital Investigation",
+  "type": "article",
+  "lang": "en",
+  "cites": 0,
+  "abstract": "File slack space has long been regarded as a potential source of residual data in digital forensic investigations. While prior work has established that slack exists in meaningful quantities on production systems and can be exploited for data hiding, the question of whether modern filesystem's own operations actually produce residual data in slack regions has not been systematically examined across today's diverse filesystem and operating system landscape. This paper presents a cross-platform empirical study of file slack space behavior across 12 filesystem implementations on Linux, macOS, and Windows. Through controlled detection and persistence experiments we examine whether residual data occurs in slack space and whether it survives common filesystem operations. Under these controlled conditions, the default filesystems of the three desktop platforms tested (NTFS on Windows, APFS on macOS, ext4 on Linux) cleared both RAM slack and drive slack across all tested file creation and modification scenarios. Beyond these defaults, behavior diverged substantially: FAT-based filesystems preserved drive slack, Copy-on-Write filesystems introduced ”ghost slack” through block relocation, and the same filesystem specification yielded different slack behavior across operating systems and driver implementations. These findings demonstrate that slack space behavior is governed by the interplay of filesystem type, operating system, and driver implementation, and that its forensic value must be assessed on a per-configuration basis rather than assumed. We release our experimentation framework as open-source to support reproducibility."
+ },
+ {
+  "title": "Design and performance of a robotic arm for farm use",
+  "year": 2019,
+  "doi": "10.25165/j.ijabe.20191201.3721",
+  "arxiv": null,
+  "venue": "International journal of agricultural and biological engineering",
+  "type": "article",
+  "lang": "en",
+  "cites": 46,
+  "abstract": "Smart technology which is the backbone of high-efficiency production opens a new horizon in sustainable agriculture. Nowadays, harvesting the heavy-weight crops is considered an arduous job, specifically in Japan which has faced a serious labor shortage in agricultural fields. In this study, a development procedure and evaluation of a 4-degrees-of-freedom articulated robotic arm is presented, and it provides an appropriate infrastructure to develop a smart harvesting robotic system for heavy-weight crops such as pumpkin, watermelon, melon, and cabbage. This robotic arm designed as an actuating unit of a robot tractor for the agricultural outdoor environment. In this regard, different degree of freedom was evaluated under consideration of economic and technical indexes to find an optimized mechanism. The controlling algorithm of the system was developed by consideration of kinematic and dynamic aspects of the real-world condition. A special harvesting methodology was developed based on optimum harvesting conditions. A controlling unit was developed by using PLC system. Experimental performance, accuracy, payload per weight, and repeatability of the system were measured. The payload per weight, overall average accuracy, and overall average repeatability of the robot were 0.21, 1.85 mm, and ±0.51 mm, respectively. The results indicated that the developed system had a front access, harvesting length, and workspace volume of 2.024 m, 1.36 m, and 8.27 m3, respectively. One of the significant advantages of the proposed robotic arm is its capability to use in different industries with minimum modifications."
+ },
+ {
+  "title": "Building the Corporate Memory: A RAG-Based Chatbot for Contextual Retrieval from Unstructured Service Reports : Architecture and Inference Optimization on Apple Silicon Hardware",
+  "year": 2025,
+  "doi": null,
+  "arxiv": null,
+  "venue": "Theseus (Ammattikorkeakoulujen)",
+  "type": "dissertation",
+  "lang": "en",
+  "cites": 0,
+  "abstract": "This thesis addresses the problem of knowledge loss in the maritime service industry caused by unstructured field service reports. The goal was to develop and evaluate a privacy-preserving, locally hosted chatbot that functions as an organizational memory system by making thousands of historical service reports searchable in natural language. A Retrieval-Augmented Generation (RAG) architecture was implemented using the Mistral-Large-Instruct-2411 model running entirely on a Mac Studio M3 Ultra. Generic inference framework (Hugging Face Transformers) failed due to out-of-memory errors during generation despite successful model loading. Domain-Adaptive Pre-training (DAPT) was tested and rejected in favor of RAG due to excessive resource demands. The viable solution combined 4-bit quantization with the Apple-Silicon-native mlx-lm framework, reducing peak memory footprint by 70 % (from 250.9 GB to 74.65 GB) and increasing token generation speed from 2.6 to 7.9 tokens/second, thereby enabling interactive performance on a single workstation. Evaluation shows high contextual accuracy, strict prompt adherence, and practical response times. The results confirm that powerful, fully local LLM systems are feasible for Kongsberg enterprise, offering a secure and cost-effective on-premises alternative to public cloud solutions for preserving and leveraging institutional knowledge. This thesis was conducted in collaboration with Kongsberg Maritime Finland OY, Rauma, leveraging their resources and proprietary data. The necessary high-performance computing equipment was provided by RoboAI Academy."
+ },
+ {
+  "title": "Creating a Map of User Data in NTFS to Improve File Carving",
+  "year": 2019,
+  "doi": "10.1007/978-3-030-28752-8_8",
+  "arxiv": null,
+  "venue": "IFIP advances in information and communication technology",
+  "type": "conference-paper",
+  "lang": "en",
+  "cites": 9,
+  "abstract": null
+ },
+ {
+  "title": "Detection of Harmonic and Interharmonics Contents in Water Desalination Plants' Distribution System Based on Deep Learning Algorithms",
+  "year": 2025,
+  "doi": "10.1002/ese3.70251",
+  "arxiv": null,
+  "venue": "Energy Science & Engineering",
+  "type": "article",
+  "lang": "en",
+  "cites": 0,
+  "abstract": "Water desalination plants are significant consumers of electric power, making them some of the largest energy users in power grids. Their electricity consumption presents an urgent challenge for efficient and sustainable operation, and they are among the most power‐quality‐threatening customers for utilities. This study presents three distinct strategies to enhance prediction accuracy and extend forecasting horizons, aiming to reduce algorithmic and hardware delays. Additionally, it suggests effective methods to compensate for voltage fluctuations, voltage flicker, and dips arising from desalination plants. The paper also discusses forecasting harmonics and interharmonics in current signals. Furthermore, it integrates the above techniques into a comprehensive computing system, along with an active power filter (APF) scheme, within the Simulink framework. A comparison is drawn between the performance of predictive techniques in an APF and a conventional, non‐predictive APF. The proposed data augmentation method successfully increases prediction accuracy. By effectively forecasting upcoming waveforms, it reduces algorithmic and hardware delays. These techniques are designed to address multiple power quality issues simultaneously, including harmonics, interharmonics, flicker, and voltage dips, which often coexist in the spectrum as interharmonics. The suggested approach employs Long Short‐Term Memory (LSTM) networks combined with the Jetson TX2 embedded artificial intelligence computer to accelerate machine learning applications. This method has proven effective in predicting and classifying time series data, including harmonics, interharmonics, and raw current signals, achieving 100% accuracy. This eliminates the need for designing specific low‐pass filters. The evaluation results for this time‐domain deep learning‐based technique will be reported in the subsections below. The implementation is conducted in Python using the KERAS deep learning framework and TensorFlow backend, and it is evaluated on a workstation equipped with an Intel i7 processor running at 4.0 GHz and 48 GB of RAM."
+ }
+]

@@ -1,0 +1,222 @@
+[
+ {
+  "title": "LLM INFERENCE PERFORMANCE ANALYSIS ACROSS WINDOWS, WINDOWS SUBSYSTEM FOR LINUX 2 AND NATIVE LINUX",
+  "year": 2026,
+  "doi": "10.33480/jitk.v12i1.8435",
+  "arxiv": null,
+  "venue": "JITK (Jurnal Ilmu Pengetahuan dan Teknologi Komputer)",
+  "type": "article",
+  "lang": "en",
+  "cites": 0,
+  "abstract": "The increasing use of Large Language Models (LLMs) on consumer devices raises practical concerns regarding inference latency and resource efficiency, which can vary depending on the operating system environment. However, it is still unknown which operating system is most optimal and efficient for executing local LLM workloads on hardware with limited resources. Therefore, this study aims to compare and evaluate the inference performance of LLMs across three operating system environments: native Windows, Windows Subsystem for Linux 2 (WSL2), and native Linux on a low-spec laptop equipped with a 12th Gen Intel Core i3 processor and 8 GB of RAM. The Ollama framework is used to run several lightweight LLM models, including Llama3.2:3B, Qwen2.5:3B, and Phi3.5:3.8B. An experimental benchmarking approach is conducted using three levels of prompt complexity (light, medium, and heavy), with 10 trials for each prompt scenario to ensure consistency of results. Evaluation metrics include inference latency, CPU utilization, and memory consumption during model execution. Results show that the operating system environment significantly impacts the inference performance of LLMs. For example, using the Llama3.2:3B model under heavy prompting, the average latency reaches 71.24 seconds on Windows, 75.96 seconds on WSL2, and 70.80 seconds on native Linux, while under light prompting the average latency is 11.76 seconds, 12.73 seconds, and 10.83 seconds, respectively. These findings indicate that native Linux generally provides more efficient LLM inference on resource-constrained hardware. This study contributes an empirical and repeatable comparison across operating system environments, providing practical insights for selecting deployment platforms for LLM applications."
+ },
+ {
+  "title": "Alternatives for Running Linux Applications in Windows",
+  "year": 2019,
+  "doi": "10.1109/ecai46879.2019.9042127",
+  "arxiv": null,
+  "venue": "International Conference on Electronics, Computers and Artificial Intelligence (ECAI)",
+  "type": "conference-paper",
+  "lang": "en",
+  "cites": 8,
+  "abstract": "The Linux operating system is often used alongside Windows in computer labs in universities for research, laboratories and general purpose use. It is therefore important to investigate the characteristics of some of the possibilities available for students to run Windows and Linux applications, if possible at the same time, on the same computer. This paper compares the use of Windows Subsystem Linux, Docker, Cygwin and Oracle VM VirtualBox as solutions for running Linux guest applications in a Windows 10 host environment. The tests use simple C code that targets process creation, application performance and inter-process communication performance. The conclusions show the advantages and disadvantages of using each solution for running Linux applications in a Windows host."
+ },
+ {
+  "title": "Analyzing Windows Subsystem for Linux Metadata to Detect Timestamp Forgery",
+  "year": 2019,
+  "doi": "10.1007/978-3-030-28752-8_9",
+  "arxiv": null,
+  "venue": "IFIP advances in information and communication technology",
+  "type": "conference-paper",
+  "lang": "en",
+  "cites": 8,
+  "abstract": null
+ },
+ {
+  "title": "Learn Windows Subsystem for Linux: A Practical Guide for Developers and IT Professionals",
+  "year": 2020,
+  "doi": "10.1007/978-1-4842-6038-8",
+  "arxiv": null,
+  "venue": "Apress eBooks",
+  "type": "book",
+  "lang": "en",
+  "cites": 5,
+  "abstract": "This book shows readers how to become productive with seamless interoperability between Windows and the Linux subsystem, and understand the problems that Windows Subsystem for Linux (WSL) solves. Microsoft has pushed the boundaries of open source research with WSL, so don't miss this ride."
+ },
+ {
+  "title": "A Comparative Study of Static and Dynamic Memory Allocation in Demonstrating them into Windows Subsystem Linux with C, Java, and Python",
+  "year": 2025,
+  "doi": "10.36948/ijfmr.2025.v07i06.57432",
+  "arxiv": null,
+  "venue": "International Journal For Multidisciplinary Research",
+  "type": "article",
+  "lang": "en",
+  "cites": 0,
+  "abstract": "Memory allocation is a fundamental aspect of program execution that directly influences performance, reliability, and resource utilization. This study presents a comparative analysis of static and dynamic memory allocation techniques across three widely used programming languages: C, Java, and Python. The research evaluates their behavior in real-world code scenarios through a series of benchmark tests measuring allocation time, memory consumption, and execution efficiency. To ensure a consistent and replicable testing environment, all C-based implementations and profiling were conducted using Windows Subsystem for Linux (WSL) running Ubuntu, providing native Linux compatibility within a Windows setup. Static allocation, typically associated with compile-time efficiency, is contrasted with dynamic allocation strategies that offer runtime flexibility but incur additional overhead. Using tools such as Valgrind, VisualVM, and Tracemalloc, empirical data were collected under controlled conditions. Results reveal that while static memory allocation generally offers faster access and lower memory footprint, dynamic allocation provides scalability and adaptability at the cost of increased runtime overhead. The study aims to guide developers and educators in selecting appropriate memory models depending on application requirements. Ultimately, this work contributes to a deeper understanding of memory behavior across different language paradigms, profiling tools, and execution environments including hybrid Windows–Linux systems."
+ },
+ {
+  "title": "An Efficient Technique to Detect Stegosploit Generated Images on Windows and Linux Subsystem on Windows",
+  "year": 2019,
+  "doi": "10.26438/ijcse/v7i12.2126",
+  "arxiv": null,
+  "venue": "International Journal of Computer Sciences and Engineering",
+  "type": "article",
+  "lang": "en",
+  "cites": 4,
+  "abstract": "Steganography as being a very useful technique for content hiding is the first choice of criminals, terrorists, and hackers. The steganalysis itself is very complex, and lots of research work is going on all around the world on steganography and steganalysis. However, when the steganography hides exploit instead of simple messages, it becomes more severe and damaging. Stegosploit is a similar toolkit that allows hackers to inject exploits for known vulnerabilities into images. These images, when accessed or downloaded can infect a machine very effectively compared to other ways of doing it. This paper emphasis on a technique that detects such stego images having an exploit inside it. We developed a script that detects this type of image, which is in-general not identified by known anti-viruses including virus total. The study also focuses on the effectiveness of the script for the Windows operating system and Linux Subsystem on Windows. The script derived from this research will help end-users, security professionals, forensic investigators, and researchers in detecting and thus preventing possible cybercrimes."
+ },
+ {
+  "title": "Performance evaluation of windows virtual machines on a Linux host",
+  "year": 2020,
+  "doi": "10.1080/00051144.2020.1775961",
+  "arxiv": null,
+  "venue": "Automatika",
+  "type": "article",
+  "lang": "en",
+  "cites": 11,
+  "abstract": "Virtualization has experienced a dramatic expansion recently and today is ubiquitous in modern IT industry since it provides numerous benefits to companies and individual users. It increases efficiency, flexibility and scalability of IT equipment by enabling different software-based environments on a single physical hardware. Each virtual machine is a separate instance that is completely independent and separated from the computer hardware and it runs on emulated hardware. Emulated hardware is managed by virtualization tool that provides lower resources when compared to physical hardware. This paper presents a performance evaluation of three different virtual machines run by three recent versions of Windows operating system, namely Windows 7TM Professional, Windows 8.1TM Professional and Windows 10TM Professional, on a host computer system run by Linux Ubuntu. Performance measurement results show that Window 7 is the most suitable virtual operating system since it obtains the best performance when run on a Linux host."
+ },
+ {
+  "title": "PERFORMANCE, SCALABILITY, AND FLEXIBILITY: A COMPARATIVE ANALYSIS OF WINDOWS, LINUX, AND SOLARIS",
+  "year": 2025,
+  "doi": null,
+  "arxiv": null,
+  "venue": "Journal of Emerging Technology and Digital Transformation",
+  "type": "article",
+  "lang": "en",
+  "cites": 0,
+  "abstract": "All current computing systems are based on the functioning of operating systems (OS), which perform the functions of hardware abstraction, resource allocation, and process control. These various platforms of OS offer several options, and one is to compare the best and the most suitable to the particular architecture and use cases which demand a comparative analysis that delves into the mechanism and efficiency of operation. This paper gives a comparative review of three popular operating systems, Windows, Linux, and Solaris, in terms of important aspects like the process management system, file systems, threading system, memory management, virtual memory operations (page hits and misses), and kernel mode operations. Examine several peer-reviewed research articles and technical reports critically. This piece of work isolates the architectural distinctions, operational plans, and system-level innovations that mark these OSs. Windows focuses on ease of use and kernel modification; Linux focuses on modularity and open-source flexibility; while Solaris focuses on enterprise network scalability and high throughput. The results add a few helpful computer science contributions to the discussion of the design choices in operating systems and their results on the performance, stability, and resource utilization in various computing situations. Keywords: Operating Systems, Windows, Linux, Solaris, Process Management, File Systems, Threading Models, Memory Management, Virtual Memory, Kernel Architecture, Comparative Analysis."
+ },
+ {
+  "title": "Testing the OpenvSwitch module of the Linux kernel network subsystem",
+  "year": 2023,
+  "doi": "10.20948/abrau-2023-4",
+  "arxiv": null,
+  "venue": "Naučnyj servis v seti internet",
+  "type": "conference-paper",
+  "lang": "en",
+  "cites": 0,
+  "abstract": "This paper presents the experience of researching the security of the OpenvSwitch module of the Linux kernel network subsystem. Today Linux is one of the most popular operating systems in the world. The quality of the code of this OS (and in particular its kernel) directly affects the reliability and security of the entire range of products based on it. The international community of Linux developers is making great efforts to improve its reliability, using all kinds of testing methods and error detections. However, the number of new errors detected annually and the number of old errors that have not been corrected shows that these efforts are clearly insufficient. The methods of architectural analysis and fuzzing testing of the OpenvSwitch module were applied in the work. The syzkaller tool was used for fuzzing testing. One error, accepted into the main branch of the kernel, was found. The work is part of the project of the Linux Verification Center (ISP RAS)."
+ },
+ {
+  "title": "Comparative Analysis of the Characteristics of Wireless Wi-Fi Networks in GNU/ Linux and Windows 11 Environments",
+  "year": 2026,
+  "doi": "10.52209/1609-1825_2026_2_414",
+  "arxiv": null,
+  "venue": "Trudy Universiteta",
+  "type": "article",
+  "lang": "en",
+  "cites": 0,
+  "abstract": "The present research investigates the performance characteristics of IEEE 802.11ax (Wi-Fi 6) wireless networks in GNU/Linux and Windows 11 environments. Particular attention is devoted to throughput, data transmission latency, CPU load, and RAM utilization [1, 2]. The study was carried out using a simulation-based methodology under identical hardware configurations and radio environment conditions for both operating systems. The obtained results indicate that architectural differences in network subsystems significantly affect connection quality metrics. In particular, GNU/Linux demonstrates higher throughput and lower latency, whereas Windows 11 exhibits increased CPU load and greater RAM consumption under comparable conditions. The research has practical relevance for selecting an operating system in the design and deployment of high-performance Wi-Fi networks"
+ },
+ {
+  "title": "Measuring Software Performance on Linux",
+  "year": 2018,
+  "doi": "10.48550/arxiv.1811.01412",
+  "arxiv": null,
+  "venue": "arXiv",
+  "type": "preprint",
+  "lang": "en",
+  "cites": 11,
+  "abstract": "Measuring and analyzing the performance of software has reached a high complexity, caused by more advanced processor designs and the intricate interaction between user programs, the operating system, and the processor's microarchitecture. In this report, we summarize our experience about how performance characteristics of software should be measured when running on a Linux operating system and a modern processor. In particular, (1) We provide a general overview about hardware and operating system features that may have a significant impact on timing and how they interact, (2) we identify sources of errors that need to be controlled in order to obtain unbiased measurement results, and (3) we propose a measurement setup for Linux to minimize errors. Although not the focus of this report, we describe the measurement process using hardware performance counters, which can faithfully reflect the real bottlenecks on a given processor. Our experiments confirm that our measurement setup has a large impact on the results. More surprisingly, however, they also suggest that the setup can be negligible for certain analysis methods. Furthermore, we found that our setup maintains significantly better performance under background load conditions, which means it can be used to improve software in high-performance applications."
+ },
+ {
+  "title": "FlyOS: Integrating Full Linux Environments into Android Devices",
+  "year": 2025,
+  "doi": "10.36227/techrxiv.174430481.17747117/v1",
+  "arxiv": null,
+  "venue": "TechRxiv",
+  "type": "preprint",
+  "lang": "en",
+  "cites": 0,
+  "abstract": "Running persistent Linux desktop environments on commodity Android devices remains challenging due to insufficient integration between Android and Linux subsystems and limited system management capabilities. Existing approaches, such as PRoot-based emulation and traditional chroot methods, often suffer from poor performance, lack of persistence, and complex manual configurations. In this paper, we present FlyOS, a modular Linux containerization framework designed for unmodified Android devices. FlyOS integrates a native chroot-based container runtime with a lightweight shell-based init system optimized for Android's user-space, enabling near-native performance without requiring kernel modifications. To address integration and usability limitations, FlyOS incorporates a unified web-based dashboard that manages container lifecycles, graphical desktop sessions (via noVNC), x86 Windows application compatibility (via WINE), device monitoring, terminal access, and screen mirroring, all within a single interface. Additionally, an Android application provides local container orchestration and lifecycle management directly on the host device. We implement and evaluate FlyOS on modern ARM64 Android smartphones. Our results demonstrate that FlyOS achieves persistent multi-container operations, improved Android-Linux subsystem integration, and minimal runtime overhead, offering a practical solution for mobile-capable Linux desktop computing on Android devices."
+ },
+ {
+  "title": "Performance Analysis for Image Rendering on Different Operating Systems",
+  "year": 2024,
+  "doi": "10.1007/978-981-97-5799-2_9",
+  "arxiv": null,
+  "venue": "Smart innovation, systems and technologies",
+  "type": "conference-paper",
+  "lang": "en",
+  "cites": 1,
+  "abstract": null
+ },
+ {
+  "title": "Linux OS Versus Windows OS Security",
+  "year": 2023,
+  "doi": null,
+  "arxiv": null,
+  "venue": "International Journal of Multidisciplinary Innovation and Research Methodology",
+  "type": "article",
+  "lang": "en",
+  "cites": 2,
+  "abstract": "Security in computer systems is one of the essential factors that is considered by different users. Data and information security is critical to the users of computer systems because they need to maintain privacy and confidentiality. There are different researchers who have come up with evidence about the way these operating systems respond to various threats regarding how they protect the computer system. Some use ransomware, and other malware that is meant to give them access to systems so that they can get the information they need to launch attacks. Many companies have suffered the attacks and high levels of damage experienced. This essay will analyze the security features of the Windows OS and Linux OS’ security, and develop insights on which operating system has the best security features. The study concludes that privacy is an essential factor that should be considered by the organizations. Attackers tend to search for information that they can use for their malicious purposes and that makes it necessary for the system security to be taken with a lot of seriousness."
+ },
+ {
+  "title": "Collie: Finding Performance Anomalies in RDMA Subsystems",
+  "year": 2023,
+  "doi": "10.48550/arxiv.2304.11467",
+  "arxiv": null,
+  "venue": "arXiv",
+  "type": "preprint",
+  "lang": "en",
+  "cites": 40,
+  "abstract": "High-speed RDMA networks are getting rapidly adopted in the industry for their low latency and reduced CPU overheads. To verify that RDMA can be used in production, system administrators need to understand the set of application workloads that can potentially trigger abnormal performance behaviors (e.g., unexpected low throughput, PFC pause frame storm). We design and implement Collie, a tool for users to systematically uncover performance anomalies in RDMA subsystems without the need to access hardware internal designs. Instead of individually testing each hardware device (e.g., NIC, memory, PCIe), Collie is holistic, constructing a comprehensive search space for application workloads. Collie then uses simulated annealing to drive RDMA-related performance and diagnostic counters to extreme value regions to find workloads that can trigger performance anomalies. We evaluate Collie on combinations of various RDMA NIC, CPU, and other hardware components. Collie found 15 new performance anomalies. All of them are acknowledged by the hardware vendors. 7 of them are already fixed after we reported them. We also present our experience in using Collie to avoid performance anomalies for an RDMA RPC library and an RDMA distributed machine learning framework."
+ },
+ {
+  "title": "A Comparative Study of Operating Systems: Case of Windows, UNIX, Linux, Mac, Android and iOS",
+  "year": 2020,
+  "doi": "10.5120/ijca2020920494",
+  "arxiv": null,
+  "venue": "International Journal of Computer Applications",
+  "type": "article",
+  "lang": "en",
+  "cites": 69,
+  "abstract": "Varieties of operating systems (OS) have emerged over the years having different features and functionalities.Understanding the functionalities of each OS guides users' decisions about the OS to install on their computers.In view of this, the comparative analysis of different OS is needed to provide details on the similarities and difference in recent types of OS vis-à-vis their strengths and weaknesses.This paper focus on the comparative analysis of Windows, Unix, Linux, Mac, Android and iOS operating systems based on the OS features and their strengths and weaknesses.A qualitative analysis of six different operating systems and result showed that Windows 10 had 0.04 malware file present while Windows 7 machine was 0.08.Higher percentage of mobile malware target Androids than iOS.Windows 10, Linux, UNIX and Mac OS are more secured and reliable.Windows and Android are more popular, user-friendly, easy to use and allow more application program than Mac OS.Linux and Android are free while Windows is moderately costly and Mac OS is very costly.Except for Mac and iOS others allow compatibility.Windows 10 and Mac OS integrated firewall.Windows and Android tend to be the most widely used especially the newest versions.It is because they are affordable, secure, reliable, compatible and user friendly.This study helps to provide some guides to both end-users and developers guiding them in taking decisions about operating systems that are most suitable for them."
+ },
+ {
+  "title": "HFL: Hybrid Fuzzing on the Linux Kernel",
+  "year": 2020,
+  "doi": "10.14722/ndss.2020.24018",
+  "arxiv": null,
+  "venue": "Network and Distributed System Security Symposium",
+  "type": "conference-paper",
+  "lang": "en",
+  "cites": 187,
+  "abstract": "Hybrid fuzzing, combining symbolic execution and fuzzing, is a promising approach for vulnerability discovery because each approach can complement the other.However, we observe that applying hybrid fuzzing to kernel testing is challenging because the following unique characteristics of the kernel make a naive adoption of hybrid fuzzing inefficient: 1) having indirect control transfers determined by system call arguments, 2) controlling and matching internal system state via system calls, and 3) inferring nested argument type for invoking system calls.Failure to handling such challenges will render both fuzzing and symbolic execution inefficient, and thereby, will result in an inefficient hybrid fuzzing.Although these challenges are essential to both fuzzing and symbolic execution, to the best of our knowledge, existing kernel testing approaches either naively use each technique separately without handling such challenges or imprecisely handle a part of challenges only by static analysis.To this end, this paper proposes HFL, which not only combines fuzzing with symbolic execution for hybrid fuzzing but also addresses kernel-specific fuzzing challenges via three distinct features: 1) converting indirect control transfers to direct transfers, 2) inferring system call sequence to build a consistent system state, and 3) identifying nested arguments types of system calls.As a result, HFL found 24 previously unknown vulnerabilities in recent Linux kernels.Additionally, HFL achieves 15% and 26% higher code coverage than Moonshine and Syzkaller, respectively, and over kAFL/S2E/TriforceAFL, achieving even four times better coverage, using the same amount of resources (CPU, time, etc.).Regarding vulnerability discovery performance, HFL found 13 known vulnerabilities more than three times faster than Syzkaller."
+ },
+ {
+  "title": "Improved methodology working with user profiles in the Linux OS environment",
+  "year": 2026,
+  "doi": "10.37791/2687-0649-2026-21-2-71-82",
+  "arxiv": null,
+  "venue": "Journal Of Applied Informatics",
+  "type": "article",
+  "lang": "en",
+  "cites": 0,
+  "abstract": "Practical migration of applications to the environment of the Linux family of operating systems is hampered by the lack of effective mechanisms for centralized management of mobile user profiles when they log in from any computer in the domain, functionally similar to the Roaming User Profiles component of Windows OS. However, unlike Windows, where application and system settings are stored in a single registry, on Linux they are located in a variety of hidden files and directories in the user’s home folder, which leads to intensive data transfers and, thus, increases the initialization and termination time of the session and increases the load on the disk subsystem when scanning metadata. The paper proposes an approach to the organization of centralized management of mobile user profiles based on QCOW2 disk images. It uses a mechanism for saving changes and copying them completely locally during the session, known as Copy-On-Write, which eliminates the main disadvantages of network file systems and file synchronization. The structure of the mobile user profile system for Linux environments has been developed, and a methodology has been proposed to ensure their integrity, performance, and fault tolerance, which eliminates the dependence of performance on network quality characteristic of the registry-based method. Estimates of such indicators as the volume of network transfers, login time, speed of reading and writing files during the session, and resistance to network connection failures, obtained on the created layout, revealed a noticeable increase in them compared with similar indicators typical for known methods. The approach can serve as a basis for creating mobile workplaces in heterogeneous Linux environments."
+ },
+ {
+  "title": "Turning Linux into a High-Performance Library OS with Flux",
+  "year": 2026,
+  "doi": "10.1145/3830418.3843881",
+  "arxiv": null,
+  "venue": "ACM SIGOPS Symposium on Operating Systems Principles (SOSP)",
+  "type": "conference-paper",
+  "lang": "en",
+  "cites": 0,
+  "abstract": "Modern high-performance applications increasingly bypass the host kernel for I/O and scheduling and rely on library OSes for operating-system services. High-performance library OSes are often built from scratch, but supporting unmodified applications requires reimplementing mature Linux semantics. Running Linux itself as a library OS avoids this cost, yet existing Linux-based designs remain slow. Our analysis of LKL shows that the main bottlenecks lie in the surrounding user-space runtime rather than Linux subsystems. We present Flux, a Linux-based library OS that reduces the runtime bottlenecks while keeping Linux subsystems largely intact. Flux redesigns scheduling, user-space interrupt delivery, and syscall paths, and introduces a new process abstraction that supports Linux fork semantics without giving up direct-call syscalls. Flux improves Nginx throughput by up to 18.5× over Linux, and approaches Junction's Memcached throughput under a 100μs p99 latency target, showing that Linux can provide a high-performance library OS without rebuilding Linux functionality from scratch."
+ },
+ {
+  "title": "ANALISIS PENGGUNAAN WSL, VMWARE, DAN VIRTUAL BOX DI ATAS SISTEM OPERASI WINDOWS",
+  "year": 2024,
+  "doi": "10.56622/sentineljournal.v5i1.39",
+  "arxiv": null,
+  "venue": "SENTINEL",
+  "type": "article",
+  "lang": "en",
+  "cites": 2,
+  "abstract": "This research focuses on the analysis of usage between Windows subsystem for Linux (WSL), VMware, and VirtualBox when run on top of the Windows operasi system. The main purpose of this study is to determine which platform offers the best performance in various usage scenarios. In this study, various factors such as performance, compatibility, memory usage, and device compatibility are examined. The results of this study indicate that performance between these three platforms varies depending on usage scenarios and system configurations. This research not only provides practical insights for end users looking for the most suitable virtualization platform for their needs, but also contributes to research literature in this field. The research findings can be a valuable reference for other researchers interested in further pursuing research on the usage between WSL, VMware and VirtualBox. Thus, this research is expected to provide valuable insights for both users and developers who are considering using WSL, VMware or VirtualBox for their needs and is expected to enrich our understanding of effective use of virtualization technologies. By considering various aspects, this study attempts to provide a clearer and more comprehensive picture of the performance and efficiency of these three platforms between WSL, VMware and VirtualBox in various usage scenarios. In addition, this research can also be a valuable reference for other researchers interested in continuing research in the field of usage between WSL, VMware and VirtualBox."
+ }
+]

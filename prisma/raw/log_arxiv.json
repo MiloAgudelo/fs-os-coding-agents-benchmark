@@ -1,0 +1,156 @@
+[
+ {
+  "id": "A1",
+  "query": "all:\"file system\" AND (all:ext4 OR all:XFS OR all:Btrfs) AND all:performance",
+  "url": "http://export.arxiv.org/api/query?search_query=all%3A%22file+system%22+AND+%28all%3Aext4+OR+all%3AXFS+OR+all%3ABtrfs%29+AND+all%3Aperformance&start=0&max_results=20&sortBy=relevance",
+  "total": 12,
+  "retrieved": 12
+ },
+ {
+  "id": "A2",
+  "query": "all:\"small files\" AND all:metadata AND all:\"file system\"",
+  "url": "http://export.arxiv.org/api/query?search_query=all%3A%22small+files%22+AND+all%3Ametadata+AND+all%3A%22file+system%22&start=0&max_results=20&sortBy=relevance",
+  "total": 4,
+  "retrieved": 4
+ },
+ {
+  "id": "A3",
+  "query": "all:NTFS",
+  "url": "http://export.arxiv.org/api/query?search_query=all%3ANTFS&start=0&max_results=20&sortBy=relevance",
+  "total": 71,
+  "retrieved": 20
+ },
+ {
+  "id": "A4",
+  "query": "all:ReFS AND all:\"file system\"",
+  "url": "http://export.arxiv.org/api/query?search_query=all%3AReFS+AND+all%3A%22file+system%22&start=0&max_results=20&sortBy=relevance",
+  "total": 0,
+  "retrieved": 0
+ },
+ {
+  "id": "A5",
+  "query": "all:\"copy-on-write\" AND all:\"file system\"",
+  "url": "http://export.arxiv.org/api/query?search_query=all%3A%22copy-on-write%22+AND+all%3A%22file+system%22&start=0&max_results=20&sortBy=relevance",
+  "total": 4,
+  "retrieved": 4
+ },
+ {
+  "id": "A6",
+  "query": "all:\"file system\" AND all:aging",
+  "url": "http://export.arxiv.org/api/query?search_query=all%3A%22file+system%22+AND+all%3Aaging&start=0&max_results=20&sortBy=relevance",
+  "total": 6,
+  "retrieved": 6
+ },
+ {
+  "id": "B1",
+  "query": "all:\"Windows Subsystem for Linux\" OR all:WSL2",
+  "url": "http://export.arxiv.org/api/query?search_query=all%3A%22Windows+Subsystem+for+Linux%22+OR+all%3AWSL2&start=0&max_results=20&sortBy=relevance",
+  "total": 2,
+  "retrieved": 2
+ },
+ {
+  "id": "B2",
+  "query": "(all:9P OR all:virtiofs) AND all:\"file system\"",
+  "url": "http://export.arxiv.org/api/query?search_query=%28all%3A9P+OR+all%3Avirtiofs%29+AND+all%3A%22file+system%22&start=0&max_results=20&sortBy=relevance",
+  "total": 0,
+  "retrieved": 0
+ },
+ {
+  "id": "B3",
+  "query": "all:antivirus AND all:overhead",
+  "url": "http://export.arxiv.org/api/query?search_query=all%3Aantivirus+AND+all%3Aoverhead&start=0&max_results=20&sortBy=relevance",
+  "total": 3,
+  "retrieved": 3
+ },
+ {
+  "id": "B4",
+  "query": "all:APFS",
+  "url": "http://export.arxiv.org/api/query?search_query=all%3AAPFS&start=0&max_results=20&sortBy=relevance",
+  "total": 211,
+  "retrieved": 20
+ },
+ {
+  "id": "C1",
+  "query": "all:npm AND all:dependencies",
+  "url": "http://export.arxiv.org/api/query?search_query=all%3Anpm+AND+all%3Adependencies&start=0&max_results=20&sortBy=relevance",
+  "total": 110,
+  "retrieved": 20
+ },
+ {
+  "id": "C2",
+  "query": "all:\"package manager\" AND (all:JavaScript OR all:npm)",
+  "url": "http://export.arxiv.org/api/query?search_query=all%3A%22package+manager%22+AND+%28all%3AJavaScript+OR+all%3Anpm%29&start=0&max_results=20&sortBy=relevance",
+  "total": 40,
+  "retrieved": 20
+ },
+ {
+  "id": "C3",
+  "query": "all:\"build system\" AND all:performance",
+  "url": "http://export.arxiv.org/api/query?search_query=all%3A%22build+system%22+AND+all%3Aperformance&start=0&max_results=20&sortBy=relevance",
+  "total": 94,
+  "retrieved": 20
+ },
+ {
+  "id": "C4",
+  "query": "all:monorepo OR (all:git AND all:\"large repositories\")",
+  "url": "http://export.arxiv.org/api/query?search_query=all%3Amonorepo+OR+%28all%3Agit+AND+all%3A%22large+repositories%22%29&start=0&max_results=20&sortBy=relevance",
+  "total": 8,
+  "retrieved": 8
+ },
+ {
+  "id": "D1",
+  "query": "all:\"coding agents\" AND all:\"software engineering\"",
+  "url": "http://export.arxiv.org/api/query?search_query=all%3A%22coding+agents%22+AND+all%3A%22software+engineering%22&start=0&max_results=20&sortBy=relevance",
+  "total": 970,
+  "retrieved": 20
+ },
+ {
+  "id": "D2",
+  "query": "all:\"agent-computer interface\"",
+  "url": "http://export.arxiv.org/api/query?search_query=all%3A%22agent-computer+interface%22&start=0&max_results=20&sortBy=relevance",
+  "total": 4,
+  "retrieved": 4
+ },
+ {
+  "id": "D3",
+  "query": "all:OpenHands",
+  "url": "http://export.arxiv.org/api/query?search_query=all%3AOpenHands&start=0&max_results=20&sortBy=relevance",
+  "total": 111,
+  "retrieved": 20
+ },
+ {
+  "id": "D4",
+  "query": "all:\"SWE-bench\"",
+  "url": "http://export.arxiv.org/api/query?search_query=all%3A%22SWE-bench%22&start=0&max_results=20&sortBy=relevance",
+  "total": 751,
+  "retrieved": 20
+ },
+ {
+  "id": "D5",
+  "query": "all:agentic AND all:\"software development\" AND all:environment",
+  "url": "http://export.arxiv.org/api/query?search_query=all%3Aagentic+AND+all%3A%22software+development%22+AND+all%3Aenvironment&start=0&max_results=20&sortBy=relevance",
+  "total": 96,
+  "retrieved": 20
+ },
+ {
+  "id": "D6",
+  "query": "all:sandbox AND all:LLM AND all:agents AND all:execution",
+  "url": "http://export.arxiv.org/api/query?search_query=all%3Asandbox+AND+all%3ALLM+AND+all%3Aagents+AND+all%3Aexecution&start=0&max_results=20&sortBy=relevance",
+  "total": 192,
+  "retrieved": 20
+ },
+ {
+  "id": "D7",
+  "query": "all:\"coding agents\" AND (all:parallel OR all:worktree)",
+  "url": "http://export.arxiv.org/api/query?search_query=all%3A%22coding+agents%22+AND+%28all%3Aparallel+OR+all%3Aworktree%29&start=0&max_results=20&sortBy=relevance",
+  "total": 126,
+  "retrieved": 20
+ },
+ {
+  "id": "D8",
+  "query": "all:terminal AND all:agents AND all:benchmark",
+  "url": "http://export.arxiv.org/api/query?search_query=all%3Aterminal+AND+all%3Aagents+AND+all%3Abenchmark&start=0&max_results=20&sortBy=relevance",
+  "total": 441,
+  "retrieved": 20
+ }
+]

@@ -1,0 +1,182 @@
+[
+ {
+  "title": "Efficient small file management in Hadoop distributed file system for enhanced e-government services",
+  "year": 2025,
+  "doi": "10.1108/techs-08-2024-0114",
+  "arxiv": null,
+  "venue": "Technological Sustainability",
+  "cites": 2,
+  "abstract": "PurposeThis paper introduces the Efficient Small File Management Algorithm (ESFMA) to overcome the challenge of small file inefficiency of Hadoop distributed file system (HDFS) for e-government services.Design/methodology/approachESFMA is designed with the following features: hierarchical metadata architecture, caching, block aggregation, prefetching and locality-aware data placement. These are intended to optimize NameNode memory usage, metadata handling, data block management, I/O and network performance. The algorithm was implemented in experiments on HDFS with real e-government small files.FindingsThe experiments showed that ESFMA saves 10% of NameNode memory, 12% of metadata requests, 3.8% of data block use, 15% of read latency, 17% of write latency and 10% of network traffic.Practical implicationsThis study suggests that implementation of ESFMA has the potential to enable better e-government services in HDFS to be run efficiently and effectively.Originality/valueThis paper presents an algorithm for small file management in HDFS, filling an important need in improving service efficiency and performance in e-government services."
+ },
+ {
+  "title": "A High-Performance and Scalable Userspace Log-Structured File System for Modern SSDs",
+  "year": 2025,
+  "doi": "10.1145/3728645",
+  "arxiv": null,
+  "venue": "ACM Transactions on Storage",
+  "cites": 3,
+  "abstract": "We present AugeFS, a scalable userspace log-structured file system for modern SSDs. AugeFS re-architects the file system stack to address three critical challenges: inefficient control plane, limited metadata scalability, and underutilized device bandwidth. First, we propose a shared and protected address space within the userspace of accessing applications to run AugeFS, which enables the high-performance data plane and efficient control plane. Second, we design a scalable LSM-tree based key-value store called MetaDB to organize small-sized metadata in AugeFS. To improve the metadata scalability, MetaDB employs parallel request processing to reduce thread synchronization overhead and fine-grained parallel write-ahead log to eliminate false sharing in metadata persistence. Finally, AugeFS distributes files into different domains. To reduce contention, we maintain space management metadata for each domain independently, which helps scale data performance and improve the device IO utilization. Moreover, AugeFS designs an asynchronous IO stack for fsync to reduce the latency of synchronous writes. The evaluation results show that AugeFS significantly improves both metadata scalability and data scalability."
+ },
+ {
+  "title": "Delaying Crash Consistency for Building A High-Performance Persistent Memory File System",
+  "year": 2024,
+  "doi": "10.1109/TCAD.2024.3375792",
+  "arxiv": null,
+  "venue": "IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems",
+  "cites": 6,
+  "abstract": "Persistent memory (PM), with its low-latency, byte-addressability, and nonvolatility, sparks various PM file systems. Nevertheless, we observe that these file systems can waste more than 50% PM I/O bandwidth, hindering the value of PM. Our in-depth analysis reveals that this can be rooted in their strong consistency assumptions that require synchronized PM I/O for strict data integrity. Nevertheless, these I/Os, including attribute updates, space management, and journaling, are generally small, random, and fail to match with the PM I/O characteristics. We present HUNTER, a POSIX-compliant PM file system that aims to unleash PM I/O performance with strict data integrity. Our key insight is delaying crash consistency with emerging flush-on-fail (FoF) hardware. We achieve this insight by first leveraging a PM-simplified soft update mechanism to persist metadata (i.e., consistent view) in the background; while maintaining up-to-date states in DRAM (i.e., latest view) for instantaneous user responding. Compared to prior works, HUNTER carefully decouples the latest view from the consistent view, and thus, background operations will not block the foreground paths, which fully exploits soft update efficiency. Under this architecture, FoF hardware allows a residual energy window for state synchronization during system failures. However, ensuring strict data integrity is still nontrivial due to existing deficient sync mechanisms that might either hide the benefits of soft update or fail to flush all states during the FoF window. We propose collaborated synchronization that bridges the two views to minimize PM I/O to address the issue. Our extensive experiments show that HUNTER can achieve 1.35– $7.51\\times $ I/O throughput compared to existing PM file systems. Under the strict workload configurations, HUNTER outperforms the fastest PM file system by 72%–122%."
+ },
+ {
+  "title": "SF-SNF: A Small-file Sniffer System for Hadoop Clusters",
+  "year": 2024,
+  "doi": "10.1109/ISPA63168.2024.00226",
+  "arxiv": null,
+  "venue": "International Symposium on Image and Signal Processing and Analysis",
+  "cites": 1,
+  "abstract": "Apache Hadoop has been a major component in the big data ecosystem for more than a decade. It relies on the Hadoop Distributed File System (HDFS) to store large datasets and MapReduce to process these distributed datasets. HDFS manages the metadata of all its files through a server known as the Namenode. To achieve high availability (HA), Hadoop clusters typically deploy two Namenodes: one active and one standby. This architecture enables Hadoop to store and process massive files with good reliability. However, HDFS often encounters significant performance degradation when managing a large number of small files. Scanning all files to locate the small ones through the Namenode’s service becomes time-consuming and adds extra burdens to the Namenodes. There is a lack of research on how to identify the hotspots of small files in HDFS without querying the Namenode in a time-efficient manner. In this paper, we designed a big data system to identify small files in HDFS by parsing the File System Image (FSImage), which is generated periodically on the Namenode. This system utilizes the standby Namenode to parse the FSImage and send the file information to an Apache Kafka topic. A Doris Routine Load procedure then listens to the topic and loads the information into a table containing the file information for real-time querying by users. This approach allows Hadoop cluster administrators to identify small files using the standby Namenode without impacting the normal operation of the Hadoop cluster. Additionally, it can serve as a tool to locate small-file hotspot tables in a Hive data warehouse."
+ },
+ {
+  "title": "An archive‐based method for efficiently handling small file problems in HDFS",
+  "year": 2024,
+  "doi": "10.1002/cpe.8260",
+  "arxiv": null,
+  "venue": "Concurrency and Computation",
+  "cites": 2,
+  "abstract": "Hadoop distributed file system (HDFS) performs well when storing and managing large files. However, its performance significantly decreases when dealing with massive small files. In response to this problem, a novel archive‐based solution is proposed. The archive refers to merging multiple small files into larger data files, which can effectively reduce the memory usage of the NameNode. The current archive‐based solutions have the disadvantages of long access time, long archive construction time, and no support for storage, updating and deleting small files in the archive system. Our method utilizes a dynamic hash function to distribute the metadata of small files across multiple metadata files. We construct a primary index that combines dynamic and static indexes for these metadata files. Regarding data files, include some read‐only files and one readable–writable file. A small file's contents are written into a readable and writable file. Upon reaching a predetermined threshold, the readable–writable file transitions into read‐only status, with a fresh readable–writable file replacing it. Experimental results show that the scheme improves the efficiency of archive access and archive creation and is more efficient than the original HDFS storage and update efficiency."
+ },
+ {
+  "title": "An Improved Small File Storage Strategy in Ceph File System",
+  "year": 2018,
+  "doi": "10.1109/CIS2018.2018.00116",
+  "arxiv": null,
+  "venue": "International Conference on Computational Intelligence and Security",
+  "cites": 7,
+  "abstract": "As the double-write and backup strategies cause low efficiency of storing massive small files in Ceph FS (file system), we design a framework SFPS (Small File Process System) which adopted three technologies, including: k-means, Simhash and Analytic Hierarchy Process (AHP). The designed method can reduce the quantity and redundant data of massive small files by merging similar files after the deduplication with adaptive block skipping. Due to the associated files have high probability to be read in the next time, we also design a pre-fetching mechanism and metadata management module based on the high-efficiency database Redis to guarantee a high efficiency of read rate. The proposed scheme aims to achieve a better trade-off among the utilization of space of hard-disk and bandwidth resources, file access time, hard-disk I/O as well as the cluster performance in Ceph FS by eliminating duplicate copies of repeating data, merging similar small files, and introducing the cache module. Experimental results show that the method presented in this paper can not only effectively improve the utilization of bandwidth resources and space of device storage as well as the small file read rate, but also significantly reduce the amount of disk I/O generated by reading and writing files."
+ },
+ {
+  "title": "Facilitating the Efficiency of Secure File Data and Metadata Deletion on SMR-based Ext4 File System",
+  "year": 2021,
+  "doi": "10.1145/3394885.3431517",
+  "arxiv": null,
+  "venue": "Asia and South Pacific Design Automation Conference",
+  "cites": 6,
+  "abstract": "The efficiency of secure deletion is highly dependent on the data layout of underlying storage devices. In particular, owing to the sequential-write constraint of the emerging Shingled Magnetic Recording (SMR) technology, an improper data layout could lead to serious write amplification and hinder the performance of secure deletion. The performance degradation of secure deletion on SMR drives is further aggravated with the need to securely erase the file system metadata of deleted files due to the small-size nature of file system metadata. Such an observation motivates us to propose a secure-deletion and SMR-aware space allocation (SSSA) strategy to facilitate the process of securely erasing both the deleted files and their metadata simultaneously. The proposed strategy is integrated within the widely-used extended file system 4 (ext4) and is evaluated through a series of experiments to demonstrate the effectiveness of the proposed strategy. The evaluation results show that the proposed strategy can reduce the secure deletion latency by 91.3% on average when compared with naive SMR-based ext4 file system."
+ },
+ {
+  "title": "FINCHFS: Design of Ad-Hoc File System for I/O Heavy HPC Workloads",
+  "year": 2024,
+  "doi": "10.1109/CLUSTER59578.2024.00045",
+  "arxiv": null,
+  "venue": "IEEE International Conference on Cluster Computing",
+  "cites": 0,
+  "abstract": "Although the performance improvements in parallel file systems have been significant, the rise of data science and deep learning using Python has introduced new I/O requirements. We redefine ad-hoc file systems as a complement to parallel file systems by specializing in requirements that cannot be met by improvements to parallel file systems. Ad-hoc file systems require extremely high metadata performance and the scalability to create and read large numbers of files in parallel in a single directory. Therefore, it is necessary to process a large number of small RPCs with low latency and high throughput, which cannot be achieved with existing ad-hoc file systems. In this research, we propose a new ad-hoc file system, FINCHFS, and realize the truly desired ad-hoc file system using intra-node shared-nothing architecture and number-aware hashing. The contribution of the intra-node shared-nothing architecture is the ability to run multiple iterative server processes on each node to achieve high IOPS using many-core. The contribution of number-aware hashing is to alleviate tail latency degradation due to the uneven distribution of requests to servers. In the evaluation using 64 nodes on the Pegasus supercomputer, we achieved 32.5 MIOPS in mdtest-hard-write."
+ },
+ {
+  "title": "BlzFS: Crash Consistent Log-structured File System Based on Byte-loggable Zone for ZNS SSD",
+  "year": 2023,
+  "doi": "10.1109/ICCD58817.2023.00040",
+  "arxiv": null,
+  "venue": "ICCD",
+  "cites": 8,
+  "abstract": "Emerging Zoned Namespace (ZNS) SSDs provide hosts with fine-grained, performance-predictable storage management. The ZNS SSD divides its address space into zones, and each zone must be written sequentially and cannot be overwritten. However, the write constraint results in frequent small modifications of file metadata to record the latest logical block addresses of the updated data blocks, increasing the overhead of fsync() system call. We comprehensively analyze the metadata overhead of fsync on a real ZNS SSD and find that (1) the update size of most metadata blocks (e.g., tens of bytes) is far less than the IO unit of the zone (e.g., 4 KiB), and frequent fsyncs cause severe metadata write amplification; (2) metadata block IOs significantly increase the fsync latency, decreasing the throughput of workloads.To reduce the metadata overhead of fsync, we build the byte-loggable zone based on the persistent write cache of the opened zone, a novel extension of ZNS, which can be appended at byte granularity instead of block. Based on the byte-loggable zone, we present BlzFS, a high-performance and crash-consistent file system for ZNS SSD. Firstly, BlzFS maintains the update ranges of the metadata block by the update bitmap. Secondly, BlzFS ensures the persistence and consistency of metadata by logging the partial updates of metadata blocks to the device’s byte-loggable zone. Finally, BlzFS restores metadata consistency by replaying the metadata update log and scanning the list of recent allocated metadata blocks. In the evaluation, BlzFS shows a 33.5%∼96.1% reduction in metadata write traffic and a 1.37×∼1.91× throughput improvement compared with the original ZNS storage system."
+ },
+ {
+  "title": "Hadoop Perfect File: A fast access container for small files with direct in disc metadata access",
+  "year": 2019,
+  "doi": "10.1016/j.jpdc.2021.05.011",
+  "arxiv": "1903.05838",
+  "venue": "arXiv.org",
+  "cites": 24,
+  "abstract": "Storing and processing massive small files is one of the major challenges for the Hadoop Distributed File System (HDFS). In order to provide fast data access, the NameNode (NN) in HDFS maintains the metadata of all files in its main-memory. Hadoop performs well with a small number of large files that require relatively little metadata in the NN s memory. But for a large number of small files, Hadoop has problems such as NN memory overload caused by the huge metadata size of these small files. We present a new type of archive file, Hadoop Perfect File (HPF), to solve HDFS s small files problem by merging small files into a large file on HDFS. Existing archive files offer limited functionality and have poor performance when accessing a file in the merged file due to the fact that during metadata lookup it is necessary to read and process the entire index file(s). In contrast, HPF file can directly access the metadata of a particular file from its index file without having to process it entirely. The HPF index system uses two hash functions: file s metadata are distributed through index files by using a dynamic hash function and, for each index file, we build an order preserving perfect hash function that preserves the position of each file s metadata in the index file. The HPF design will only read the part of the index file that contains the metadata of the searched file during its access. HPF file also supports the file appending functionality after its creation. Our experiments show that HPF can be more than 40% faster file s access from the original HDFS. If we don t consider the caching effect, HPF s file access is around 179% faster than MapFile and 11294% faster than HAR file. If we consider caching effect, HPF is around 35% faster than MapFile and 105% faster than HAR file."
+ },
+ {
+  "title": "Small file storage optimization model in cloud environment",
+  "year": 2022,
+  "doi": "10.1109/ITAIC54216.2022.9836945",
+  "arxiv": null,
+  "venue": "IEEE Joint International Information Technology and Artificial Intelligence Conference",
+  "cites": 1,
+  "abstract": "Aiming at the problems of metadata server performance bottleneck and low file reading efficiency when the storage system in the cloud environment faces small file storage. Starting from the inherent data association between small files, this paper extracts the association through a lightweight pattern matching algorithm. The small files are merged on the basis of this feature, which improves the rationality of the merged files, and saves the small files in the same merged file into the client cache when the file is read to improve the cache read hit rate. Experiments verify that the scheme in this paper can effectively improve the access efficiency of small files."
+ },
+ {
+  "title": "Enhancing Storage Efficiency of HDFS for Small Files by Dynamic File Pooling",
+  "year": 2024,
+  "doi": "10.1109/PDGC64653.2024.10984072",
+  "arxiv": null,
+  "venue": "2024 Eighth International Conference on Parallel, Distributed and Grid Computing (PDGC)",
+  "cites": 1,
+  "abstract": "The technology is evolving fast. The data is growing faster. Apache Hadoop comes up as a capable platform to foster this rapidly progressing data. However, it is quite evident that the framework for Hadoop has been designed to manage large files. As soon as it has to face a lot of small files, the performance sinks. This further leads to metadata overheads, processing overheads, network clogging and a list of other issues. This paper proposes a novel framework for merging these small files into large files known as pools. These pools can be updated dynamically whenever subsequent datasets are fed into the system according to the empty space available. Dynamic file pooling significantly improves the storage efficiency of Hadoop Distributed File System (HDFS). The results are obtained over a smaller dataset which can be scaled for over a million of files in real scenario."
+ },
+ {
+  "title": "A Simple Approach to Optimize S3 Object Gateways for Massive Numbers of Small File Writes",
+  "year": 2022,
+  "doi": "10.1109/BigData55660.2022.10020881",
+  "arxiv": null,
+  "venue": "2022 IEEE International Conference on Big Data (Big Data)",
+  "cites": 0,
+  "abstract": "This paper shows an approach to optimizing S3 Object Gateways for massive number of small file writes by combining database and file system technology. The basic concept is to route small data to a Wide Column Store database and big files to a distributed file system. This approach helps to overcome the limitation of distributed file systems which are commonly used as the storage backend for S3 Object Gateways. We have shown the technical feasibility of this concept based on an experiment for write operations by modifying an open-source S3 Object Gateway with an integrated routing mechanism; files equal or greater than 500 KiB are written to the HPE Data Fabric Distributed File System and files smaller than 500 KiB as well as object metadata are written to the HPE Data Fabric Database using the HBase-API. Our experiment using the Wassabi S3 Benchmark tool shows that performance can be significantly improved compared to cloud-based S3 Object Storage systems and we measured approximately 30,000 PUTs per second for files of 10 KiB in our test bed."
+ },
+ {
+  "title": "GekkoFS — A Temporary Burst Buffer File System for HPC Applications",
+  "year": 2020,
+  "doi": "10.1007/s11390-020-9797-6",
+  "arxiv": null,
+  "venue": "Journal of Computational Science and Technology",
+  "cites": 53,
+  "abstract": null
+ },
+ {
+  "title": "Hadoop Massive Small File Merging Technology Based on Visiting Hot-Spot and Associated File Optimization",
+  "year": 2018,
+  "doi": "10.1007/978-3-030-00563-4_50",
+  "arxiv": null,
+  "venue": "International Conference on Advances in Brain Inspired Cognitive Systems",
+  "cites": 7,
+  "abstract": null
+ },
+ {
+  "title": "TýrFS: Increasing Small Files Access Performance with Dynamic Metadata Replication",
+  "year": 2018,
+  "doi": "10.1109/CCGRID.2018.00072",
+  "arxiv": null,
+  "venue": "IEEE/ACM International Symposium on Cluster, Cloud and Internet Computing",
+  "cites": 10,
+  "abstract": null
+ },
+ {
+  "title": "GekkoFS - A Temporary Distributed File System for HPC Applications",
+  "year": 2018,
+  "doi": "10.1109/CLUSTER.2018.00049",
+  "arxiv": null,
+  "venue": "IEEE International Conference on Cluster Computing",
+  "cites": 67,
+  "abstract": "We present GekkoFS, a temporary, highly-scalable burst buffer file system which has been specifically optimized for new access patterns of data-intensive High-Performance Computing (HPC) applications. The file system provides relaxed POSIX semantics, only offering features which are actually required by most (not all) applications. It is able to provide scalable I/O performance and reaches millions of metadata operations already for a small number of nodes, significantly outperforming the capabilities of general-purpose parallel file systems."
+ },
+ {
+  "title": "CFS: A Distributed File System for Large Scale Container Platforms",
+  "year": 2019,
+  "doi": "10.1145/3299869.3314046",
+  "arxiv": "1911.03001",
+  "venue": "SIGMOD Conference",
+  "cites": 27,
+  "abstract": "We propose CFS, a distributed file system for large scale container platforms. CFS supports both sequential and random file accesses with optimized storage for both large files and small files, and adopts different replication protocols for different write scenarios to improve the replication performance. It employs a metadata subsystem to store and distribute the file metadata across different storage nodes based on the memory usage. This metadata placement strategy avoids the need of data rebalancing during capacity expansion. CFS also provides POSIX-compliant APIs with relaxed semantics and metadata atomicity to improve the system performance. We performed a comprehensive comparison with Ceph, a widely-used distributed file system on container platforms. Our experimental results show that, in testing 7 commonly used metadata operations, CFS gives around 3 times performance boost on average. In addition, CFS exhibits better random-read/write performance in highly concurrent environments with multiple clients and processes."
+ },
+ {
+  "title": "Proposal for comparison and measurement of parallel and distributed file systems for training ML models in the healthcare",
+  "year": 2025,
+  "doi": "10.5753/eradrs.2025.6807",
+  "arxiv": null,
+  "venue": "Anais da XXV Escola Regional de Alto Desempenho da Região Sul (ERAD-RS 2025)",
+  "cites": 0,
+  "abstract": "Many scientific fields are increasingly relying on high-performance computing (HPC) to handle and analyze vast amounts of experimental data. At the same time, storage systems in modern HPC environments must adapt to different access patterns. These patterns involve frequent metadata operations, numerous small I/O requests, and randomized file access, whereas traditional parallel file systems have been optimized primarily for sequential and shared access to large files. In this research, we will compare GekkoFS and evaluate its performance against Lustre, a widely used parallel file system that meets the demanding requirements of HPC simulation environments. Our comparison aims to highlight the strengths and limitations of each system for training ML models in healthcare."
+ },
+ {
+  "title": "Design and Implementation of The Metadata Modification Concept Minimizing File Modification",
+  "year": 2018,
+  "doi": "10.1109/TENCON.2018.8650123",
+  "arxiv": null,
+  "venue": "IEEE Region 10 Conference",
+  "cites": 1,
+  "abstract": "In recent years, the capacity of files such as documents and multimedia has been greatly increased. The user not only stores and reads data, but also performs various activities such as adding or deleting contents to an existing file. For editing, the file system copies all the contents of the disk into memory, and the user modifies this data using the application. Then, when storing the data again, the user application is using the write function to rewrite it all over the disk from beginning to end. In the vim editor, even when some data is modified, all data is saved again, resulting in slower performance as the file size increases. An example of another method is tar. tar consists of several sub-files, and if you delete one of these sub-files, all the sub-files after the deleted file are pulled forward and rewritten. This approach requires a lot of disk-write requests despite the small number of data changes, and it takes a long time to execute.In this paper, we proposed the Metadata Modification technique, which is a new concept of modifying part of a file quickly through some metadata modification. In this modification we will use a function call sys_meta_modification().This function is a prototype, assuming a situation in which a portion of the file is deleted, and although it is a limited function, it treats the file in a way that is fundamentally different from the API of the original primitive file system. This function modifies the pointer in the metadata when the data is deleted on a block-by-block basis and returns the block to be deleted to the kernel. In other words, because there is no need to write back data to a disc from beginning to end, it was very quick to delete the contents of the file. It also shows that if you create a user application that imitates tar using this system call and deletes the sub-file, the data will be deleted quickly."
+ }
+]

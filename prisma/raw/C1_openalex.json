@@ -1,0 +1,222 @@
+[
+ {
+  "title": "Not All Dependencies are Equal: An Empirical Study on Production Dependencies in NPM",
+  "year": 2022,
+  "doi": "10.1145/3551349.3556896",
+  "arxiv": null,
+  "venue": "IEEE/ACM International Conference on Automated Software Engineering (ASE)",
+  "type": "conference-paper",
+  "lang": "en",
+  "cites": 53,
+  "abstract": "Modern software systems are often built by leveraging code written by others in the form of libraries and packages to accelerate their development. While there are many benefits to using third-party packages, software projects often become dependent on a large number of software packages. Consequently, developers are faced with the difficult challenge of maintaining their project dependencies by keeping them up-to-date and free of security vulnerabilities. However, how often are project dependencies used in production where they could pose a threat to their project’s security? We conduct an empirical study on 100 JavaScript projects using the Node Package Manager (npm) to quantify how often project dependencies are released to production and analyze their characteristics and their impact on security. Our results indicate that less than 1% of the installed dependencies are released to production. Our analysis reveals that the functionality of a package is not enough to determine if it will be released to production or not. In fact, 59% of the installed dependencies configured as runtime dependencies are not used in production, and 28.2% of the dependencies configured as development dependencies are used in production, debunking two common assumptions of dependency management. Findings also indicate that most security alerts target dependencies not used in production, making them highly unlikely to be a risk for the security of the software. Our study unveils a more complex side of dependency management: not all dependencies are equal. Dependencies used in production are more sensitive to security exposure and should be prioritized. However, current tools lack the appropriate support in identifying production dependencies."
+ },
+ {
+  "title": "Interactive visualization of npm package dependencies",
+  "year": 2025,
+  "doi": null,
+  "arxiv": null,
+  "venue": "Tampere University Institutional Repository (Tampere University)",
+  "type": "dissertation",
+  "lang": "en",
+  "cites": 0,
+  "abstract": "Managing dependencies on Node.js projects using NPM can become complex, especially in large-scale applications with numerous interconnected packages. This thesis presents the design and implementation of a graphical tool for visualizing NPM package dependencies. The tool provides an intuitive interface to help developers analyze package relationships, detect version conflicts, and identify security vulnerabilities. By integrating features such as interactive dependency graphs, search and filter packages in the dependency network, export options for graphs, the system aims to enhance the efficiency of dependency management. The proposed solution improves maintainability and decision-making, offering a user-friendly alternative to traditional command-line-based NPM tools."
+ },
+ {
+  "title": "Understanding and Detecting Peer Dependency Resolving Loop in npm Ecosystem",
+  "year": 2025,
+  "doi": "10.1109/icse55347.2025.00054",
+  "arxiv": null,
+  "venue": "ACM/IEEE International Conference on Software Engineering: Companion Proceedings (ICSE-Companion)",
+  "type": "conference-paper",
+  "lang": "en",
+  "cites": 2,
+  "abstract": "As the default package manager for Node.js, npm has become one of the largest package management systems in the world. To facilitate dependency management for developers, npm supports a special type of dependency, Peer Dependency, whose installation and usage differ from regular dependencies. However, conflicts between peer dependencies can trap the npm client into infinite loops, leading to resource exhaustion and system crashes. We name this problem PeerSpin. Although PeerSpin poses a severe risk to ecosystems, it was overlooked by previous studies, and its impacts have not been explored. To bridge this gap, this paper conducts the first in-depth study to understand and detect PeerSpin in the npm ecosystem. First, by systematically analyzing the npm dependency resolution, we identify the root cause of PeerSpin and characterize two peer dependency patterns to guide detection. Second, we propose a novel technique called Node-Replacement-Conflict based PeerSpin Detection, which leverages the state of the directory tree during dependency resolution to achieve accurate and efficient PeerSpin detection. Based on this technique, we developed a tool called PeerChecker to detect PeerSpin. Finally, we apply PeerChecker to the entire npm ecosystem and find that 5,662 packages, totaling 72,968 versions, suffer from PeerSpin. Until now, we have selected 100 problematic packages to report and received 28 confirmations. We also open source all PeerSpin analysis implementations, tools, and data sets to the public to help the community detect PeerSpin issues and enhance the reliability of the npm ecosystem."
+ },
+ {
+  "title": "npm-filter: automating the mining of dynamic information from npm packages",
+  "year": 2022,
+  "doi": "10.1145/3524842.3528501",
+  "arxiv": null,
+  "venue": "International Conference on Mining Software Repositories (MSR)",
+  "type": "conference-paper",
+  "lang": "en",
+  "cites": 13,
+  "abstract": "The static properties of code repositories, e.g., lines of code, dependents, dependencies, etc. can be readily scraped from code hosting platforms such as GitHub, and from package management systems such as npm for JavaScript; Although no less important, information related to the dynamic properties of programs, e.g., number of tests in a test suite that pass or fail, is less readily available. The ability to easily collect this dynamic information could be immensely useful to researchers conducting corpus analyses, as they could differentiate projects based on properties that can only be observed by running them. In this paper, we present npm-filter, an automated tool that can download, install, build, test, and run custom user scripts over the source code of JavaScript projects available on npm, the most popular JavaScript package manager. We outline this tool, describe its implementation, and show that npm-filter has already been useful in developing evaluation suites for multiple JavaScript tools."
+ },
+ {
+  "title": "NPM ARCHITECTURE AS AN ATTACK SURFACE",
+  "year": 2026,
+  "doi": "10.20998/3083-6298.2026.01.06",
+  "arxiv": null,
+  "venue": "Terra security",
+  "type": "article",
+  "lang": "en",
+  "cites": 0,
+  "abstract": "Topicality. The npm ecosystem is a critical infrastructure layer of modern JavaScript/TypeScript development, and its security risks scale rapidly through automated dependency resolution, transitive dependencies, and installation-time script execution. As a result, supply-chain incidents in npm can affect a large number of downstream projects and CI/CD pipelines. The subject of study is the npm ecosystem as an attack surface, with a focus on architecture-dependent threat mechanisms related to package publication, package identity and resolution, publisher trust, installation-time execution, and dependency reproducibility and provenance. The purpose of the article is to provide an architecture-based analytical review of npm-specific supply-chain threats, to systematize them into a practical taxonomy, and to formulate a layered mitigation approach for engineering teams. Results obtained. The article explains the security-relevant properties of npm architecture (registry, CLI, publication, dependency resolution, and installation workflow), proposes an architecture-centered taxonomy of recurring threat mechanisms, analyzes representative incidents as empirical illustrations of these mechanisms, and summarizes protective measures as a layered control model covering dependency intake, deterministic builds, automated monitoring, CI/CD policy enforcement, and publisher hardening. Conclusion. Effective risk reduction in npm requires not a single tool, but coordinated technical and organizational controls across the dependency lifecycle; in particular, reproducible installation practices, selective control of lifecycle script execution, continuous dependency monitoring, and stronger publisher authentication and provenance mechanisms improve resilience and auditability without blocking delivery."
+ },
+ {
+  "title": "Wolf at the Door: Preventing Install-Time Attacks in npm with Latch",
+  "year": 2022,
+  "doi": "10.1145/3488932.3523262",
+  "arxiv": null,
+  "venue": "ACM Asia Conference on Computer and Communications Security (ASIA CCS)",
+  "type": "conference-paper",
+  "lang": "en",
+  "cites": 52,
+  "abstract": "The npm software ecosystem allows developers to easily import code written by others. However, manual vetting of every individual installed component is made difficult in many cases by the number of transitive dependencies brought in by installing popular packages. This has enabled attackers to propagate malicious code by hiding it deep into the dependency chains of popular packages. A particularly dangerous form of attack comes from malicious code embedded into package install scripts. We tackle the problem of preventing undesirable install-time behavior by proposing Latch, a system for mediating install-time capabilities of npm packages. Latch generates permission manifests summarizing each package's install-time behavior and checks them against user-defined policies to ensure compliance. Policies in Latch are expressed in a rich formal policy language that covers a broad range of use cases. Our key insight is that expressive Latch policies empower users to define and enforce their own individualized security needs. Evaluation of practical Latch policies on all publicly available npm packages and on a number of real-world attack packages demonstrates that our approach is effective in identifying and stopping unwanted behavior while minimizing disruption due to undesired alerts."
+ },
+ {
+  "title": "Comparative analysis of JavaScript package managers - yarn and npm",
+  "year": 2021,
+  "doi": "10.35784/jcsi.2460",
+  "arxiv": null,
+  "venue": "Journal of Computer Sciences Institute",
+  "type": "article",
+  "lang": "en",
+  "cites": 2,
+  "abstract": "In this article, two leading solutions for managing packages in projects which are using JavaScript technology (yarn and npm) were subjected to a comparative analysis. As part of the implementation, two configuration files were created, one of which represents an empty application created on the basis of an application template based on the Angular framework in version 8. The second file reflects an extensive web application based on the same framework, but with the addiction of over 100 dependencies. The research was focused on the time efficiency of both solutions."
+ },
+ {
+  "title": "Npm-ekosysteemin uhat ja niiden välttäminen",
+  "year": 2024,
+  "doi": null,
+  "arxiv": null,
+  "venue": "Tampere University Institutional Repository (Tampere University)",
+  "type": "dissertation",
+  "lang": "fi",
+  "cites": 0,
+  "abstract": "Ohjelmistokehityksen yhteydessä käytetään usein valmiita ohjelmistokomponentteja tehostamaan kehitystä. Näitä ohjelmistopaketeiksi kutsuttuja komponentteja lisätään tyypillisesti sovelluksiin täydentämään puuttuvia toiminnallisuuksia. Niin kutsutut pakettiekosysteemit, kuten npm, mahdollistavat ohjelmistopakettien sekä jakamisen että käyttöönoton osaksi sovelluksia. Pakettiekosysteemit pohjautuvat usein avoimuuteen, jolloin kuka tahansa voi julkaista- tai ottaa käyttöön kolmannen osapuolen paketteja. Vaikka paketit ovat usein suunniteltu helpottamaan kehittäjien työtä, tuo ekosysteemin avoimuus mukana myös tietoturvallisuusriskejä. Työn tavoitteena on tutustua tarkemmin erityisesti npm-ekosysteemiin liittyviin tietoturvariskeihin. Tutkimuksessa selvitetään minkälaisille uhkille pakettiekosysteemiin julkaistut haitalliset paketit voivat käyttäjän altistaa, mitkä tekijät mahdollistavat haitalliset paketit, ja lopuksi kuinka käyttäjät voivat välttää haitalliset paketit ja niiden seuraukset. Itse tutkimuskysymyksiin vastattiin moniäänisen kirjallisuuskatsauksen avulla. Tyypillisestä kirjallisuuskatsauksesta poiketen, moniäänisessä kirjallisuuskatsauksessa hyödynnetään tieteellisten materiaalien lisäksi myös niin kutsuttua harmaata kirjallisuutta. Kirjallisuustyyppinä harmaa kirjallisuus koostuu kaikesta tutkimusjulkaisujen ulkopuolelle jäävästä aineistosta, kuten raporteista, blogiteksteistä tai uutisista. Sisällyttämällä tutkimukseen harmaata kirjallisuutta, voidaan pyrkiä täydentämään tutkimuksen tuloksia asioilla, kuten kirjoittajan kokemuksilla tai oleellisilla ajankohtaisilla asioilla, joita ei tieteellisessä kirjallisuudessa käsitellä. Tutkimusmenetelmän suorituksen seurauksena kerättiin yhteensä 195 julkaisua sisältävä lopullinen aineisto, joka koostui 125 harmaan- ja 70 tieteellisen kirjallisuuden julkaisusta. Tämän pohjalta valikoiduista julkaisuista poimittiin tutkimuskysymyksiin vastaavia attribuutteja. Keräyksen päätteeksi tutkimuskysymyksiin vastaavat attribuutit luokiteltiin ja lajiteltiin yhä täsmentäviin pää- ja alaluokkiin. Lopulta kuhunkin tutkimuskysymykseen liittyvistä luokista laadittiin koosteet virtakaavioiden muodossa, joiden avulla kysymysten taustalla vaikuttavat ilmiöt ja niiden kokoluokat ovat helposti silmäiltävissä. Tutkimuksen seurauksena havaittiin, että tiedon luvaton hankkiminen esimerkiksi tietovuotojen tai -murtojen merkeissä, sekä pakettien sisältämän haitallisen koodin suoritus ovat merkittävimpiä haitallisista paketeista johtuvia uhkia. Haitallisten pakettien taustatekijöistä merkittävimmiksi havaittiin muun muassa sekä suorasti haitalliset paketit, mukaan lukien erilaiset nimiharhautukset tai haitalliset asennusskriptit että sovellusten suuret riippuvuusverkostot. Välttämiskeinoissa puolestaan korostuivat pakettien elinkaareen liittyvät toimenpiteet, muun muassa käyttöönottoon ja asennukseen tai seurantaan liittyen. Toiseksi merkittävimmäksi välttämiskeinoksi havaittiin erityisesti haavoittuvien- tai haitallisten pakettien tunnistamiseen keskittyvät työkalut."
+ },
+ {
+  "title": "Early patch releases in npm: A retrospective study of CI and integration-test signals",
+  "year": 2026,
+  "doi": "10.66308/air.e26019139",
+  "arxiv": null,
+  "venue": "American Impact Review",
+  "type": "article",
+  "lang": "en",
+  "cites": 0,
+  "abstract": "Early patch releases may reflect release problems or routine maintenance. This study examines associations between historical continuous integration (CI) configuration, integration-test signals, and subsequent npm patches. A fixed November 2024 sampling frame yielded a baseline of 599 releases from 216 repositories in 2022–2025. An exploratory extension added 155 releases from 70 repositories, published from January through 24 August 2026, with complete 30-day follow-up bounded by 25 September 2026. The combined dataset contains 754 releases from 217 repositories. Fourteen-day patch proportions were 32.2% and 36.8%, respectively; the difference was 4.6 percentage points (95% repository-bootstrap interval: −4.7 to 13.7). Baseline adjusted odds ratios were 1.03 (0.43–2.48) for CI configuration and 1.95 (1.21–3.13) for integration signals. Pooled estimates were 1.07 (0.44–2.57) and 2.25 (1.48–3.42). Only two 2026 releases lacked CI configuration, preventing a standalone CI comparison. Among CI-present 2026 releases, the integration-signal odds ratio was 3.34 (1.48–7.57). Models fitted exclusively to 2022–2024 releases were evaluated unchanged on both later cohorts. Adding engineering signals changed ROC-AUC from 0.678 to 0.626 in 2025 and from 0.704 to 0.749 in 2026; the 2026 difference remained uncertain. The extension retains the association between integration signals and early patching but does not establish a change in patch prevalence or consistent predictive improvement. These observational results concern release-process signals, not the causal effectiveness of testing or mandatory quality gates."
+ },
+ {
+  "title": "Towards a Modeling Method for Managing Node.js Projects and Dependencies",
+  "year": 2022,
+  "doi": "10.62036/isd.2022.52",
+  "arxiv": null,
+  "venue": "Proceedings of the International Conference on Information Systems Development",
+  "type": "conference-paper",
+  "lang": "en",
+  "cites": 0,
+  "abstract": "This paper proposes a domain-specific and technology-specific modeling method for managing Node.js projects. It addresses the challenge of managing dependencies in the NPM and REST ecosystems, while also providing a specialized workflow model type as a process-centric view on a software project. With the continuous growth of the Node.js environment, managing complex projects that use this technology can be chaotic, especially when it comes to planning dependencies and module integration. The deprecation of a module can lead to serious crisis regarding the projects where that module was used; consequently, traceability of deprecation propagation becomes a key requirements in Node.js project management. The modeling method introduced in this paper provides a diagrammatic solution to managing module and API dependencies in a Node.js project. It is deployed as a modeling tool that can also generate REST API documentation and Node.js project configuration files that can be executed to install the graphically designed dependencies."
+ },
+ {
+  "title": "Ecosystem-wide influences on pull request decisions: insights from NPM",
+  "year": 2025,
+  "doi": "10.1007/s10664-025-10706-1",
+  "arxiv": null,
+  "venue": "Empirical Software Engineering",
+  "type": "article",
+  "lang": "en",
+  "cites": 7,
+  "abstract": "The pull-based development model facilitates global collaboration within open-source software projects. However, whereas it is increasingly common for software to depend on other projects in their ecosystem, most research on the pull request decision-making process explored factors within projects, not the broader software ecosystem they comprise. We uncover ecosystem-wide factors that influence pull request acceptance decisions. We collected a dataset of approximately 1.8 million pull requests and 2.1 million issues from 20,052 GitHub projects within the NPM ecosystem. Of these, $$98\\%$$ depend on another project in the dataset, enabling the study of collaboration across dependent projects. We employed social network analysis to create a collaboration network in the ecosystem, and mixed-effects logistic regression and random forest techniques to measure the impact and predictive strength of the tested features. We find that gaining experience within the software ecosystem through active participation in issue-tracking systems, submitting pull requests, and collaborating with pull request integrators and the ecosystem community benefits all open-source contributors, especially project newcomers. These results are complemented with an exploratory qualitative analysis of 538 pull requests. We find that developers with ecosystem experience make contributions more commonly associated with mature developers. For example, they introduce new features and bug fixes less commonly than dependency updates as part of maintenance. Zooming in on a subset of 111 pull requests with clear ecosystem involvement, we find 3 overarching and 10 specific reasons why developers involve ecosystem projects in their pull requests. For example, when another project has implemented a solution that can be used as a reference implementation. The results show that combining ecosystem-wide factors with features studied in previous work to predict the outcome of pull requests reached an overall F1 score of 0.92. However, the outcomes of pull requests submitted by newcomers are harder to predict. Our study identified some benefits associated with ecosystem-wide collaboration dynamics, laying the groundwork for future work in this direction."
+ },
+ {
+  "title": "Research of Modern Tools for Monitoring Vulnerable npm-packages in Node.js projects",
+  "year": 2025,
+  "doi": null,
+  "arxiv": null,
+  "venue": "ELARTU (Ternopil National Technical University)",
+  "type": "dissertation",
+  "lang": "uk",
+  "cites": 0,
+  "abstract": "Кваліфікаційна робота присвячена аналізу загроз ланцюжка постачання в екосистемі Node.js та дослідженню ефективності інструментів захисту. Перший розділ закладає теоретичні основи безпеки ланцюжка постачання. У ньому розглядаються архітектура реєстру npm та специфіка управління залежностями, з акцентом на класифікацію векторів атак, таких як атаки з підміною назв пакетів або повна підміна пакетів, що становлять ключові загрози для екосистеми. Другий розділ присвячено порівняльному аналізу сучасних засобів моніторингу. У ньому визначено типові метрики ефективності сканерів, досліджено роботу інструментів сигнатурного контролю, систем аналізу досяжності коду та платформ поведінкового аналізу, виявлено їхні переваги та обмеження. Третій розділ зосереджено на обґрунтуванні комплексного підходу до захисту. У ньому запропоновано схему інтеграції засобів безпеки у CI/CD-конвеєр, описано налаштування політик автоматичного блокування загроз та продемонстровано переваги гібридної моделі, що поєднує статичний та поведінковий аналіз."
+ },
+ {
+  "title": "Npm-ekosysteemin turvallisuusnäkökulmat: Suurten kielimallien käyttö haavoittuvuuksien havaitsemisessa",
+  "year": 2024,
+  "doi": null,
+  "arxiv": null,
+  "venue": "Tampere University Institutional Repository (Tampere University)",
+  "type": "dissertation",
+  "lang": "fi",
+  "cites": 0,
+  "abstract": "Tietojenkäsittelytieteiden maisteriohjelma Marraskuu 2024Npm on yksi nykyhetken merkittävimmistä JavaScript ohjelmistokirjastoista.Se tarjoaa kehittäjille pääsyn lukemattomiin avoimen lähdekoodin ohjelmakirjastoihin tehden toiminnallisuuden lisäämisen erilaisiin ohjelmistoihin helpoksi ja vaivattomaksi.Helppoudella on kuitenkin hintansa, kirjaston käyttäjä ei todennäköisesti usein käytännössä tiedä millaista koodia hänen juuri lataamansa kirjasto oikeasti sisältää.Tämä voi jo sinällään olla merkittävä tietoturvariski, mutta npmekosysteemissä ongelma voi olla vielä monimutkaisempi.Voi olla, että paketti itsessään ei ole haavoittuvainen, mutta jokin sen riippuvuutena asennettu paketti on.Eli turvallisuus on vaarantunut transitiivisen riippuvuuden takia.Tämän tutkimuksen tarkoituksena on tarkastella npm-ekosysteemin haavoittuvuuden yleistä tasoa ja selvittää mitkä tekijät vaikuttavat siihen.Toinen tärkeä tavoite on tuoda suuret kielimallit mukaan keskusteluun ja selvittää kykenevätkö ne koodin generoimisen lisäksi erottamaan haavoittuvaa koodia npm-paketeista.Ovathan kielimallit tämän hetken teknologian aallonharjalla.Tutkielman tulokset osoittavat, että suuret kielimallit kykenevät tehokkaasti havaitsemaan npm-pakettien haavoittuvuuksia, jopa nelinkertaisella tarkkuudella perinteisiin koodianalyysityökaluihin verrattuna.Niiden käyttö kuitenkin kuluttaa runsaasti resursseja, ja npm-ekosysteemille ominaiset riippuvuudet vaikeuttavat analyysiä.Näennäisesti paras lopputulema saataisiin yhdistämällä kielimallit perinteisiin menetelmiin.Tuloksissa korostuu ekosysteemin haavoittuvuus, erityisesti monimutkaiset riippuvuudet vaikuttavat ongelmallisilta.Npm-ekosysteemin yleisimmiksi uhiksi tunnistettiin kirjoitusvirheharhautukset ja hyökkäykset ylläpitäjiä vastaan.Kiinnostava tutkimuskohde tulevaisuudessa voisi olla kehittää kielimallilla suoritettua koodianalyysiä pidemmälle.Kielimallin suuren resurssien käytön myötä pakettien riippuvuuksia ei voitu tarkastella pintaa syvemmälle.Lisäksi koeasetelman laajentaminen"
+ },
+ {
+  "title": "eduardo2580/JavaScript: Eduardo's JavaScript Projects 1.0.0",
+  "year": 2026,
+  "doi": "10.5281/zenodo.21864307",
+  "arxiv": null,
+  "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+  "type": "software",
+  "lang": "en",
+  "cites": 0,
+  "abstract": "Eduardo's JavaScript Projects — v1.0.0.0 First stable release of Eduardo's JavaScript Projects. This release contains a collection of JavaScript games, web applications, educational projects, and landing-page recreations, organized around a Next.js project launcher. Highlights Next.js project launcher Searchable project catalog Category filtering English, Spanish, and Portuguese interface 21 browser-based projects Original project assets included MIT License Release and contributor documentation Included Projects Games Alien Hunt Breakout Chrome Dinosaur Doodle Jump Duck Hunt Flappy Bird Minesweeper Pac-Man Pong Space Invaders Tic-Tac-Toe Web Applications BMI Web App EduardoAI Harvard CS50 Project Harvard CS50 Trivia Mental Math Generator Landing Pages & Clones Alura Netflix Discord Page Hulu Landing Page SpaceX Landing Page Tesla Landing Page Project Launcher The project includes a Next.js launcher that provides: Project search Category filtering One-click project opening English interface Spanish interface Portuguese interface Project metadata is stored in: public/launcher_projects.json Projects are served from the public/ directory and open directly in a new browser tab. Requirements Node.js — current LTS recommended npm A modern web browser Development Install dependencies: npm install Start the development server: npm run dev Then open: http://localhost:3000 Production Build the application: npm run build Start the production server: npm start 🧪 Validation The JavaScript source files were checked with Node.js syntax validation. The Next.js production build requires installation of the project's npm dependencies. The release package does not include node_modules."
+ },
+ {
+  "title": "A comparative study of vulnerability reporting by software composition analysis tools",
+  "year": 2021,
+  "doi": "10.1145/3475716.3475769",
+  "arxiv": null,
+  "venue": "Proceedings of the ... ACM-IEEE International Symposium on Empirical Software Engineering and Measurement/International Symposium on Empirical Software Engineering and Measurement",
+  "type": "conference-paper",
+  "lang": "en",
+  "cites": 149,
+  "abstract": "Background: Modern software uses many third-party libraries and frameworks as dependencies. Known vulnerabilities in these dependencies are a potential security risk. Software composition analysis (SCA) tools, therefore, are being increasingly adopted by practitioners to keep track of vulnerable dependencies. Aim: The goal of this study is to understand the difference in vulnerability reporting by various SCA tools. Understanding if and how existing SCA tools differ in their analysis may help security practitioners to choose the right tooling and identify future research needs. Method: We present an in-depth case study by comparing the analysis reports of 9 industry-leading SCA tools on a large web application, OpenMRS, composed of Maven (Java) and npm (JavaScript) projects. Results: We find that the tools vary in their vulnerability reporting. The count of reported vulnerable dependencies ranges from 17 to 332 for Maven and from 32 to 239 for npm projects across the studied tools. Similarly, the count of unique known vulnerabilities reported by the tools ranges from 36 to 313 for Maven and from 45 to 234 for npm projects. Our manual analysis of the tools' results suggest that accuracy of the vulnerability database is a key differentiator for SCA tools. Conclusion: We recommend that practitioners should not rely on any single tool at the present, as that can result in missing known vulnerabilities. We point out two research directions in the SCA space: i) establishing frameworks and metrics to identify false positives for dependency vulnerabilities; and ii) building automation technologies for continuous monitoring of vulnerability data from open source package ecosystems."
+ },
+ {
+  "title": "NODE.JS PROJECT ARCHITECTURE WITH SHARED DEPENDENCIES FOR MICROSERVICES",
+  "year": 2023,
+  "doi": "10.23939/istcmtm2023.03.053",
+  "arxiv": null,
+  "venue": "Measuring Equipment and Metrology",
+  "type": "article",
+  "lang": "en",
+  "cites": 3,
+  "abstract": "Microservices is an architectural style in software development that involves constructing a big solution using small, self-contained services. A set of services are connected via well-defined APIs and work together like a coherent system. The application of microservices architecture spans a wide range of domains, e.g., healthcare, finance, government, military, gaming, and entertainment. This article analyzes existing project architecture approaches for Node.js, and improves scalable project architecture for Node.js using shared dependencies. The proposed project architecture with shared module dependencies is explicitly created for Node.js microservice. Also, the article shows the results obtained from a test project that was created based on the proposed architecture."
+ },
+ {
+  "title": "Supply Chain Insecurity: Exposing Vulnerabilities in iOS Dependency Management Systems",
+  "year": 2026,
+  "doi": "10.1007/978-3-032-42939-1_1",
+  "arxiv": null,
+  "venue": "Lecture notes in computer science",
+  "type": "conference-paper",
+  "lang": "en",
+  "cites": 1,
+  "abstract": null
+ },
+ {
+  "title": "\"I wasn't sure if this is indeed a security risk\": Data-driven Understanding of Security Issue Reporting in GitHub Repositories of Open Source npm Packages",
+  "year": 2025,
+  "doi": "10.48550/arxiv.2506.07728",
+  "arxiv": null,
+  "venue": "arXiv",
+  "type": "preprint",
+  "lang": "en",
+  "cites": 4,
+  "abstract": "The npm (Node Package Manager) ecosystem is the most important package manager for JavaScript development with millions of users. Consequently, a plethora of earlier work investigated how vulnerability reporting, patch propagation, and in general detection as well as resolution of security issues in such ecosystems can be facilitated. However, understanding the ground reality of security-related issue reporting by users (and bots) in npm-along with the associated challenges has been relatively less explored at scale. In this work, we bridge this gap by collecting 10,907,467 issues reported across GitHub repositories of 45,466 diverse npm packages. We found that the tags associated with these issues indicate the existence of only 0.13% security-related issues. However, our approach of manual analysis followed by developing high accuracy machine learning models identify 1,617,738 security-related issues which are not tagged as security-related (14.8% of all issues) as well as 4,461,934 comments made on these issues. We found that the bots which are in wide use today might not be sufficient for either detecting or offering assistance. Furthermore, our analysis of user-developer interaction data hints that many user-reported security issues might not be addressed by developers-they are not tagged as security-related issues and might be closed without valid justification. Consequently, a correlation analysis hints that the developers quickly handle security issues with known solutions (e.g., corresponding to CVE). However, security issues without such known solutions (even with reproducible code) might not be resolved. Our findings offer actionable insights for improving security management in open-source ecosystems, highlighting the need for smarter tools and better collaboration. The data and code for this work is available at https://doi.org/10.5281/zenodo.15614029"
+ },
+ {
+  "title": "Insecure Ingredients? Exploring Dependency Update Patterns of Bundled JavaScript Packages on the Web",
+  "year": 2026,
+  "doi": "10.1145/3744916.3787780",
+  "arxiv": null,
+  "venue": "ACM/IEEE International Conference on Software Engineering: Companion Proceedings (ICSE-Companion)",
+  "type": "conference-paper",
+  "lang": "en",
+  "cites": 1,
+  "abstract": "Reusable software components, typically distributed as packages, are a central paradigm of modern software development. The JavaScript ecosystem serves as a prime example, offering millions of packages with their use being promoted as idiomatic. However, download statistics on npm raise security concerns as they indicate a high popularity of vulnerable package versions while their real prevalence on production websites remains unknown. Package version detection mechanisms fill this gap by extracting utilized packages and versions from observed artifacts on the web. Prior research focuses on mechanisms for either hand-selected popular packages in bundles or for single-file resources utilizing the global namespace. This does not allow for a thorough analysis of modern web applications' dependency update behavior at scale. In this work, we improve upon this by presenting Aletheia, a package-agnostic method which dissects JavaScript bundles to identify package versions through algorithms originating from the field of plagiarism detection. We show that this method clearly outperforms the existing approaches in practical settings. Furthermore, we crawl the Tranco top 100,000 domains to reveal that 5% - 20% of domains update their dependencies within 16 weeks. Surprisingly, from a longitudinal perspective, bundled packages are updated significantly faster than their CDN-included counterparts, with consequently up to 10 times fewer known vulnerable package versions included. Still, we observe indicators that few widespread vendors seem to be a major driving force behind timely updates, implying that quantitative measures are not painting a complete picture."
+ },
+ {
+  "title": "File-Level Copying Is an Implicit Dependency in Open Source",
+  "year": 2026,
+  "doi": "10.48550/arxiv.2607.02059",
+  "arxiv": null,
+  "venue": "arXiv",
+  "type": "preprint",
+  "lang": "en",
+  "cites": 2,
+  "abstract": "File-level copying is a widespread but ungoverned form of software reuse. Copying files across repositories reduces supply-chain visibility: it removes the four observable signals a package manager provides for a declared dependency (provenance, maintenance, security, and compliance) with no mechanism to restore them. To characterize the scale and consequences of this unmanaged reuse, we present a mixed-method study of copying across the entire open-source ecosystem using World of Code (WoC). From a 0.1% commit sample, we extract 690,500 copy events and retain 3,912 rationale-bearing copy commits for intent labeling. We show that the 13 axial copy forms, spanning vendored dependencies, hardware/driver synchronization, scaffolding, UI assets, and direct source-code reuse, are unreliable proxies for developer intent: among rationale-bearing commits, hardware/driver copies are predominantly fork-maintenance work (78%), while dependency-vendoring copies more often signal upstream bypass (70%) than offline availability. These visibility gaps are form-specific: security and license risk concentrate in complementary copy forms. Copied sources are frequently stale (median 155 days; 38.5% over one year old) and seldom record a recoverable origin (4.3% documented), let alone a checkable version (2.0% versioned); even vendored copies record where they came from only 10% of the time. Security risk concentrates in vendored dependencies: 17,314 CVE-risk copy commits in the full-WoC graph, 88% in the dependency-vendoring form; 80% score CVSS >= 7.0 and upstream-fix adoption is only 47%-84%. License risk concentrates in direct source-code reuse: 41,777 pre-validation candidates, 66% in the source-code form, with 39 verified high-star violations (kappa = 0.752). Both risks reach packaged software and are invisible to dependency scanners operating on declared metadata alone."
+ }
+]

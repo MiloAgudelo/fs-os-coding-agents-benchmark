@@ -1,0 +1,222 @@
+[
+ {
+  "title": "SetupBench: Assessing Software Engineering Agents' Ability to Bootstrap Development Environments",
+  "year": 2025,
+  "doi": "10.48550/arxiv.2507.09063",
+  "arxiv": null,
+  "venue": "arXiv",
+  "type": "preprint",
+  "lang": "en",
+  "cites": 21,
+  "abstract": "Modern Large Language Model (LLM) agents promise end to end assistance with real-world software tasks, yet existing benchmarks evaluate LLM agents almost exclusively in pre-baked environments where every dependency is pre-installed. To fill this gap, we introduce SetupBench, a 93 instance benchmark that isolates the environment-bootstrap skill: starting from a bare Linux sandbox, an agent must install packages, resolve dependency conflicts, initialize databases, and configure background services. Our tasks span seven language ecosystems, five database engines, and multi-service orchestration scenarios, each accompanies by a natural language problem statement and a deterministic success command. Through evaluation of OpenHands, a state-of-the-art coding agent, we find low success rates across task categories, with particular challenges in repository setup (38.9-57.4%) and local database configuration (20.0-53.3%). Our analysis reveals systematic failure modes including incomplete development tooling installation, hallucinated task constraints, and non-persistent environment modifications that break agent-human collaboration workflows. We identify substantial inefficiencies in agent exploration strategies, with 38-89% of actions being unnecessary compared to optimal human behavior. These findings highlight gaps in current agents' practical environment-bootstrap capabilities. By targeting this critical yet under-evaluated capability, SetupBench provides a rigorous yard-stick for the next generation of software developer agents aiming to solve end to end real-wold tasks."
+ },
+ {
+  "title": "Integrating Artificial Agents into Development within the Course “Software Development Environments and Programming Technologies”",
+  "year": 2026,
+  "doi": "10.35668/mlpte2025-2026-10",
+  "arxiv": null,
+  "venue": null,
+  "type": "book-chapter",
+  "lang": "uk",
+  "cites": 0,
+  "abstract": "This paper explores approaches to integrating artificial agents and generative AI tools into the educational process for training information technology specialists. Using the “Software Development Environments and Technologies” course as a case study, methods of leveraging AI to assist students with database design, ASP.NET Core web application development, and containerization are examined. The paper outlines strategies that not only streamline the writing of routine code but also foster students’ skills in critically analyzing generated solutions and developing architectural thinking."
+ },
+ {
+  "title": "Development of a Method for Building a Trusted Environment by Using Hidden Software Agent Steganography",
+  "year": 2021,
+  "doi": "10.1088/1742-6596/2096/1/012047",
+  "arxiv": null,
+  "venue": "Journal of Physics Conference Series",
+  "type": "conference-paper",
+  "lang": "en",
+  "cites": 2,
+  "abstract": "For more than a decade, the scientific community has been developing various models of insider actions in the trusted-zone information system and methods for identifying such. All those years, they have been facing the challenge of finding quality data samples for analysis and testing, and it is the availability of reliable data on the attack that is crucial for any research or detection of attempts to steal or compromise legal software. Unfortunately, collection of such samples remains nearly impossible despite some attempts to do so. Any data on incidents is either incomplete or inaccurate, or is not available at all. Software developers also face lack of resources, including time. Developers do not have enough time, funding, material resources, or qualifications to make a sturdy security system, which is why they need to use third-party automations that dock a security module to the compiled program. The strength of this approach is that such a system can be embedded in any software, whereas the weakness is that the method is \"one-size-fits-all\". Standard protections span across multiple programs, which results in a higher chance of being hacked."
+ },
+ {
+  "title": "Development of software architecture for a 3d virtual environment with the incorporation of a reactive intelligent agent",
+  "year": 2019,
+  "doi": null,
+  "arxiv": null,
+  "venue": "Journal of Theoretical and Applied Information Technology",
+  "type": "article",
+  "lang": "en",
+  "cites": 5,
+  "abstract": null
+ },
+ {
+  "title": "DEVELOPMENT OF A METHODOLOGY FOR BUILDING A TRUSTED ENVIRONMENT BASED ON A HIDDEN SOFTWARE AGENT. PART 3. THE PRINCIPLE OF OPERATION OF THE SOFTWARE AGENT AND CHECKING ITS PERFORMANCE",
+  "year": 2021,
+  "doi": "10.46418/2079-8199_2021_4_5",
+  "arxiv": null,
+  "venue": "Вестник Санкт-Петербургского государственного университета технологии и дизайна Серия 1 Естественные и технические науки",
+  "type": "article",
+  "lang": "ru",
+  "cites": 0,
+  "abstract": "Previously published works [1], [2], [5], [7] deal with the development of a software agent, the construction of this code, as well as the implementation of the digital watermark in software. In particular, the works [5], [[7] meant a certain trusted zone in which the software agent distribution was analyzed. The overall results of possible actions of a software agent were compared by analogy with computer viruses and always had approximate coefficients of the share of stay in the trusted zone. This is necessary for the construction of reliable mechanisms for the functioning of the hidden software agent."
+ },
+ {
+  "title": "DEVELOPMENT OF A METHODOLOGY FOR BUILDING A TRUSTED ENVIRONMENT BASED ON A HIDDEN SOFTWARE AGENT. PART 1. RESEARCH",
+  "year": 2021,
+  "doi": "10.46418/2079-8199_2021_2_2",
+  "arxiv": null,
+  "venue": "Вестник Санкт-Петербургского государственного университета технологии и дизайна Серия 1 Естественные и технические науки",
+  "type": "article",
+  "lang": "ru",
+  "cites": 0,
+  "abstract": "For more than 10 years, the scientific community has been developing various models of insider actions in the information system of the trusted zone and ways to identify them. A common problem throughout all these years has been and remains the problem of the availability of a high-quality sample of data for analysis and testing, and the availability of reliable information about the attack is extremely important for any research or detection of attempts to steal and compromise legal software. Unfortunately, it is still practically impossible to get it, even though certain attempts are being made to collect it. Either the available information on incidents is insufficiently complete or accurate, or it is absent in principle."
+ },
+ {
+  "title": "DEVELOPMENT OF A METHODOLOGY FOR BUILDING A TRUSTED ENVIRONMENT BASED ON A HIDDEN SOFTWARE AGENT. PART 2. TESTING AND EVALUATION OF EFFECTIVENESS",
+  "year": 2021,
+  "doi": "10.46418/2079-8199_2021_3_1",
+  "arxiv": null,
+  "venue": "Вестник Санкт-Петербургского государственного университета технологии и дизайна Серия 1 Естественные и технические науки",
+  "type": "article",
+  "lang": "ru",
+  "cites": 0,
+  "abstract": "We are talking about the development of a software agent, the construction of this code, as well as the introduction of a digital watermark (CVZ) in software (software). The overall results of possible actions of the software agent were compared by analogy with computer viruses and always had approximate coefficients of the proportion of stay in the trusted zone. This is necessary for the construction of reliable mechanisms for the functioning of a hidden software agent."
+ },
+ {
+  "title": "Desenvolvimento de software assistido por inteligência artificial: uma análise comparativa entre ambientes conversacionais e ferramentas agênticas.",
+  "year": 2026,
+  "doi": "10.69849/84apx086",
+  "arxiv": null,
+  "venue": "Revista fisio&terapia.",
+  "type": "article",
+  "lang": "en",
+  "cites": 0,
+  "abstract": "The adoption of Large Language Models (LLMs) has transformed the software development cycle, offering significant gains in rapid prototyping. However, the use of purely conversational interfaces frequently results in a loss of architectural coherence and code degradation across multiple iterations. This paper critically analyzes the construction process of a sensor monitoring web application (PHP and XML persistence), comparing initial generation in a conversational environment (Claude Chat) with structured refinement in a code-oriented agentic tool (Claude Code). The results highlight the occurrence of the code drift phenomenon in chat interactions, in addition to integration failures, security vulnerabilities (Cross-Site Scripting), and version incompatibilities. In contrast, the transition to an agentic environment combined with context persistence in Markdown files (CLAUDE.md and README.md) and modular technical auditing reduced token consumption, eliminated critical failures, and ensured system stability. Furthermore, the infeasibility of local models (Gemma 4) in restricted computational infrastructures compared to the efficiency of cloud environments is discussed."
+ },
+ {
+  "title": "ChatDev: Communicative Agents for Software Development",
+  "year": 2024,
+  "doi": "10.18653/v1/2024.acl-long.810",
+  "arxiv": null,
+  "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+  "type": "conference-paper",
+  "lang": "en",
+  "cites": 1689,
+  "abstract": "Software development is a complex task that necessitates cooperation among multiple members with diverse skills. Numerous studies used deep learning to improve specific phases in a waterfall model, such as design, coding, and testing. However, the deep learning model in each phase requires unique designs, leading to technical inconsistencies across various phases, which results in a fragmented and ineffective development process. In this paper, we introduce ChatDev, a chat-powered software development framework in which specialized agents driven by large language models (LLMs) are guided in what to communicate (via chat chain) and how to communicate (via communicative dehallucination). These agents actively contribute to the design, coding, and testing phases through unified language-based communication, with solutions derived from their multi-turn dialogues. We found their utilization of natural language is advantageous for system design, and communicating in programming language proves helpful in debugging. This paradigm demonstrates how linguistic communication facilitates multi-agent collaboration, establishing language as a unifying bridge for autonomous task-solving among LLM agents. The code and data are available at https://github.com/OpenBMB/ChatDev."
+ },
+ {
+  "title": "ChatDev: Communicative Agents for Software Development",
+  "year": 2023,
+  "doi": "10.48550/arxiv.2307.07924",
+  "arxiv": null,
+  "venue": "arXiv",
+  "type": "preprint",
+  "lang": "en",
+  "cites": 1253,
+  "abstract": "Software development is a complex task that necessitates cooperation among multiple members with diverse skills. Numerous studies used deep learning to improve specific phases in a waterfall model, such as design, coding, and testing. However, the deep learning model in each phase requires unique designs, leading to technical inconsistencies across various phases, which results in a fragmented and ineffective development process. In this paper, we introduce ChatDev, a chat-powered software development framework in which specialized agents driven by large language models (LLMs) are guided in what to communicate (via chat chain) and how to communicate (via communicative dehallucination). These agents actively contribute to the design, coding, and testing phases through unified language-based communication, with solutions derived from their multi-turn dialogues. We found their utilization of natural language is advantageous for system design, and communicating in programming language proves helpful in debugging. This paradigm demonstrates how linguistic communication facilitates multi-agent collaboration, establishing language as a unifying bridge for autonomous task-solving among LLM agents. The code and data are available at https://github.com/OpenBMB/ChatDev."
+ },
+ {
+  "title": "Autonomous Agents in Software Development: A Vision Paper",
+  "year": 2025,
+  "doi": "10.1007/978-3-031-72781-8_2",
+  "arxiv": null,
+  "venue": "Lecture notes in business information processing",
+  "type": "conference-paper",
+  "lang": "en",
+  "cites": 53,
+  "abstract": "Large Language Models (LLM) are reshaping the field of Software Engineering (SE). They enable innovative methods for executing many SE tasks, including automation of entire process of Software Development Life Cycle (SDLC). However, only a limited number of existing works have thoroughly explored the potential of LLM based AI agents to automate the entire lifecycle in SE. In this paper, we demonstrate the success of our initial efforts in automating the entire lifecycle autonomously based on given software specification as input, which has shown remarkable efficiency and significantly reduced development time. Our preliminary results suggest that the careful implementation of AI agents can enhance the development lifecycle. We aim to streamline the SDLC by integrating all phases into an AI-driven chat interface, enhancing efficiency and transparency. Furthermore, we seek to enhance collaboration, creating an environment where stakeholders from various backgrounds can contribute, review, and refine ideas and requirements in real-time. This forward-looking direction guarantees to redefine the paradigms of SE and also make software creation more inclusive, collaborative, and efficient."
+ },
+ {
+  "title": "Demystifying LLM-Based Software Engineering Agents",
+  "year": 2025,
+  "doi": "10.1145/3715754",
+  "arxiv": null,
+  "venue": "Proceedings of the ACM on software engineering.",
+  "type": "article",
+  "lang": "en",
+  "cites": 1110,
+  "abstract": "Recent advancements in large language models (LLMs) have significantly advanced the automation of software development tasks, including code synthesis, program repair, and test generation. More recently, researchers and industry practitioners have developed various autonomous LLM agents to perform end-to-end software development tasks. These agents are equipped with the ability to use tools, run commands, observe feedback from the environment, and plan for future actions. However, the complexity of these agent-based approaches, together with the limited abilities of current LLMs, raises the following question: Do we really have to employ complex autonomous software agents? To attempt to answer this question, we build Agentless – an agentless approach to automatically resolve software development issues. Compared to the verbose and complex setup of agent-based approaches, Agentless employs a simplistic three-phase process of localization, repair, and patch validation, without letting the LLM decide future actions or operate with complex tools. Our results on the popular SWE-bench Lite benchmark show that surprisingly the simplistic Agentless is able to achieve both the highest performance (32.00%, 96 correct fixes) and low cost ($0.70) compared with all existing open-source software agents at the time of paper submission! Agentless also achieves more than 50% solve rate when using Claude 3.5 Sonnet on the new SWE-bench Verified benchmark. In fact, Agentless has already been adopted by OpenAI as the go-to approach to showcase the real-world coding performance of both GPT-4o and the new o1 models; more recently, Agentless has also been used by DeepSeek to evaluate their newest DeepSeek V3 and R1 models. Furthermore, we manually classified the problems in SWE-bench Lite and found problems with exact ground truth patches or insufficient/misleading issue descriptions. As such, we construct SWE-bench Lite- S by excluding such problematic issues to perform more rigorous evaluation and comparison. Our work highlights the currently overlooked potential of a simplistic, cost-effective technique in autonomous software development. We hope Agentless will help reset the baseline, starting point, and horizon for autonomous software agents, and inspire future work along this crucial direction. We have open-sourced Agentless at: https://github.com/OpenAutoCoder/Agentless"
+ },
+ {
+  "title": "A Unified Agentic Development Lifecycle Framework for the Software Industry",
+  "year": 2026,
+  "doi": "10.1109/citds70571.2026.11706838",
+  "arxiv": null,
+  "venue": "IEEE Conference on Information Technology and Data Science (CITDS)",
+  "type": "conference-paper",
+  "lang": "en",
+  "cites": 0,
+  "abstract": "The adoption of generative and agentic artificial intelligence is reshaping software engineering by enabling autonomous or semi-autonomous agents to plan, generate code, use tools, test software, and interact with development environments. However, traditional Software Development Lifecycle models and AI-assisted software development practices do not fully address the lifecycle needs of agentic software systems. This paper proposes a Unified Agentic Development Lifecycle framework for the software industry. The framework organizes agentic software engineering into Design, Build, and Operate phases, supported by a continuous control plane for evaluation, monitoring, governance, and security. The paper provides an industryoriented taxonomy, lifecycle meta-model, phase mapping and maturity alignment for software organizations adopting agentic AI. The proposed framework is evaluated conceptually through comparative mapping and is positioned as a foundation for future empirical validation in industrial software engineering settings."
+ },
+ {
+  "title": "OpenHands: An Open Platform for AI Software Developers as Generalist Agents",
+  "year": 2025,
+  "doi": "10.48550/arxiv.2407.16741",
+  "arxiv": null,
+  "venue": "International Conference on Learning Representations",
+  "type": "conference-paper",
+  "lang": "en",
+  "cites": 1833,
+  "abstract": "Software is one of the most powerful tools that we humans have at our disposal; it allows a skilled programmer to interact with the world in complex and profound ways. At the same time, thanks to improvements in large language models (LLMs), there has also been a rapid development in AI agents that interact with and affect change in their surrounding environments. In this paper, we introduce OpenHands (f.k.a. OpenDevin), a platform for the development of powerful and flexible AI agents that interact with the world in similar ways to those of a human developer: by writing code, interacting with a command line, and browsing the web. We describe how the platform allows for the implementation of new agents, safe interaction with sandboxed environments for code execution, coordination between multiple agents, and incorporation of evaluation benchmarks. Based on our currently incorporated benchmarks, we perform an evaluation of agents over 15 challenging tasks, including software engineering (e.g., SWE-BENCH) and web browsing (e.g., WEBARENA), among others. Released under the permissive MIT license, OpenHands is a community project spanning academia and industry with more than 2.1K contributions from over 188 contributors."
+ },
+ {
+  "title": "WebArena: A Realistic Web Environment for Building Autonomous Agents",
+  "year": 2024,
+  "doi": null,
+  "arxiv": null,
+  "venue": "International Conference on Learning Representations",
+  "type": "conference-paper",
+  "lang": "en",
+  "cites": 1359,
+  "abstract": "With advances in generative AI, there is now potential for autonomous agents to manage daily tasks via natural language commands. However, current agents are primarily created and tested in simplified synthetic environments, leading to a disconnect with real-world scenarios. In this paper, we build an environment for language-guided agents that is highly realistic and reproducible. Specifically, we focus on agents that perform tasks on the web, and create an environment with fully functional websites from four common domains: e-commerce, social forum discussions, collaborative software development, and content management. Our environment is enriched with tools (e.g., a map) and external knowledge bases (e.g., user manuals) to encourage human-like task-solving. Building upon our environment, we release a set of benchmark tasks focusing on evaluating the functional correctness of task completions. The tasks in our benchmark are diverse, long-horizon, and designed to emulate tasks that humans routinely perform on the internet. We experiment with several baseline agents, integrating recent techniques such as reasoning before acting. The results demonstrate that solving complex tasks is challenging: our best GPT-4-based agent only achieves an end-to-end task success rate of 14.41%, significantly lower than the human performance of 78.24%. These results highlight the need for further development of robust agents, that current state-of-the-art large language models are far from perfect performance in these real-life tasks, and that \\ours can be used to measure such progress.\\footnote{Code, data, environment reproduction instructions, video demonstrations are available in the supplementary.}"
+ },
+ {
+  "title": "Human-In-The-Loop Software Development Agents",
+  "year": 2025,
+  "doi": "10.1109/icse-seip66354.2025.00036",
+  "arxiv": null,
+  "venue": "IEEE/ACM International Conference on Software Engineering: Software Engineering in Practice (ICSE-SEIP)",
+  "type": "conference-paper",
+  "lang": "en",
+  "cites": 117,
+  "abstract": "Recently, Large Language Models (LLMs)-based multi-agent paradigms for software engineering are introduced to automatically resolve software development tasks (e.g., from a given issue to source code). However, existing work is evaluated based on historical benchmark datasets, rarely considers human feedback at each stage of the automated software development process, and has not been deployed in practice. In this paper, we introduce a Human-in-the-loop LLM-based Agents framework (HULA) for software development that allows software engineers to refine and guide LLMs when generating coding plans and source code for a given task. We design, implement, and deploy the HULA framework into Atlassian JIRA for internal uses. Through a multi-stage evaluation of the HULA framework, Atlassian software engineers perceive that HULA can minimize the overall development time and effort, especially in initiating a coding plan and writing code for straightforward tasks. On the other hand, challenges around code quality remain a concern in some cases. We draw lessons learned and discuss opportunities for future work, which will pave the way for the advancement of LLM-based agents in software development."
+ },
+ {
+  "title": "AgentStepper: Interactive Debugging of Software Development Agents",
+  "year": 2026,
+  "doi": "10.48550/arxiv.2602.06593",
+  "arxiv": null,
+  "venue": "arXiv",
+  "type": "preprint",
+  "lang": "en",
+  "cites": 15,
+  "abstract": "Software development agents powered by large language models (LLMs) have shown great promise in automating tasks like environment setup, issue solving, and program repair. Unfortunately, understanding and debugging such agents remain challenging due to their complex and dynamic nature. Developers must reason about trajectories of LLM queries, tool calls, and code modifications, but current techniques reveal little of this intermediate process in a comprehensible format. The key insight of this paper is that debugging software development agents shares many similarities with conventional debugging of software programs, yet requires a higher level of abstraction that raises the level from low-level implementation details to high-level agent actions. Drawing on this insight, we introduce AgentStepper, the first interactive debugger for LLM-based software engineering agents. AgentStepper enables developers to inspect, control, and interactively manipulate agent trajectories. AgentStepper represents trajectories as structured conversations among an LLM, the agent program, and tools. It supports breakpoints, stepwise execution, and live editing of prompts and tool invocations, while capturing and displaying intermediate repository-level code changes. Our evaluation applies AgentStepper to three state-of-the-art software development agents, ExecutionAgent, SWE-Agent, and RepairAgent, showing that integrating the approach into existing agents requires minor code changes (39-42 edited lines). Moreover, we report on a user study with twelve participants, indicating that AgentStepper improves the ability of participants to interpret trajectories (64% vs. 67% mean performance) and identify bugs in the agent's implementation (17% vs. 60% success rate), while reducing perceived workload (e.g., frustration reduced from 5.4/7.0 to 2.4/7.0) compared to conventional tools."
+ },
+ {
+  "title": "A Multi-Agent LLM Environment for Software Design and Refactoring: A Conceptual Framework",
+  "year": 2025,
+  "doi": "10.1109/southeastcon56624.2025.10971563",
+  "arxiv": null,
+  "venue": "IEEE SoutheastCon",
+  "type": "conference-paper",
+  "lang": "en",
+  "cites": 24,
+  "abstract": "Modern software systems demand continuous evolution to maintain performance, scalability, and security. Traditional single-agent AI-driven code refactoring approaches are often limited in addressing the multi-faceted constraints (e.g., performance, security, maintainability) that emerge during complex software design tasks. In this paper, we propose a novel Multi-Agent Large Language Model (LLM) Environment for automated software design and refactoring. Our conceptual framework comprises specialized LLM “experts,” each trained or fine-tuned on a different aspect of software engineering (performance optimization, security hardening, UI/UX, maintainability). These agents collaborate in a cooperative or competitive fashion-using coordination protocols akin to consensus or auction mechanisms-to synthesize design insights and refactoring recommendations. We present formal definitions of agent interactions (including mathematical notation for termination conditions), a sequence diagram demonstrating agent collaboration, a complexity analysis of the coordination mechanism, and an expanded reference list. Preliminary experimental design is outlined to demonstrate how multi-agent interactions may resolve conflicting design goals more effectively than a single-agent approach. Our aim is to provide a roadmap for integrating multi-agent LLMs into the software development lifecycle, thereby improving development efficiency, reducing technical debt, and enhancing software quality."
+ },
+ {
+  "title": "Software Kit for Ubiquitous Agent Development (SKUAD)",
+  "year": 2018,
+  "doi": null,
+  "arxiv": null,
+  "venue": "HAL",
+  "type": "software",
+  "lang": "en",
+  "cites": 2,
+  "abstract": "SKUAD stands for \"Software Kit for Ubiquitous Agent Development.\" This free and multi-platform toolkit allows the creation of ambient and ubiquitous multi-agent systems. Ambient multi-agent systems enable agents to operate in our real environment, while ubiquitous systems operate in our real environment regardless of the physical substrate they run on. Thus, SKUAD can run on different devices with microprocessors, such as classic computers or Raspberry Pi. It also runs on specific versions of micro-controller chips, such as Arduino Chips or ESP8266. This toolbox was developed by the Collective Adaptive Systems Research Group in the LIM lab at the University of Reunion Island. The idea stems from the observation of the outburst of the Internet of Things and the necessity to have software that can make this mass of objects more consistent.SKUAD is composed of four software blocks:(1) HubUDP: This is the network part of the toolkit responsible for facilitating communication among the various components, even when multiple instances are executed on different devices. It is a zeroconf middleware that allows the creation of overlay networks.(2) UDA (Unified Device Architecture): UDA is a software architecture responsible for normalizing communication between devices (actuators, sensors, etc.) and software code through an introspective process. This enables the linking of agents to our real environment through different devices.(3) Ubiquity: Ubiquity operates for social interactions among agents, essential for multi-agent systems. It allows explicit and implicit communication between agents through specified slots. These slots include physical slots for physical interaction abilities and social slots for social interaction abilities. In SKUAD, agents can interact within the same \"space,\" facilitating various forms of communication.(4) AgentU: AgentU encompasses all the formalisms that allow the creation of agents, based on the underlying components.In addition to operating in ambient mode, SKUAD can also be used in simulated mode. This extension is called SimSKUAD."
+ },
+ {
+  "title": "iCoder: A multi agent software development platform",
+  "year": 2026,
+  "doi": "10.1016/j.infsof.2026.108224",
+  "arxiv": null,
+  "venue": "Information and Software Technology",
+  "type": "article",
+  "lang": "en",
+  "cites": 1,
+  "abstract": null
+ }
+]

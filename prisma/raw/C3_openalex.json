@@ -1,0 +1,222 @@
+[
+ {
+  "title": "SplitFS: reducing software overhead in file systems for persistent memory",
+  "year": 2019,
+  "doi": "10.1145/3341301.3359631",
+  "arxiv": null,
+  "venue": "ACM SIGOPS Symposium on Operating Systems Principles (SOSP)",
+  "type": "conference-paper",
+  "lang": "en",
+  "cites": 225,
+  "abstract": "We present SplitFS, a file system for persistent memory (PM) that reduces software overhead significantly compared to state-of-the-art PM file systems. SplitFS presents a novel split of responsibilities between a user-space library file system and an existing kernel PM file system. The user-space library file system handles data operations by intercepting POSIX calls, memory-mapping the underlying file, and serving the read and overwrites using processor loads and stores. Metadata operations are handled by the kernel PM file system (ext4 DAX). SplitFS introduces a new primitive termed relink to efficiently support file appends and atomic data operations. SplitFS provides three consistency modes, which different applications can choose from, without interfering with each other. SplitFS reduces software overhead by up-to 4x compared to the NOVA PM file system, and 17x compared to ext4 DAX. On a number of micro-benchmarks and applications such as the LevelDB key-value store running the YCSB benchmark, SplitFS increases application performance by up to 2x compared to ext4 DAX and NOVA while providing similar consistency guarantees."
+ },
+ {
+  "title": "Performance Evaluations of Distributed File Systems for Scientific Big Data in FUSE Environment",
+  "year": 2021,
+  "doi": "10.3390/electronics10121471",
+  "arxiv": null,
+  "venue": "Electronics",
+  "type": "article",
+  "lang": "en",
+  "cites": 25,
+  "abstract": "Data are important and ever growing in data-intensive scientific environments. Such research data growth requires data storage systems that play pivotal roles in data management and analysis for scientific discoveries. Redundant Array of Independent Disks (RAID), a well-known storage technology combining multiple disks into a single large logical volume, has been widely used for the purpose of data redundancy and performance improvement. However, this requires RAID-capable hardware or software to build up a RAID-enabled disk array. In addition, it is difficult to scale up the RAID-based storage. In order to mitigate such a problem, many distributed file systems have been developed and are being actively used in various environments, especially in data-intensive computing facilities, where a tremendous amount of data have to be handled. In this study, we investigated and benchmarked various distributed file systems, such as Ceph, GlusterFS, Lustre and EOS for data-intensive environments. In our experiment, we configured the distributed file systems under a Reliable Array of Independent Nodes (RAIN) structure and a Filesystem in Userspace (FUSE) environment. Our results identify the characteristics of each file system that affect the read and write performance depending on the features of data, which have to be considered in data-intensive computing environments."
+ },
+ {
+  "title": "Native Build System for Unity Builds with Sophisticated Bundle Strategies",
+  "year": 2020,
+  "doi": "10.1587/transinf.2020edp7105",
+  "arxiv": null,
+  "venue": "IEICE Transactions on Information and Systems",
+  "type": "article",
+  "lang": "en",
+  "cites": 2,
+  "abstract": "Build systems are essential tools for developing large software projects. Traditionally, build systems have been designed for high incremental-build performance. However, the longer build times of recent large C++ projects have imposed a requirement on build systems: i.e., unity builds. Unity builds are a build technique for speeding up sequential compilation of many source files by bundling multiple source files into one. Unity builds lead to a significant reduction in build time through removal of redundant parsing of shared header files. However, unity builds have a negative effect on incremental builds because each compiler task gets larger. Our previous study reported existing unity builds overlook many better bundle configurations that improve unity-build performance without increasing the incremental-build time. Motivated by the problem, we present a novel build system for better performance in unity builds. Our build system aims to achieve competitive unity-build performance in full builds with mitigating the negative effect on incremental builds. To accomplish this goal, our build system uses sophisticated bundle strategies developed on the basis of hints extracted from the preprocessed code of each source file. Thanks to the strategies, our build system finds better bundle configurations that improve both of the full-build performance and the incremental-build performance in unity builds. For example, in comparison with the state-of-the-art unity builds of WebKit, our build system improves build performance by 9% in full builds, by 39% in incremental builds, and by 23% in continuous builds that include both types of the builds."
+ },
+ {
+  "title": "Build Code Needs Maintenance Too: A Study on Refactoring and Technical Debt in Build Systems",
+  "year": 2025,
+  "doi": "10.1109/msr66628.2025.00098",
+  "arxiv": null,
+  "venue": "International Conference on Mining Software Repositories (MSR)",
+  "type": "conference-paper",
+  "lang": "en",
+  "cites": 13,
+  "abstract": "In modern software engineering, build systems play the crucial role of facilitating the conversion of source code into software artifacts. Recent research has explored high-level causes of build failures, but has largely overlooked the structural properties of build files. Akin to source code, build systems face technical debt challenges that hinder maintenance and optimization. While refactoring is often seen as a key tool for addressing technical debt in source code, there is a significant research gap regarding the specific refactoring changes developers apply to build code and whether these refactorings effectively address technical debt.In this paper, we address this gap by examining refactorings applied to build scripts in open-source projects, covering the widely used build systems of Gradle, Ant, and Maven. Additionally, we investigate whether these refactorings are used to tackle technical debts in build systems. Our analysis was conducted on 725 examined build-file-related commits. We identified 24 build-related refactorings, which we divided into 6 main categories. These refactorings are organized into the first empirically derived taxonomy of build system refactorings. Furthermore, we investigate how developers employ these refactoring types to address technical debts via a manual commitanalysis and a developer survey. In this context, we identified 5 technical debts addressed by these refactorings and discussed their correlation with the different refactorings. Finally, we introduce BuildRefMiner, an LLM-powered tool leveraging GPT40 to automate the detection of refactorings within build systems. We evaluated its performance and found that it achieves an F1 score of 0.76 across all build systems.This study will serve as a foundational building block for guiding future research and practice in the maintenance and optimization of build systems. BuildRefMiner and the replication package for this study are available at [1]"
+ },
+ {
+  "title": "Ad Hoc File Systems for High-Performance Computing",
+  "year": 2020,
+  "doi": "10.1007/s11390-020-9801-1",
+  "arxiv": null,
+  "venue": "Journal of Computer Science and Technology",
+  "type": "article",
+  "lang": "en",
+  "cites": 41,
+  "abstract": null
+ },
+ {
+  "title": "Decreasing Build Time in Open Build Service Through Containerization: Implementation and Performance Analysis",
+  "year": 2025,
+  "doi": null,
+  "arxiv": null,
+  "venue": "Tampere University Institutional Repository (Tampere University)",
+  "type": "dissertation",
+  "lang": "en",
+  "cites": 0,
+  "abstract": "The Open Build Service (OBS) enables reproducible software package creation but suffers from a performance bottleneck during build initialization. Each build requires extracting compressed archive files containing base systems and dependencies. When multiple builds share common dependencies, this repeated extraction of identical content creates significant time overhead, particularly in enterprise environments with frequent builds. This thesis analyzes the OBS architecture and implements containerization to replace traditional archive extraction. The implementation modifies three core components: client enhancements for preinstallimage.info file downloads, build script containerization logic with hash-based image tracking, and worker integration supporting Podman alongside existing virtualization technologies. Performance evaluation compares Docker and Podman container engines using preinstall images as container base images. Podman containerization delivers build time reductions ranging from 8 to 90 seconds depending on dependency complexity, translating to substantial time savings in enterprise environments executing hundreds of daily builds. Most significantly, containerization enables Podman to utilize preinstall images in rootless environments for the first time, transforming it from the slowest traditional approach to achieving optimal 5-second build times. Both engines demonstrate network efficiency improvements of approximately 45%. The containerization approach provides faster builds while maintaining backward compatibility with OBS infrastructure and security requirements."
+ },
+ {
+  "title": "Mastering uncertainty in performance estimations of configurable software systems",
+  "year": 2020,
+  "doi": "10.1145/3324884.3416620",
+  "arxiv": null,
+  "venue": "IEEE/ACM International Conference on Automated Software Engineering (ASE)",
+  "type": "conference-paper",
+  "lang": "en",
+  "cites": 66,
+  "abstract": "Understanding the influence of configuration options on performance is key for finding optimal system configurations, system understanding, and performance debugging. In prior research, a number of performance-influence modeling approaches have been proposed, which model a configuration option's influence and a configuration's performance as a scalar value. However, these point estimates falsely imply a certainty regarding an option's influence that neglects several sources of uncertainty within the assessment process, such as (1) measurement bias, (2) model representation and learning process, and (3) incomplete data. This leads to the situation that different approaches and even different learning runs assign different scalar performance values to options and interactions among them. The true influence is uncertain, though. There is no way to quantify this uncertainty with state-of-the-art performance modeling approaches. We propose a novel approach, P4, based on probabilistic programming that explicitly models uncertainty for option influences and consequently provides a confidence interval for each prediction of a configuration's performance alongside a scalar. This way, we can explain, for the first time, why predictions may cause errors and which option's influences may be unreliable. An evaluation on 12 real-world subject systems shows that P4's accuracy is in line with the state of the art while providing reliable confidence intervals, in addition to scalar predictions."
+ },
+ {
+  "title": "A Survey of Non-Volatile Main Memory File Systems",
+  "year": 2023,
+  "doi": "10.1007/s11390-023-1054-3",
+  "arxiv": null,
+  "venue": "Journal of Computer Science and Technology",
+  "type": "article",
+  "lang": "en",
+  "cites": 5,
+  "abstract": null
+ },
+ {
+  "title": "Off-Line Performance Calculating Software of the Secondary Loop Thermal System in AP1000 Nuclear Power Plant",
+  "year": 2020,
+  "doi": "10.1007/978-981-15-1876-8_7",
+  "arxiv": null,
+  "venue": "Lecture notes in electrical engineering",
+  "type": "conference-paper",
+  "lang": "en",
+  "cites": 0,
+  "abstract": null
+ },
+ {
+  "title": "Performance evaluation of Hadoop Distributed File System",
+  "year": 2025,
+  "doi": null,
+  "arxiv": null,
+  "venue": "International Journal of Computer Sciences and Engineering",
+  "type": "article",
+  "lang": "en",
+  "cites": 0,
+  "abstract": "Huge amounts of data are required to build internet search engines and therefore large number of machines to process this entire data. The Apache Hadoop is a framework that allows for the distributed processing of large data sets across clusters of machines. The Hadoop having two modules: 1. Hadoop distributed file system and 2. MapReduce. The Hadoop distributed file system is different from the local normal file system. The hdfs can be implemented as single node cluster and multi node cluster. The large datasets are processed more efficiently by the multi node clusters. By increasing number of nodes the data will be processed faster than the fewer nodes."
+ },
+ {
+  "title": "HLTC Protocol: Developer Implementation Packet — Software Build Specification, Logic Architecture, and System Definitions",
+  "year": 2026,
+  "doi": "10.5281/zenodo.19320573",
+  "arxiv": null,
+  "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+  "type": "article",
+  "lang": "en",
+  "cites": 0,
+  "abstract": "This standalone developer-facing packet serves as the implementation specification for the HLTC Protocol. It is designed to support accurate software construction, testing, and verification by defining the protocol’s logic architecture, task engine behavior, timing constraints, routing rules, breakpoint computation, rule-access logic, screen flow, and data capture structure in explicit operational terms. Unlike the primary manuscript, this document is not conceptual. It functions as a build document. It provides deterministic implementation rules, pseudocode, conditions-file schemas, variable definitions, export-layer requirements, and standardized participant-facing screen language to eliminate developer ambiguity and support reproducible execution across environments. The packet includes a system logic overview, PsychoPy Builder implementation structure, expanded implementation guidance, breakpoint and routing pseudocode, a variable dictionary, conditions architecture, a developer test checklist, and a complete screen-by-screen execution walkthrough. The HLTC protocol is a structured behavioral framework designed to observe performance under progressive temporal constraint, breakpoint emergence, rule-access dynamics, and recovery behavior under fixed administration rules. This developer packet exists to support implementation fidelity at the software level. This document is also referenced as Supplement S1 in the primary HLTC Protocol manuscript, while being released here as a standalone implementation specification."
+ },
+ {
+  "title": "Ensuring Deterministic Outputs in Distributed Build Systems Through Runtime-Based Verification",
+  "year": 2026,
+  "doi": "10.48047/jocaaa.2026.35.01.90",
+  "arxiv": null,
+  "venue": "Journal of Computational Analysis and Applications",
+  "type": "article",
+  "lang": "en",
+  "cites": 0,
+  "abstract": "Distributed build systems are used for building large codebases, which generate many files. These can becompiled more efficiently in parallel. Builds on single machines cannot scale to larger software projects.Spreading compilation across multiple machines can improve performance. However, achieving this consistency and reproducibility for different builds"
+ },
+ {
+  "title": "The Composite-File File System: Decoupling One-to-One Mapping of Files and Metadata for Better Performance",
+  "year": 2020,
+  "doi": "10.1145/3366684",
+  "arxiv": null,
+  "venue": "ACM Transactions on Storage",
+  "type": "article",
+  "lang": "en",
+  "cites": 8,
+  "abstract": "The design and implementation of traditional file systems typically use the one-to-one mapping of logical files to their physical metadata representations. File system optimizations generally follow this rigid mapping and miss opportunities for an entire class of optimizations. We designed, implemented, and evaluated a composite-file file system, which allows many-to-one mappings of files to metadata. Through exploring different mapping strategies, our empirical evaluation shows up to a 27% performance improvement under web server and software development workloads, for both disks and SSDs. This result demonstrates that our approach of relaxing file-to-metadata mapping is promising."
+ },
+ {
+  "title": "Fault tolerant software systems using software configurations for cloud computing",
+  "year": 2018,
+  "doi": "10.1186/s13677-018-0104-9",
+  "arxiv": null,
+  "venue": "Journal of Cloud Computing Advances Systems and Applications",
+  "type": "article",
+  "lang": "en",
+  "cites": 35,
+  "abstract": "Customizable software systems consist of a large number of different, critical, non-critical and interdependent configurations. Reliability and performance of configurable system depend on successful completion of communication or interactions among its configurations. Most of the time users of configurable systems very often use critical configurations than non-critical configurations. Failure of critical configurations will have severe impact on system reliability and performance. We can overcome this problem by identifying critical configurations that play a vital role, then provide a suitable fault tolerant candidate to each critical configuration. In this article we have proposed an algorithm that identifies optimal fault tolerant candidate for every critical configuration of a software system. We have also proposed two schemes to classify configurations into critical and non-critical configurations based on: 1) Frequency of configuration interactions (IFrFT) , 2) Characteristics and frequency of interactions (ChIFrFT) . These schemes have played very important role in achieving reliability and fault tolerance of a software system in a cost effective manner. The percentage of successful interactions of IFrFT and ChIFrFT are 25 and 40% higher than that of the NoFT scheme. In NoFT scheme none of the configurations are supported by fault tolerance candidates. Performance of IFrFT, ChIFrFT, and NoFT schemes are tested using a file structure system."
+ },
+ {
+  "title": "Reproducible Builds: Increasing the Integrity of Software Supply Chains",
+  "year": 2021,
+  "doi": "10.1109/ms.2021.3073045",
+  "arxiv": null,
+  "venue": "IEEE Software",
+  "type": "article",
+  "lang": "en",
+  "cites": 180,
+  "abstract": "Although it is possible to increase confidence in free and open source software by reviewing its source code, trusting code is not the same as trusting its executable counterparts. This article examines reproducible builds, an approach that can determine whether generated binaries correspond to the original source code."
+ },
+ {
+  "title": "Performance and Resource Utilization of FUSE User-Space File Systems",
+  "year": 2019,
+  "doi": "10.1145/3310148",
+  "arxiv": null,
+  "venue": "ACM Transactions on Storage",
+  "type": "article",
+  "lang": "en",
+  "cites": 33,
+  "abstract": "Traditionally, file systems were implemented as part of operating systems kernels, which provide a limited set of tools and facilities to a programmer. As the complexity of file systems grew, many new file systems began being developed in user space. Low performance is considered the main disadvantage of user-space file systems but the extent of this problem has never been explored systematically. As a result, the topic of user-space file systems remains rather controversial: while some consider user-space file systems a “toy” not to be used in production, others develop full-fledged production file systems in user space. In this article, we analyze the design and implementation of a well-known user-space file system framework, FUSE, for Linux. We characterize its performance and resource utilization for a wide range of workloads. We present FUSE performance and also resource utilization with various mount and configuration options, using 45 different workloads that were generated using Filebench on two different hardware configurations. We instrumented FUSE to extract useful statistics and traces, which helped us analyze its performance bottlenecks and present our analysis results. Our experiments indicate that depending on the workload and hardware used, performance degradation (throughput) caused by FUSE can be completely imperceptible or as high as −83%, even when optimized; and latencies of FUSE file system operations can be increased from none to 4× when compared to Ext4. On the resource utilization side, FUSE can increase relative CPU utilization by up to 31% and underutilize disk bandwidth by as much as −80% compared to Ext4, though for many data-intensive workloads the impact was statistically indistinguishable. Our conclusion is that user-space file systems can indeed be used in production (non-“toy”) settings, but their applicability depends on the expected workloads."
+ },
+ {
+  "title": "AUTOMATING BUILD OF EMBEDDED LINUX BINARIES IN A HIGH-PERFORMANCE COMPUTING CLUSTER",
+  "year": 2023,
+  "doi": "10.14489/vkit.2023.03.pp.040-049",
+  "arxiv": null,
+  "venue": "Vestnik komp iuternykh i informatsionnykh tekhnologii",
+  "type": "article",
+  "lang": "en",
+  "cites": 0,
+  "abstract": "A method for automating the build process of the embedded Linux operating system binary images in a high-performance computing cluster based on continuous integration and continuous deployment technology is discussed. The method proposed can significantly reduce software design time, free up computing resources at local workstations and organize joint work on a team project. A practical example of setting up the software tools necessary to compile the boot-loader, embedded Linux kernel and root file system for BeagleBone Black device with an ARM Cortex A8 processor is provided. Basic requirements for the server and workstation software are formulated. The materials of the article can be used to organize system software design for Internet of Things devices effectively, as well as for educational purposes. Tools used to develop embedded operating systems based on Linux Yocto as well as GitLab source code management system and configuring of CI/CD feature are described. The build system environment proposed includes GitLab service installed on a high-performance virtual machine in a computing cluster and set of workstations connected to the local network. The project repository is physically located on the server and managed by GitLab service. Docker virtualization is used to isolate build process from the server operating system. Building of operating system image is started automatically using CI/CD runner script, every time changes to the source code of the project are made. Git protocol is used to modify project repository remotely. Intermediate compilation data is stored outside of the Docker sandbox to prevent data integrity between compilation events. This data includes a significant amount of third-party library source code downloaded from external Linux repositories on the Internet. Thus, rebuilding the project after making changes does not require a complete rebuild and reloading of library sources, and takes much less time. Requirements for the workplace of a development engineer are minimized because the main computing load is transferred to a remote server. The proposed method of building an image of the Linux Yocto operating system allows manage team to work on a project and significantly increases the speed of the project rebuild procedure, therefore, reduces the time spent on designing and debugging system software for embedded systems. The effectiveness of the proposed method was confirmed practically with sample project Linux Yocto for the BeagleBone Black minicomputer based on the ARM Cortex A8 processor. The article contains examples of settings taken from this project. The proposed method can be used to study design of system software for embedded systems. Handson training sessions are a good example of team-based software development in a time-constrained environment."
+ },
+ {
+  "title": "DeFS: A Decentralized and High-Performance File System for Consortium Systems",
+  "year": 2025,
+  "doi": "10.1145/3755881.3755927",
+  "arxiv": null,
+  "venue": "Asia-Pacific Symposium on Internetware",
+  "type": "conference-paper",
+  "lang": "en",
+  "cites": 1,
+  "abstract": "Consortium decentralized systems, also known as consortium systems, enable consensus and availability among limited untrusted participants. Given the growing necessity for inter-organizational data sharing, consortium systems have gained significant prominence in cross-enterprise collaboration. File systems, which play a fundamental role in data sharing, face new challenges within consortium systems. The consortium system involves characteristics of both decentralized and centralized systems. The first requirement is decentralization. The system’s functionality, availability, and security must not depend on any individual node. The second requirement is characteristic-awareness, which necessitates optimal data placement across nodes based on policy constraints, performance requirements, and security considerations. The third requirement is high performance and flexible access control. Neither centralized nor existing decentralized file systems can satisfy all three requirements."
+ },
+ {
+  "title": "Semantically-enhanced topic recommendation systems for software projects",
+  "year": 2023,
+  "doi": "10.1007/s10664-022-10272-w",
+  "arxiv": null,
+  "venue": "Empirical Software Engineering",
+  "type": "article",
+  "lang": "en",
+  "cites": 25,
+  "abstract": null
+ },
+ {
+  "title": "Large Language Models for Build System Maintenance: An Empirical Study of CodeGen’s Next-Line Prediction",
+  "year": 2025,
+  "doi": null,
+  "arxiv": null,
+  "venue": "UWSpace (University of Waterloo)",
+  "type": "dissertation",
+  "lang": "en",
+  "cites": 0,
+  "abstract": "Build systems play a crucial role in software development and are responsible for compiling source code into executable programs. Despite their importance, build systems often receive limited attention because their impact is not directly visible to end users. This oversight can lead to inadequate maintenance, frequent build failures, and disruptions that require additional resources. Recognising and addressing the maintenance needs of build systems is essential to preventing costly disruptions and ensuring efficient software production. In this thesis, I explore whether applying a Large Language Model (LLM) can reduce the burden of maintaining build systems. I aim to determine whether the prior content in build specifications provides sufficient context for an LLM to generate subsequent lines accurately. I conduct an empirical study on CodeGen, a state-of-the-art Large Language Model (LLM), using a dataset of 13,343 Maven build files. The dataset consists of the Expert dataset from the Apache Software Foundation (ASF) for fine-tuning (9,426 build files) and the Generalised dataset from GitHub for testing (3,917 build files). I observe that (i) fine-tuning on a small portion of data (i.e., 11% of fine-tuning datasets) provides the largest improvement in performance by 13.93% (ii) When applied to the Generalised dataset, the fine-tuned model retains 83.86% of its performance, indicating that it is not overfitted. Upon further investigation, I classify build-code content into functional and metadata subgroups based on enclosing tags. The fine-tuned model performs substantially better in suggesting functional than metadata build-code. The findings highlight the potential of leveraging LLMs like CodeGen to relieve the maintenance challenges associated with build systems, particularly in functional content. My thesis highlights the limitations of large language models in suggesting the metadata components of build code. Future research should focus on developing approaches to enhance the accuracy and effectiveness of metadata generation."
+ }
+]

@@ -1,0 +1,222 @@
+[
+ {
+  "title": "GitFarm: Git as a Service for Large-Scale Monorepos",
+  "year": 2026,
+  "doi": "10.48550/arxiv.2604.11977",
+  "arxiv": null,
+  "venue": "arXiv",
+  "type": "preprint",
+  "lang": "en",
+  "cites": 0,
+  "abstract": "At the scale of Uber's monorepos, traditional Git workflows become a fundamental bottleneck. Cloning multi-gigabyte repositories, maintaining local checkouts, periodically syncing from upstream, and executing repetitive fetch or push operations consume substantial compute and I/O across hundreds of automation systems. Although CI (Continuous Integration) systems such as Jenkins and Buildkite provide caching mechanisms to reduce clone times, in practice, these approaches incur significant infrastructure overhead, manual maintenance, inconsistent cache hit rates, and cold start latencies of several minutes for large monorepos. Moreover, thousands of independent clone and fetch operations add heavy load on upstream Git servers, making them slow and difficult to scale. To address these limitations, we present GitFarm, a platform that provides Git as a stateful, identity-scoped, repository-centric execution service through a gRPC API. GitFarm decouples repository management from clients by executing Git operations remotely within secure, ephemeral sandboxes backed by pre-warmed repositories. The system enforces identity-scoped authorization, supports multi-command workflows, and leverages specialized backend clusters for workload isolation. For clients, this design eliminates local clones, provides a ready-to-use checkout in less than a second, and significantly lowers client-side compute and I/O overhead by offloading operations to GitFarm. Also, client services no longer experience cold starts (up to 15 minutes) due to initial clones of the monorepos on each host. The results demonstrate that Git as a service provides substantial performance and cost benefits, while preserving the flexibility of native Git semantics."
+ },
+ {
+  "title": "The issue of monorepo and polyrepo in large enterprises",
+  "year": 2019,
+  "doi": "10.1145/3328433.3328435",
+  "arxiv": null,
+  "venue": "International Conference on Art, Science, and Engineering of Programming (<Programming>)",
+  "type": "conference-paper",
+  "lang": "en",
+  "cites": 27,
+  "abstract": "Product and engineering teams' speed of producing high-quality results is critical to ensuring enterprise competitiveness. Additionally, one can observe an increase in IT systems complexity driven by the adoption of service-oriented architecture, micro-services, and serverless. Therefore, many large enterprises benefit from a mono-repository for source code management because of the improved team cognition that results from eroding barriers between teams and from influencing enhanced teamwork quality. This paper, first, reviews the characteristics of a multi-repositories structure, a mono-repository structure, and a hybrid model. Second, it discusses why some manage source code in a multi-repositories structure, either by choice or because of the organic evolution of large enterprises. Third, it reviews how mono-repositories in large teams, beyond the technical arguments, can drive high efficiency and enhanced product quality through improved team cognition."
+ },
+ {
+  "title": "REPO REFACTOR: A SMART GUIDE FOR ENGINEERS TO SPLIT MONOREPO EFFICIENTLY",
+  "year": 2023,
+  "doi": "10.34218/jcet_06_02_004",
+  "arxiv": null,
+  "venue": "JOURNAL OF COMPUTER ENGINEERING AND TECHNOLOGY",
+  "type": "article",
+  "lang": "en",
+  "cites": 0,
+  "abstract": "Monorepos, which consolidate multiple projects into a single repository, have gained popularity for their streamlined code sharing, centralized dependency management, and simplified CI/CD workflows.However, as monorepos scales, they introduce significant challenges, including performance bottlenecks, complex dependency resolution, and CI/CD inefficiencies.This article explores effective techniques for splitting monorepos into smaller, manageable repositories, such as using git filter-repo, git subtree, and manual extraction methods.The article also includes a detailed step-by-step guide for splitting repositories.A realworld case study demonstrates how decoupling a React and Angular application resolved dependency conflicts, enhanced scalability, and improved CI/CD workflows.Additionally, it outlines actionable recommendations for assessing monorepo suitability, defining clear boundaries, optimizing CI/CD, and managing team transitions.By identifying common gaps in current practices-such as inconsistent dependency management, limited cross-repository CI/CD integration, and insufficient tooling-this paper offers practical solutions and best practices to help engineering teams optimize their repository strategies effectively."
+ },
+ {
+  "title": "Repo Refactor: A Smart Guide for Engineers to Split Monorepo Efficiently",
+  "year": 2023,
+  "doi": "10.15680/ijircce.2023.1111003",
+  "arxiv": null,
+  "venue": "International Journal of Innovative Research in Computer and Communication Engineering",
+  "type": "article",
+  "lang": "en",
+  "cites": 0,
+  "abstract": "Monorepos, which consolidate multiple projects into a single repository, have gained popularity for their streamlined code sharing, centralized dependency management, and simplified CI/CD workflows. However, as monorepos scales, they introduce significant challenges, including performance bottlenecks, complex dependency resolution, and CI/CD inefficiencies. This article explores effective techniques for splitting monorepos into smaller, manageable repositories, such as using git filter-repo, git subtree, and manual extraction methods. The article also includes a detailed step-by-step guide for splitting repositories. A real-world case study demonstrates how decoupling a React and Angular application resolved dependency conflicts, enhanced scalability, and improved CI/CD workflows. Additionally, it outlines actionable recommendations for assessing monorepo suitability, defining clear boundaries, optimizing CI/CD, and managing team transitions. By identifying common gaps in current practices— such as inconsistent dependency management, limited cross-repository CI/CD integration, and insufficient tooling—this paper offers practical solutions and best practices to help engineering teams optimize their repository strategies effectively."
+ },
+ {
+  "title": "Designing an Architecture for Transitioning Existing Codebases to a Monorepo",
+  "year": 2024,
+  "doi": null,
+  "arxiv": null,
+  "venue": "Tampere University Institutional Repository (Tampere University)",
+  "type": "dissertation",
+  "lang": "fi",
+  "cites": 0,
+  "abstract": "This thesis examines the process and impact of migrating multiple independent code repositories into a Monorepo, with a focus on enhancing code reuse, streamlining dependency management, and improving collaboration across development teams.The motivation for this migration stemmed from challenges in maintaining consistent dependencies, managing duplicated code, and synchronizing development efforts across projects within a large organization.By consolidating projects into a single repository, the Monorepo aims to simplify dependency updates, foster code sharing through shared libraries, and provide greater visibility into ongoing work across teams.The research methodology encompassed preliminary testing in Cypress to establish a baseline, detailed analysis of stakeholder expectations through a questionnaire survey, and systematic migration of projects to the Monorepo.Post-migration testing and continuous integration/continuous deployment (CI/CD) optimizations were implemented to evaluate functionality and efficiency.The survey provided key insights into team expectations, challenges in dependency alignment, and the need for shared component standardization, which informed the migration process.Results indicate that the Monorepo has improved code consistency, dependency management, and collaborative opportunities.Key challenges addressed include dependency conflicts, shared code and standardized common scripts.This study concludes that a Monorepo environment provides significant benefits in terms of maintainability, efficiency, and team synergy in multi-project settings.Future research could focus on enhancing CI/CD scalability and further reducing build times, contributing to a robust framework for Monorepo adoption in similar organizations."
+ },
+ {
+  "title": "Monorepo governance rules for multi-team test codebases",
+  "year": 2023,
+  "doi": "10.30574/wjarr.2023.20.2.2138",
+  "arxiv": null,
+  "venue": "World Journal of Advanced Research and Reviews",
+  "type": "article",
+  "lang": "en",
+  "cites": 0,
+  "abstract": "The increasing adoption of monorepos as a strategic choice for managing large, multi-team software projects introduces unique complexities, particularly concerning the shared codebase for automated tests. To harness the benefits of a monorepo while mitigating its inherent challenges, organizations are developing sophisticated internal governance tools designed to enforce a stringent set of rules for multi-team test codebases. This detailed exploration delves into these critical governance mechanisms, which meticulously dictate directory conventions for clear organization, establish robust code ownership models for accountability and clarity, and define precise CI triggers to optimize automated test execution. By implementing such governance, teams ensure granular modularity of test code, effectively prevent debilitating conflict during parallel development, and guarantee predictable test execution behaviors across diverse teams and functional domains. This structured approach is essential for maintaining a high-quality, scalable, and harmonious test automation ecosystem within the centralized monorepo environment."
+ },
+ {
+  "title": "Using Reinforcement Learning to Sustain the Performance of Version Control Repositories",
+  "year": 2025,
+  "doi": "10.1109/icse-nier66352.2025.00029",
+  "arxiv": null,
+  "venue": "IEEE/ACM International Conference on Software Engineering: New Ideas and Emerging Results (ICSE-NIER)",
+  "type": "conference-paper",
+  "lang": "en",
+  "cites": 1,
+  "abstract": "Although decentralized Version Control Systems (VCSs) like Git support several organizational structures, a central copy of the repository is typically where development activity is coalesced and where official software releases are cut. Popular practices like trunk-based development and monolithic repositories (a.k.a., \"monorepos\") that span entire organizations strain central repositories. Remedial actions, such as performing garbage collection routines, can backfire because they are computationally expensive and if run at an inopportune moment, may degrade repository performance or cause the host to crash.In this paper, we propose a reinforcement learning agent that can take remedial actions to sustain VCS performance. Since volumes of VCS activity are needed to train the agent, we first augment the VCS to enable a greater throughput, observing that the augmented VCS outperforms the stock VCS to a large, statistically significant degree. Then, we compare the performance that a VCS can sustain when the agent is applied against a schedule-based garbage collection policy and a no-action baseline, observing 64 to 82-fold improvements in the Area Under the Curve (AUC) that plots repository performance over time. This paper takes a promising first step towards automatically sustaining VCS performance under heavy workloads."
+ },
+ {
+  "title": "Rethinking Trust in Forge-Based Git Security",
+  "year": 2025,
+  "doi": "10.14722/ndss.2025.241008",
+  "arxiv": null,
+  "venue": "Network and Distributed System Security Symposium",
+  "type": "conference-paper",
+  "lang": "en",
+  "cites": 8,
+  "abstract": "Git is the most popular version control system today, with Git forges such as GitHub, GitLab, and Bitbucket used to add functionality.Significantly, these forges are used to enforce security controls.However, due to the lack of an open protocol for ensuring a repository's integrity, forges cannot prove themselves to be trustworthy, and have to carry the responsibility of being non-verifiable trusted third parties in modern software supply chains.In this paper, we present gittuf, a system that decentralizes Git security and enables every user to contribute to collectively enforcing the repository's security.First, gittuf enables distributing of policy declaration and management responsibilities among more parties such that no single user is trusted entirely or unilaterally.Second, gittuf decentralizes the tracking of repository activity, ensuring that a single entity cannot manipulate repository events.Third, gittuf decentralizes policy enforcement by enabling all developers to independently verify the policy, eliminating the single point of trust placed in the forge as the only arbiter for whether a change in the repository is authorized.Thus, gittuf can provide strong security guarantees in the event of a compromise of the centralized forge, the underlying infrastructure, or a subset of privileged developers trusted to set policy.gittuf also implements policy features that can protect against unauthorized changes to branches and tags (i.e., pushes) as well as files/folders (i.e., commits).Our analysis of gittuf shows that its properties and policy features provide protections against previously seen version control system attacks.In addition, our evaluation of gittuf shows it is viable even for large repositories with a high volume of activity such as those of Git and Kubernetes (less than 4% storage overhead and under 0.59s of time to verify each push).Currently, gittuf is an OpenSSF sandbox project hosted by the Linux Foundation.gittuf is being used in projects hosted by the OpenSSF and the CNCF, and an enterprise pilot at Bloomberg is underway."
+ },
+ {
+  "title": "Efficient CI/CD Strategies: Integrating Git with automated testing and deployment",
+  "year": 2023,
+  "doi": "10.30574/wjarr.2023.20.2.2363",
+  "arxiv": null,
+  "venue": "World Journal of Advanced Research and Reviews",
+  "type": "article",
+  "lang": "en",
+  "cites": 8,
+  "abstract": "Continuous Integration( CI) and Continuous Deployment (CD) allow prompt delivery of quality software with lesser disruption between development teams. With this simple yet effective Process, Git is a superb tool; the utility combination of Git with some YAML CI/CD templates makes us a better CI/CD pipeline. Keywords: Continuous integration and delivery, Continuous integration and delivery with Git, Automated testing and deployment, Lean continuous integration and delivery, Agile software development 1. Introduction Continuous Integration (CI) and Continuous Delivery (CD) are two of the most vital methodologies in today's software development environment, as they aid developers in developing, testing, and releasing software in much shorter cycles. This study examines an overview of lean CI/CD with Git - automated testing and deployment methods and techniques and gives an extensive overview of approaches and methods providing tools for lean CI/CD sessions. When Git is embedded in CI/CD workflows, code can seamlessly be transferred between development, test, and production environments to give immediate feedback and reduce downtime. These tools simplify the automatic merging of code, running of tests and deployment, thereby reducing human mistakes, increasing productivity, and speeding up a the process of delivering a higher quality software. CI/CD Tools (Jenkins, GitHub Actions, GitLab CI, etc) are there to automate these processes and help out with the scale. CI/CD involves automated testing to make sure you have sufficient quality and reliability in your software. These tests include unit tests, integration tests, and end-to-end tests, which help developers spot and address issues earlier and prevent defects from escaping from one level of system development to another, making this process less resource-intensive. Moreover, deployment automation (e.g., Docker and Kubernetes) allows organizations to deliver continuously without having to depend too much on people. Then, blue-green and canary deployments allow for updates with zero downtime. It further delves into the economic and operational impacts of adopting CI/CD pipelines. Hence, time-to-market is reduced, resources are utilized better, and teams collaborate well, etc. Thus, resorts to containerization and orchestration technologies render deployments cars scalable and reliable, even in complex ecosystems. Configuration drift, manual errors, etc, are some of the bottlenecks for maintaining large-scale environments and Infrastructure as Code ( IaC ) tools ( Terraform, AWS CloudFormation, etc.) allow for consistent and repeatable processes for deployment. Companies who have adopted CI/CD strategies share how it changed their processes via case studies. By integrating Docker-based deployments with GitLab CI/CD, an e-commerce company was able to increase their deployment speed by as much as 40%, while trunk-based development paired with Jenkins allowed a financial services company to increase their test coverage and speed up releases. These are just some of the many very real benefits of incorporating Git, automated testing, and deployment strategies into a CI/CD process. While they are useful, providing CI/CD pipelines can be complicated. The challenges of scaling pipelines to large repositories, securing secrets and toolchain compatibility are non-trivial. In this paper, we will point out these challenges and suggest steps to overcome them. To help organizations get the most out of CI/CD in their workflows, best practices such as enforcing consistent branching policies in CI/CD tools, integrating quality gates (like SonarQube), and using comprehensive monitoring and logging systems are also covered. Looking forward, new trends, including AI-based CI/CD, serverless pipelines and GitOps, will transform the software delivery landscape. The AI-powered predictive analytics will be used to call relevant offerings from the productivity pipeline, and the serverless architectures will reduce the infrastructure load to run the machine-learned tasks. Taking this a step further is GitOps, a newer paradigm centred around declarative infrastructure management, which can help simplify complex deployments."
+ },
+ {
+  "title": "Code Comprehensor: Hierarchical Documentation and Cross-Modal Retrieval for Large Repositories",
+  "year": 2026,
+  "doi": "10.1109/icsme67971.2026.00071",
+  "arxiv": null,
+  "venue": "IEEE International Conference on Software Maintenance (ICSM)",
+  "type": "conference-paper",
+  "lang": "en",
+  "cites": 0,
+  "abstract": "Understanding large, complex, and rapidly evolving code bases remains a core challenge for software engineering at scale, hindering onboarding, maintenance, refactoring, and impact analysis. Providing this information to a Large-Language Model (LLM) is another hurdle, as the LLM must understand not only the required method but also its associated methods within the repository. We propose Code Comprehensor, a hybrid retrieval–reasoning framework combining (i) CodeScribe, which uses code-aware LLMs to generate hierarchical documentation across repository call graphs, and (ii) CodeContrast, a CLIP-style dual-encoder model trained on CodeScribe output to learn aligned text-code embeddings. CodeContrast enables fast, semantically precise retrieval of relevant code-context neighborhoods that serve as grounded evidence for an MCP-based LLM orchestrator to answer domain-specific queries. Evaluation on OpenCV and a proprietary 5M-LOC repository shows that CodeScribe-derived supervision significantly improves cross-modal retrieval in text-to-code accuracy over baseline approaches. Richer textual supervision (hierarchical documentation, parent/sibling context, and LLM-generated synthetic questions) consistently enhances performance across both repositories. LLM-as-a-judge evaluation of the Code Comprehensor output using the RAGAS framework yields above 90% faithfulness scores."
+ },
+ {
+  "title": "Comparison between mono and multi repository structures",
+  "year": 2022,
+  "doi": "10.1556/606.2022.00526",
+  "arxiv": null,
+  "venue": "Pollack Periodica",
+  "type": "article",
+  "lang": "en",
+  "cites": 10,
+  "abstract": "The comparison of Mono and Multi Repository structures is a highly debated topic in the software development field. Despite the choice of repository structure is the first main step in development; so far, this comparison has only been made on a small or local scale. Here, Mono and Multi Repository structures have been compared from different aspects using thousands of projects. First, an algorithm shared for collecting and identifying Mono and Multi Repository projects and save them into the database. Database was used for making different comparisons for example the usage intensity of both structure types over time, the developer's preference over structure type based on their country and so on. Also, all these comparisons have been made according to the team size and development period for each repository structure."
+ },
+ {
+  "title": "A Dataset for GitHub Repository Deduplication: Extended Description",
+  "year": 2020,
+  "doi": "10.48550/arxiv.2002.02314",
+  "arxiv": null,
+  "venue": "arXiv",
+  "type": "preprint",
+  "lang": "en",
+  "cites": 5,
+  "abstract": "GitHub projects can be easily replicated through the site's fork process or through a Git clone-push sequence. This is a problem for empirical software engineering, because it can lead to skewed results or mistrained machine learning models. We provide a dataset of 10.6 million GitHub projects that are copies of others, and link each record with the project's ultimate parent. The ultimate parents were derived from a ranking along six metrics. The related projects were calculated as the connected components of an 18.2 million node and 12 million edge denoised graph created by directing edges to ultimate parents. The graph was created by filtering out more than 30 hand-picked and 2.3 million pattern-matched clumping projects. Projects that introduced unwanted clumping were identified by repeatedly visualizing shortest path distances between unrelated important projects. Our dataset identified 30 thousand duplicate projects in an existing popular reference dataset of 1.8 million projects. An evaluation of our dataset against another created independently with different methods found a significant overlap, but also differences attributed to the operational definition of what projects are considered as related."
+ },
+ {
+  "title": "A Dataset for GitHub Repository Deduplication: Extended Description",
+  "year": 2020,
+  "doi": "10.1145/3379597.3387496",
+  "arxiv": null,
+  "venue": "arXiv",
+  "type": "preprint",
+  "lang": "en",
+  "cites": 0,
+  "abstract": "GitHub projects can be easily replicated through the site's fork process or through a Git clone-push sequence. This is a problem for empirical software engineering, because it can lead to skewed results or mistrained machine learning models. We provide a dataset of 10.6 million GitHub projects that are copies of others, and link each record with the project's ultimate parent. The ultimate parents were derived from a ranking along six metrics. The related projects were calculated as the connected components of an 18.2 million node and 12 million edge denoised graph created by directing edges to ultimate parents. The graph was created by filtering out more than 30 hand-picked and 2.3 million pattern-matched clumping projects. Projects that introduced unwanted clumping were identified by repeatedly visualizing shortest path distances between unrelated important projects. Our dataset identified 30 thousand duplicate projects in an existing popular reference dataset of 1.8 million projects. An evaluation of our dataset against another created independently with different methods found a significant overlap, but also differences attributed to the operational definition of what projects are considered as related."
+ },
+ {
+  "title": "Do Context Files Help Coding Agents? A Two-Agent Ablation Study on Real Repositories",
+  "year": 2026,
+  "doi": "10.18653/2026.realm-1.5",
+  "arxiv": null,
+  "venue": "Workshop for Research on Agent Language Models (REALM)",
+  "type": "conference-paper",
+  "lang": "en",
+  "cites": 12,
+  "abstract": "Persistent context files (AGENTS.md, CLAUDE.md) are standard practice for guiding AI coding agents, yet evidence for their effectiveness is contradictory. We present a controlled ablation of context-injection strategy across two frontier agents (Claude Code and Codex), 17 real tasks from 3 repositories, and 288 evaluated runs with gold-test evaluation. Context strategy does not measurably move correctness on either agent (bounded to ≤ 10–15pp via equivalence testing). A failure-mode triage reveals why: agents fail on implementation skill—feature design, pattern selection, exact wiring—not missing repository knowledge that a context file could supply; a manipulation probe confirms the real AGENTS.md never converts a near-miss to a pass on either agent. We further show that borderline task difficulty is agent-specific (Spearman 𝜌=0.75 ), offering a candidate explanation for prior contradictions: single-agent studies draw tasks from different agents’ informative bands. We release all code, data, and analysis."
+ },
+ {
+  "title": "SetupX: Can LLM Agents Learn from Past Failures in Functionality-Correct Code Repository Setup?",
+  "year": 2026,
+  "doi": "10.48550/arxiv.2605.26186",
+  "arxiv": null,
+  "venue": "arXiv",
+  "type": "preprint",
+  "lang": "en",
+  "cites": 3,
+  "abstract": "Functionality-correct repository setup aims to configure execution environments (e.g., dependencies, build scripts) to successfully execute a repository's documented features. It presents significant challenges due to diverse, repository-specific failures, including dependency incompatibilities, missing toolchains, incomplete installations, and verification-strategy mismatches. Existing LLM agents struggle to robustly resolve these issues, specifically failing to support (1) cross-repository experience transfer, (2) multi-step trial-and-repair under non-invertible state changes, and (3) robust verification of setup outcomes to distinguish setup-induced failures from repository bugs. To address this, we introduce SetupX, an experiential learning-based setup framework. First, we construct a Self-Evolving Experience Representation (XPU), a dual-modality knowledge unit encoding setup signals, textual guidance, executable actions to dynamically transfer verified environment fixes to unseen repositories. Second, we employ Experience-Augmented Speculative Execution backed by a LIFO Docker snapshot stack, enabling the agent to proactively trial fixes and safely roll back to known-good states. Third, we introduce a Prosecutor-Judge Verification Protocol that separates evidence collection from final judgment, enabling more reliable setup verification beyond superficial build-time metrics. Evaluation results on carefully-crafted benchmarks show SetupX achieves highest performance (e.g., 92% pass rate) and outperforms the strongest baseline by over 19%. Crucially, SetupX excels in complex multi-repository setup requiring coordinating multiple interconnected services across different containers. The code repository is available at https://github.com/OpenDataBox/SetupX."
+ },
+ {
+  "title": "CI at Scale: Lean, Green, and Fast",
+  "year": 2025,
+  "doi": "10.1109/icse-seip66354.2025.00044",
+  "arxiv": null,
+  "venue": "IEEE/ACM International Conference on Software Engineering: Software Engineering in Practice (ICSE-SEIP)",
+  "type": "conference-paper",
+  "lang": "en",
+  "cites": 3,
+  "abstract": "Maintaining a “green” mainline branch—where all builds pass successfully—is crucial but challenging in fast-paced, large-scale software development environments, particularly with concurrent code changes in large monorepos. SubmitQueue, a system designed to address these challenges, speculatively executes builds and only lands changes with successful outcomes. However, despite its effectiveness, the system faces inefficiencies in resource utilization, leading to a high rate of premature build aborts and delays in landing smaller changes blocked by larger conflicting ones. This paper introduces enhancements to SubmitQueue, focusing on optimizing resource usage and improving build prioritization. Central to this is our innovative probabilistic model, which distinguishes between changes with shorter and longer build times to prioritize builds for more efficient scheduling. By leveraging a machine learning model to predict build times and incorporating this into the probabilistic framework, we expedite the landing of smaller changes blocked by conflicting larger time-consuming changes. Additionally, introducing a concept of speculation threshold ensures that only the most likely builds are executed, reducing unnecessary resource consumption. After implementing these enhancements across Uber's major monorepos (Go, iOS, and Android), we observed a reduction in Continuous Integration (CI) resource usage by approximately 53%, CPU usage by 44%, and P95 waiting times by 37%. These improvements highlight the enhanced efficiency of SubmitQueue in managing large-scale software changes while maintaining a green mainline."
+ },
+ {
+  "title": "Optimizing Distributed Build Time in Large Industrial Build Cluster",
+  "year": 2025,
+  "doi": "10.14711/thesis-hdl151222",
+  "arxiv": null,
+  "venue": null,
+  "type": "dissertation",
+  "lang": "en",
+  "cites": 0,
+  "abstract": "Large IT companies encounter significant compilation demands due to their extensive codebases, particularly when managing and hosting them in a multirepo approach. For instance, WeChat has over 1,500 code repositories totaling more than 800 GB, covering various services. With more than 800 frontline developers making over 4,000 code submissions daily, the average compilation demand exceeds 20,000 requests. Distributed build clusters encounter two main challenges: resource scheduling and the absence of distributed preprocessing. Firstly, effective resource scheduling is crucial for optimizing the use of existing cluster to compile more C++ files quickly. The second challenge stems from the lack of distributed preprocessing in a build cluster, primarily due to the high costs associated with uploading all related header files from the local master machine to the remote slave machines for a given C++ source file. To address the first issue, we propose a resource prediction model that estimates the compilation resources required for each C++ source file. This model facilitates the allocation of adequate remote slave machines and helps eliminate typical errors like Out of Memory errors and Deadline Exceeded errors in the build cluster. For the second issue, we present a two-stage distributed preprocessing solution and further minimize the huge number of system calls of GCC C++ compiler to help reduce the preprocessing time on the local master machine. Our experience report not only sheds light on WeChat’s build cluster but also offers insights into effective practices of build time reduction for large-scale IT companies."
+ },
+ {
+  "title": "Version Control Best Practices in Large-Scale DevOps Environments",
+  "year": 2026,
+  "doi": null,
+  "arxiv": null,
+  "venue": "International Journal of Advanced Research in Computer Science and Engineering",
+  "type": "article",
+  "lang": "en",
+  "cites": 0,
+  "abstract": "At scale, version control is not just a developer convenience—it is the backbone of reliable, auditable, and fast software delivery. Large organizations face unique challenges such as high commit throughput, cross-repo dependencies, evolving compliance needs, and the coordination of hundreds of contributors across microservices and platforms. This manuscript synthesizes practical best practices for version control in large-scale DevOps environments and evaluates their impact through a controlled simulation. We outline principles across branching strategy, merge policies, code review, commit hygiene, repository topology, automation, security, and compliance. The methodology models three contrasting strategies—(1) long-lived feature branching, (2) GitFlow with release/hotfix branches, and (3) trunk-based development with short-lived branches—under varied policies (required reviews, CI gating, signed commits, and feature flags). Using an agent-based simulation of 120 developers working on 12 services with realistic conflict and failure probabilities, we estimate their effects on key delivery metrics: lead time for changes, deployment frequency, change failure rate (CFR), mean time to restore (MTTR), and merge-conflict incidence. Results indicate that trunk-based development with strict CI gates, mandatory reviews, and feature flags shortens lead time by ~46–58%, increases deployment frequency by ~2.1×, and reduces CFR by ~38% relative to long-lived branching, with statistically significant improvements (ANOVA p < .01) across most outcomes. We conclude with a concise, operational checklist that organizations can adopt incrementally, along with limitations and avenues for future empirical validation in production settings."
+ },
+ {
+  "title": "Change is the only constant: dynamic updates for workflows",
+  "year": 2022,
+  "doi": "10.1145/3510003.3510065",
+  "arxiv": null,
+  "venue": "ACM/IEEE International Conference on Software Engineering: Companion Proceedings (ICSE-Companion)",
+  "type": "conference-paper",
+  "lang": "en",
+  "cites": 5,
+  "abstract": "Software systems must be updated regularly to address changing requirements and urgent issues like security-related bugs. Traditionally, updates are performed by shutting down the system to replace certain components. In modern software organizations, updates are increasingly frequent---up to multiple times per day---hence, shutting down the entire system is unacceptable. Safe dynamic software updating (DSU) enables component updates while the system is running by determining when the update can occur without causing errors. Safe DSU is crucial, especially for long-running or frequently executed asynchronous transactions (workflows), e.g., user-interactive sessions or order fulfillment processes. Unfortunately, previous research is limited to synchronous transaction models and does not address this case. In this work, we propose a unified model for safe DSU in workflows. We discuss how state-of-the-art DSU solutions fit into this model and show that they incur significant overhead. To improve the performance, we introduce Essential Safety, a novel safe DSU approach that leverages the notion of non-essential changes, i.e., semantics preserving updates. In 106 realistic BPMN workflows, Essential Safety reduces the delay of workflow completions, on average, by 47.8% compared to the state of the art. We show that the distinction of essential and non-essential changes plays a crucial role in this reduction and that, as suggested in the literature, non-essential changes are frequent: at least 60% and often more than 90% of systems' updates in eight monorepos we analyze."
+ },
+ {
+  "title": "Inference Economics of Enterprise Coding Agents: A Case Study of Cloud vs. On-Premise LLMs",
+  "year": 2026,
+  "doi": "10.48550/arxiv.2607.13080",
+  "arxiv": null,
+  "venue": "arXiv",
+  "type": "preprint",
+  "lang": "en",
+  "cites": 3,
+  "abstract": "Autonomous coding agents force engineering organizations to choose between API-based frontier models -- strong reasoning at high token cost -- and on-premise quantized open-weights models, which promise low-marginal-cost scaling and data sovereignty at some loss of reasoning fidelity. We study this trade-off through a single-developer, non-randomized longitudinal case study over two contiguous 28-day periods on a production monorepo: an API-based Claude Opus 4.7/4.8 configuration using Claude Code versus an on-premise GLM-5.1/5.2 configuration using Opencode, quantized to NVFP4, on NVIDIA Blackwell hardware. Analyzing LLM telemetry and Git history, we find that prompt caching (99.3% hit rate) cuts realized API cost by 88.6% to an effective \\$0.57 per million tokens -- below even the \\$2.83 amortized unit cost of the shared on-premise slice (a utilization-dependent inversion; total realized spend and total cost of ownership (TCO) are the robust quantities). At comparable gross code churn, the local configuration was associated with a far higher defect-repair burden: a Fix Commit Ratio (FCR) of 74.9% versus 45.9%, with the odds of a commit being a repair 2.6 to 4.9 times higher within every difficulty tier (Mantel-Haenszel OR = 3.61). Under Taiwan-market parameters and a symmetric labor model, on-premise deployment nonetheless saves 40.1% of true TCO under shared GPU allocation, whereas dedicated reservation costs 43.8% more than the cached API. Under shared allocation, the genuine penalty is not monetary but a measurable developer-experience burden -- timestamp indicators show more work trapped in debugging spirals and a slower commit cadence -- and an offline replay shows hybrid routing gateways trade defect rate for infrastructure savings along a cost-quality frontier rather than dominate the pure-API baseline."
+ }
+]

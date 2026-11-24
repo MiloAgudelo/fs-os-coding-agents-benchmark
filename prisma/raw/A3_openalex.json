@@ -1,0 +1,222 @@
+[
+ {
+  "title": "Recovery of Deleted Files in the NTFS File System using Python and PyTSK3",
+  "year": 2024,
+  "doi": "10.1109/icicnis64247.2024.10823366",
+  "arxiv": null,
+  "venue": "International Conference on IoT Based Control Networks and Intelligent Systems (ICICNIS)",
+  "type": "conference-paper",
+  "lang": "en",
+  "cites": 6,
+  "abstract": "Data loss due to accidental or malicious deletion of files poses significant challenges in digital data management and forensics. The ability to efficiently and reliably recover deleted files is crucial for maintaining data integrity, ensuring business continuity, and supporting investigative processes. This paper presents a comprehensive approach to recovering deleted files from NTFS (New Technology File System) using a Python-based tool developed with the PyTSK3 library. The proposed solution systematically traverses the NTFS architecture, specifically targeting the Master File Table (MFT) to identify and restore deleted files while ensuring data integrity and compatibility across various file types. The methodology incorporates robust error handling mechanisms to address issues such as data fragmentation and encrypted files, thereby enhancing the tool's reliability and effectiveness. Experimental evaluations were conducted using multiple NTFS disk images containing a variety of deleted files. The results demonstrate a high recovery success rate of approximately 95%, with the tool outperforming existing models in terms of speed and accuracy. Additionally, the tool's user-friendly interface minimizes the technical expertise required, making data recovery accessible to a broader audience. This research contributes to the field of digital forensics by providing a scalable and efficient solution for NTFS file recovery, with potential applications in data management, legal investigations, and cybersecurity. Future work will focus on expanding the tool's capabilities to support additional file systems and integrating advanced features such as machine learning-based file type classification to further enhance recovery performance."
+ },
+ {
+  "title": "A Method of Traceless File Deletion for NTFS File System",
+  "year": 2022,
+  "doi": "10.1007/978-3-031-18067-5_8",
+  "arxiv": null,
+  "venue": "Lecture notes in computer science",
+  "type": "conference-paper",
+  "lang": "en",
+  "cites": 0,
+  "abstract": null
+ },
+ {
+  "title": "NTFS+: An Enhanced NTFS File System Against Ransomware Invasions",
+  "year": 2023,
+  "doi": "10.21203/rs.3.rs-3742731/v1",
+  "arxiv": null,
+  "venue": "Research Square",
+  "type": "preprint",
+  "lang": "en",
+  "cites": 11,
+  "abstract": "Ransomware poses a significant threat to digital security, evolving rapidly with sophisticated encryption and data exfiltration tactics. This study introduces NTFS+, an enhanced version of the New Technology File System (NTFS), designed to combat these emerging ransomware threats. NTFS+ integrates machine learning, specifically Generative Adversarial Networks, to detect abnormal file system activities indicative of ransomware attacks. The system's core architecture features minifilter drivers that analyze file access patterns in real-time, enabling proactive response to potential threats. Evaluation of NTFS+ demonstrates its efficacy in accurately distinguishing between benign and ransomware activities, with a focus on minimizing false positives and negatives. Despite its effectiveness, challenges such as zero-day ransomware attacks highlight areas for future improvement, including enhanced learning capabilities and cloud integration. NTFS+ represents a significant advancement in file system-based ransomware mitigation, offering a scalable, adaptable, and robust solution for modern cybersecurity needs."
+ },
+ {
+  "title": "NTFS FILE SYSTEM: AN INTRODUCTORY ANALYSIS",
+  "year": 2023,
+  "doi": "10.22533/at.ed.3173152308052",
+  "arxiv": null,
+  "venue": "Journal of Engineering Research",
+  "type": "article",
+  "lang": "en",
+  "cites": 0,
+  "abstract": "This paper is intended to provide some introductory elucidations concerning file systems. It is part of an ongoing qualitative research in which a general concept of file system is presented, and the main functions and/or roles that a file system plays. Furthermore, the work exposes an approach about the structure and implementation of directories, about the allocation method, free space management, efficiency and performance and brings clarifications about retrieval and information stored in the FCB."
+ },
+ {
+  "title": "Recovering Data Using MFT Records in NTFS File System",
+  "year": 2018,
+  "doi": "10.33793/acperpro.01.01.88",
+  "arxiv": null,
+  "venue": "Academic Perspective Procedia",
+  "type": "article",
+  "lang": "en",
+  "cites": 7,
+  "abstract": "Data storage devices use a specific structure when storing or accessing the stored data. This is called file system. Before beginning to store data in the data storage device, it must be formatted absolutely. While this data storage device is being formatted, the file system should be selected.NTFS, the most commonly used file system, keeps the files in the disk as a list in the MFT (Master File Table) file. Even if the file is deleted, the file record in this table will not be deleted. The physical location of the file can be found by looking at these MFT records.In this study, computer software was created on the basis of restoring the disk using a MFT file of the NTFS file system, and the result was examined.When national studies are examined, data recovery programs on the market are compared with each other. When international studies are examined, it is seen that NTFS and MFT concepts are explained but data recovery method using MFT records is not examined in detail."
+ },
+ {
+  "title": "Implementing a Pass-Through Mechanism to Mitigate Ransomware-Induced Encryption on NTFS",
+  "year": 2024,
+  "doi": "10.21203/rs.3.rs-5109992/v1",
+  "arxiv": null,
+  "venue": "Research Square",
+  "type": "preprint",
+  "lang": "en",
+  "cites": 62,
+  "abstract": "Ransomware attacks have increasingly exploited the NT File System (NTFS) to encrypt critical data, leading to significant disruptions and financial losses across various sectors. The introduction of a pass-through mechanism offers a novel and effective approach to mitigating such threats through directly interfacing with NTFS to monitor and intercept unauthorized encryption attempts in real time. The proposed mechanism was evaluated in a controlled environment, demonstrating a high detection rate against various ransomware strains and minimal impact on system performance. Its capability to distinguish between legitimate and malicious encryption activities, combined with swift file recovery functionality, reinforced its potential as a robust solution for NTFS security. Despite some challenges related to false positives and system overhead, the mechanism's integration within NTFS showcases a promising advancement in enhancing file system resilience against ransomware. Future work may focus on adaptive learning algorithms to further improve detection accuracy and extending support to other file systems, broadening the scope of its application in cybersecurity."
+ },
+ {
+  "title": "A contemporary investigation of NTFS file fragmentation",
+  "year": 2021,
+  "doi": "10.1016/j.fsidi.2021.301125",
+  "arxiv": null,
+  "venue": "Forensic Science International Digital Investigation",
+  "type": "article",
+  "lang": "en",
+  "cites": 21,
+  "abstract": "There is a significant amount of research in digital forensics into analyzing file fragments or reconstructing fragmented data. At the same time, there are no recent measurements of fragmentation on current, in-use computer systems. To close this gap, we have analyzed file fragmentation from a corpus of 220 privately owned Windows laptops. We provide a detailed report of our findings. This includes contemporary fragmentation rates for a wide variety of image-, video-, office-, database-, and archive-related extensions. Our data substantiates the earlier finding that fragments for a significant portion of fragmented files are stored out-of-order. We define metrics to measure the degree of “out-of-orderedness” and find that the average degree of out-of-orderedness is non-negligible. Finally, we find that there is a significant group of fragmented files for which reconstruction is insufficiently addressed by current tooling."
+ },
+ {
+  "title": "Comparison of EXT4 and NTFS filesystem performance",
+  "year": 2022,
+  "doi": "10.35784/jcsi.3004",
+  "arxiv": null,
+  "venue": "Journal of Computer Sciences Institute",
+  "type": "article",
+  "lang": "en",
+  "cites": 5,
+  "abstract": "The aim of this article is to compare the two most popular and competing file systems – EXT4 and NTFS in Ubutnu with the use of SSD disk.. At the beginning of this article, a critical description of the literature was made, explaining the purposefulness of the research undertaken. Additionally, the basics of the operation of both discussed file systems are explained. The research consisted of copying files between two partitions and measuring the time of this operation using a specially developed system shell script in the bash language. The conducted research has shown that the EXT4 system is more effective than the NTFS system."
+ },
+ {
+  "title": "Reconstructing Timelines: From NTFS Timestamps to File Histories",
+  "year": 2023,
+  "doi": "10.1145/3600160.3605027",
+  "arxiv": null,
+  "venue": "International Conference on Availability, Reliability and Security (ARES)",
+  "type": "conference-paper",
+  "lang": "en",
+  "cites": 15,
+  "abstract": "File history facilitates the creation of a timeline of attributed events, which is crucial in digital forensics. Timestamps play an important role for determining what happened to a file. Previous studies into leveraging timestamps to determine file history focused on identification of the last operation applied to a file. In contrast, in this paper, we determine all possible file histories given a file’s current NTFS timestamps. That is, we infer all possible sequences of file system operations which culminate in the file’s current NTFS timestamps. This results in a tree of timelines, with root node the current file state. Our method accounts for various forms of timestamp forgery. We provide an implementation of this method that depicts possible histories graphically."
+ },
+ {
+  "title": "Performance and Efficiency Analysis of NTFS, exFAT, and EXT4 on SSD Using a Multi-Workload Approach",
+  "year": 2026,
+  "doi": "10.58477/cj.v4i2.476",
+  "arxiv": null,
+  "venue": "Computer Journal",
+  "type": "article",
+  "lang": "en",
+  "cites": 0,
+  "abstract": "The increasing adoption of Solid State Drives (SSDs) as primary storage media requires careful selection of file systems that can deliver optimal performance and efficiency. Although numerous studies have compared file system performance, most focus on only two file systems or employ limited testing scenarios. This study evaluated the performance and efficiency of NTFS, exFAT, and EXT4 file systems on SSD using a multi-workload benchmarking approach in an Ubuntu Server 22.04 environment running on Oracle VirtualBox. Testing was conducted across five workload scenarios: Sequential Read, Sequential Write, Random Read, Random Write, and Small File Management, with throughput, latency, IOPS, CPU utilization, and storage overhead as measured parameters. Each scenario was repeated three times and analyzed using descriptive statistics. Results indicated that exFAT tended to produce higher throughput on sequential workloads (544 MB/s on Sequential Read; 495 MB/s on Sequential Write), although differences with EXT4 were marginal. EXT4 showed clearer advantages on random workloads (44,700 IOPS on Random Read; 34,500 IOPS on Random Write) and achieved the fastest completion time of 101.2 seconds on Small File Management. exFAT recorded the lowest storage overhead (0.2%) and CPU utilization (4.6%). The study concluded that no single file system outperformed all others across every workload; therefore, file system selection should be aligned with the dominant workload characteristics of the target system."
+ },
+ {
+  "title": "Timestamp-based Application Fingerprinting in NTFS",
+  "year": 2024,
+  "doi": "10.1145/3664476.3670890",
+  "arxiv": null,
+  "venue": "International Conference on Availability, Reliability and Security (ARES)",
+  "type": "conference-paper",
+  "lang": "en",
+  "cites": 4,
+  "abstract": "The NTFS file system contains crucial (meta-)information that plays a significant role in forensic analysis. Among these details are the eight file timestamps, which serve as the foundation for constructing a reliable timeline. However, beyond their temporal significance, these timestamps also harbor valuable clues. Specifically, the patterns of file handling by user programs are reflected in these timestamps. By analyzing these “fingerprint” patterns, it becomes possible to identify the applications responsible for creating and editing files. This discovery facilitates event reconstruction in digital forensics investigations. In this study, we explore the extent to which timestamp patterns can be harnessed for application fingerprinting. Our approach involves creating classification models based on neural networks and evaluating their performance using established machine learning metrics. The results demonstrate that analyzing user file timestamps allows us to associate and narrow down potential user programs for specific file types and applications. By automating this process, we significantly reduce the analysis phase duration in forensic investigations, providing relief to resource-constrained IT forensic experts. This novel application fingerprinting method enables swift initial assessments of programs involved in cybercrime incidents."
+ },
+ {
+  "title": "RansomCillin: Leveraging NTFS Spare Space to Recover from Ransomware Attacks",
+  "year": 2023,
+  "doi": "10.36227/techrxiv.24596754.v1",
+  "arxiv": null,
+  "venue": "TechRxiv",
+  "type": "preprint",
+  "lang": "en",
+  "cites": 6,
+  "abstract": "This study investigates an innovative method to combat ransomware, leveraging the New Technology File System (NTFS) spare space in Windows operating systems. The focus is on RansomCillin, a tool designed for effective data recovery after ransomware attacks. The methodology entailed a simulated environment using prevalent ransomware strains to assess RansomCillin’s file recovery success, time efficiency, data integrity, and system performance impact. Results showed RansomCillin’s high effectiveness in restoring encrypted files with minimal system disruption. Despite its promising performance, the study is limited to NTFS file systems and specific ransomware families, indicating the need for broader application in future research. This work suggests a paradigm shift in ransomware mitigation strategies, emphasizing proactive recovery and continuous adaptation to evolving cyber threats. RansomCillin’s development and testing highlight its potential as a practical solution in the ongoing battle against ransomware."
+ },
+ {
+  "title": "RansomCillin: Leveraging NTFS Spare Space to Recover from Ransomware Attacks",
+  "year": 2023,
+  "doi": "10.21203/rs.3.rs-3648063/v1",
+  "arxiv": null,
+  "venue": "Research Square",
+  "type": "preprint",
+  "lang": "en",
+  "cites": 6,
+  "abstract": "This study investigates an innovative method to combat ransomware, leveraging the New Technology File System (NTFS) spare space in Windows operating systems. The focus is on RansomCillin, a tool designed for effective data recovery after ransomware attacks. The methodology entailed a simulated environment using prevalent ransomware strains to assess RansomCillin's file recovery success, time efficiency, data integrity, and system performance impact. Results showed RansomCillin's high effectiveness in restoring encrypted files with minimal system disruption. Despite its promising performance, the study is limited to NTFS file systems and specific ransomware families, indicating the need for broader application in future research. This work suggests a paradigm shift in ransomware mitigation strategies, emphasizing proactive recovery and continuous adaptation to evolving cyber threats. RansomCillin's development and testing highlight its potential as a practical solution in the ongoing battle against ransomware."
+ },
+ {
+  "title": "RansomCillin: Leveraging NTFS Spare Space to Recover from Ransomware Attacks",
+  "year": 2023,
+  "doi": "10.36227/techrxiv.24596754",
+  "arxiv": null,
+  "venue": "TechRxiv",
+  "type": "preprint",
+  "lang": "en",
+  "cites": 3,
+  "abstract": "This study investigates an innovative method to combat ransomware, leveraging the New Technology File System (NTFS) spare space in Windows operating systems. The focus is on RansomCillin, a tool designed for effective data recovery after ransomware attacks. The methodology entailed a simulated environment using prevalent ransomware strains to assess RansomCillin's file recovery success, time efficiency, data integrity, and system performance impact. Results showed RansomCillin's high effectiveness in restoring encrypted files with minimal system disruption. Despite its promising performance, the study is limited to NTFS file systems and specific ransomware families, indicating the need for broader application in future research. This work suggests a paradigm shift in ransomware mitigation strategies, emphasizing proactive recovery and continuous adaptation to evolving cyber threats. RansomCillin's development and testing highlight its potential as a practical solution in the ongoing battle against ransomware."
+ },
+ {
+  "title": "Creating a Map of User Data in NTFS to Improve File Carving",
+  "year": 2019,
+  "doi": "10.1007/978-3-030-28752-8_8",
+  "arxiv": null,
+  "venue": "IFIP advances in information and communication technology",
+  "type": "conference-paper",
+  "lang": "en",
+  "cites": 9,
+  "abstract": null
+ },
+ {
+  "title": "Reconstructing ADS data hiding in windows NTFS: A temporal analysis",
+  "year": 2018,
+  "doi": "10.1016/j.diin.2018.04.009",
+  "arxiv": null,
+  "venue": "Digital Investigation",
+  "type": "conference-abstract",
+  "lang": "en",
+  "cites": 5,
+  "abstract": "The Windows NTFS file system supports for alternate data streams (ADS) to provide compatibility with files in the Macintosh file system. ADS can be used for hidden channels of storing and exchanging information on machines without altering their original functionality or contents. Executables in ADS can be executed from the command line. It is common for attackers to hide malware in cover media (files or folders) by ADS creation, modification or overwriting. The temporal information is significant when the computer is on. The attributes of $SI and $FN in the Master File Table (MFT) hold the following four forensically interesting EMAC-time stamps. Timestamp dynamics refers to any influence that adds, changes, obscures, contaminates, or obliterates timestamps, regardless of intent. Getting precise information about the file metadata in the MFT is important to the assessment of the scenario of the offense. The study of file metadata and ADS manipulation assists in establishing timestamp patterns and correlating activities from timestamp evidence. Some experimental processes were conducted to identify EMAC-time stamps in $SI and $FN, collect experimental observations in MFT, examine hidden channels, analyze timeline scenario, and present artifacts and non-artifacts to reconstruct the incident. This study explores the temporal analysis facing the law enforcement community and discusses the application of Forensic Toolkit (FTK) software to copy with the increasingly ADS feature in digital forensic investigations. This study also establishes some timestamp rules on ADS manipulation, enhances the performance of investigations, and helps investigators reconstruct an incident. It is beneficial for investigators to evaluate an accident if an attacker has manipulated ADS to conceal his offense."
+ },
+ {
+  "title": "Performance analysis of secondary storage media through file systems benchmarking",
+  "year": 2019,
+  "doi": "10.1109/icoei.2019.8862717",
+  "arxiv": null,
+  "venue": "International Conference on Trends in Electronics and Informatics (ICOEI)",
+  "type": "conference-paper",
+  "lang": "en",
+  "cites": 4,
+  "abstract": "Efficient performance of a disk I/O operation involves a multitude of factors such as the type of the disk, I/O scheduling, and the type of the file system used. Due to the various types of file systems available, with each having different structure and logic, properties of speed, flexibility, security, size and more, it becomes imperative to have an objective overview of the merits and demerits of each file system according to the needs of the users. In this work, we present a thorough performance evaluation of ext4, NTFS and Btrfs filesystems along with CFQ, NOOP and Deadline I/O schedulers tested on regular hard disk drives and SSDs."
+ },
+ {
+  "title": "Efficient Recovery of Deleted Data and Metadata from NTFS and ReFS File",
+  "year": 2026,
+  "doi": "10.55041/ijsrem55975",
+  "arxiv": null,
+  "venue": "INTERANTIONAL JOURNAL OF SCIENTIFIC RESEARCH IN ENGINEERING AND MANAGEMENT",
+  "type": "article",
+  "lang": "en",
+  "cites": 0,
+  "abstract": "Data loss resulting from accidental deletion, file system corruption, malware attacks, ransomware incidents, and unexpected system failures continues to present a significant challenge in modern Windows-based computing environments. As digital storage systems increasingly support critical personal, organizational, and enterprise data, the consequences of data loss have become more severe, affecting operational continuity, legal compliance, and forensic investigations. Although numerous data recovery solutions are currently available, the majority of these tools focus primarily on restoring raw file content and often neglect the recovery of associated metadata such as file names, timestamps, directory hierarchy, access permissions, ownership details, and security descriptors. Metadata plays a vital role in preserving contextual accuracy, forensic validity, and auditability of recovered data, particularly in investigative and compliance-driven scenarios. This paper presents a comprehensive metadata-aware recovery framework specifically designed for Windows file systems, namely NTFS and ReFS. The proposed approach leverages file system–specific internal structures, including the Master File Table (MFT) in NTFS and copy-on-write metadata trees in ReFS, to recover deleted files along with their associated metadata. A unified metadata correlation and validation engine is employed to ensure consistency, accuracy, and forensic reliability of recovered records by cross-verifying multiple metadata attributes. The framework operates in a read-only manner to maintain forensic integrity and prevent evidence contamination. Key Terms - NTFS, ReFS, Metadata Recovery, Data Recovery, Digital Forensics, Windows File Systems, Master File Table (MFT), Copy-on-Write, File System Metadata, Integrity Streams."
+ },
+ {
+  "title": "Ψηφιακή εγκληματολογία - Ανάκτηση δεδομένων στο σύστημα αρχείων NTFS",
+  "year": 2018,
+  "doi": null,
+  "arxiv": null,
+  "venue": "Dione (University of Piraeus)",
+  "type": "dissertation",
+  "lang": "el",
+  "cites": 0,
+  "abstract": "Η ιστορική επαλήθευση του Νόμου του Moore, πενήντα τρία χρόνια μετά την αρχική του διατύπωση το 1965, έχει πλέον αδιαμφισβήτητα επιτευχθεί με τη σύγχρονη ψηφιακή τεχνολογία. Συσκευές με εξαιρετικά τεχνικά χαρακτηριστικά και επιδόσεις είναι πλέον οικονομικά προσιτές σε τέτοιο βαθμό ώστε να θεωρούνται άρρηκτα συνυφασμένες με τον σύγχρονο τρόπο ζωής. Οι δυνατότητες που προσφέρουν αυτές οι συσκευές αναρίθμητες και μεταξύ αυτών, αναπόφευκτη η χρήση τους και για εγκληματικούς σκοπούς. Ως αυτού ο τομέας της Ψηφιακής Εγκληματολογίας γεννήθηκε και εξελίσσεται ραγδαία τα τελευταία χρόνια με σκοπό, μεταξύ άλλων, τη διερεύνηση ψηφιακών μέσων, την ανάλυση ψηφιακών ιχνών, την ανακάλυψη πολύτιμων αποδεικτικών στοιχείων και την καθοριστική συμβολή στην καταπολέμηση της εγκληματικότητας και την επιβολή του Νόμου. Καθώς η τεχνολογία εξελίσσεται το ίδιο κάνουν παράλληλα τόσο οι κακόβουλες εγκληματικές μέθοδοι όσο και η επιστήμη της Ψηφιακής Εγκληματολογίας. Μία διαμάχη νομιμότητας έχει ξεκινήσει και στη βάση αυτής, απαραίτητος πυλώνας για την επιτυχή έκβασή της, βρίσκεται η γνώση. Γνώση τόσο των θεμελιωδών αρχών της Ψηφιακής Εγκληματολογίας όσο και του πολυποίκιλου αντικειμένου της. Οι θεμελιώδεις αρχές της είναι ρητά καθορισμένες και πρέπει να τηρούνται απαρέγκλιτα, ενώ το εύρος του αντικειμένου της είναι τεράστιο με πολλά διαφορετικά επίπεδα. Τα Συστήματα Αρχείων υπολογιστικών συστημάτων αποτελούν ένα από τα βαθύτερα αυτά επίπεδα που μπορούν να αναλυθούν επιστημονικά στον τομέα της Ψηφιακής Εγκληματολογίας. Κυρίαρχος του τομέα, ανάμεσα στα πολλά, το Σύστημα Αρχείων NTFS, ένα Σύστημα σύγχρονο, αποδοτικό και σταθερό με πολυσύνθετες δομές ασφάλειας και εφεδρείας. Χαρακτηριστικά γνωρίσματα που όχι μόνο το καθιέρωσαν ως ένα από τα πλέον εμπορικά και διαχρονικά Συστήματα Αρχείων αλλά που το κατέστησαν επίσης και το ευρύτερα χρησιμοποιούμενο σε παγκόσμια κλίμακα. Στοιχεία που αναντίρρητα προσδίδουν στο NTFS μία θέση βαρύνουσας σπουδαιότητας στον τομέα της Ψηφιακής Εγκληματολογίας και ως αυτού καθιστούν την ουσιαστική και βαθιά γνώση του επιτακτική για την τελική επικράτηση της ασφάλειας και της Νομιμότητας."
+ },
+ {
+  "title": "Detection of Timestamps Tampering in NTFS using Machine Learning",
+  "year": 2019,
+  "doi": "10.1016/j.procs.2019.11.011",
+  "arxiv": null,
+  "venue": "Procedia Computer Science",
+  "type": "conference-paper",
+  "lang": "en",
+  "cites": 18,
+  "abstract": "During a digital investigation, the recorded time of activity on the system is crucial for solving the case. But file times may be subject to user manipulation for deceptive reasons. Detecting such timestamps change, in a none-automatic way, will come to finding a needle in a haystack. Many ways can lead to timestamps manipulation: the presence of anti-forensics tools, unusual timestamp differences in the volume shadow copies, the system restore points and the filesystem metadata, inconsistencies in the filesystem timestamps or with the established rules of normal time behavior, timeline analysis, etc. However, while reviewing the literature, we found little use of the capabilities of machine learning algorithms in such detection. In this paper, a machine learning approach for the automatic detection of timestamps tampering is proposed to reduce the required manual search for such manipulation. Put differently, the approach predicts a classification of input files in whether they have been timestamp tampered or not. Furthermore, the process of a synthetic dataset collection, features engineering and extraction, dataset manipulation, training, and model evaluation is presented. To recapitulate, the held experiment generates the synthetic dataset from a virtual controlled environment, apply a machine learning algorithm on a subset of the dataset, predict on the other subset of the dataset and present the results using confusion matrix, receiver operating characteristic curves, precision-recall curves, accuracy, and log_loss."
+ }
+]

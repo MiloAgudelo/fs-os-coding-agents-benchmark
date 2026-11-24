@@ -1,0 +1,222 @@
+[
+ {
+  "title": "File System Aging",
+  "year": 2024,
+  "doi": "10.48550/arxiv.2401.08858",
+  "arxiv": null,
+  "venue": "arXiv",
+  "type": "preprint",
+  "lang": "en",
+  "cites": 3,
+  "abstract": "File systems must allocate space for files without knowing what will be added or removed in the future. Over the life of a file system, this may cause suboptimal file placement decisions that eventually lead to slower performance, or aging. Conventional wisdom suggests that file system aging is a solved problem in the common case; heuristics to avoid aging, such as colocating related files and data blocks, are effective until a storage device fills up, at which point space pressure exacerbates fragmentation-based aging. However, this article describes both realistic and synthetic workloads that can cause these heuristics to fail, inducing large performance declines due to aging, even when the storage device is nearly empty. We argue that these slowdowns are caused by poor layout. We demonstrate a correlation between the read performance of a directory scan and the locality within a file system's access patterns, using a dynamic layout score. We complement these results with microbenchmarks that show that space pressure can cause a substantial amount of inter-file and intra-file fragmentation. However, our results suggest that the effect of free-space fragmentation on read performance is best described as accelerating the file system aging process. The effect on write performance is non-existent in some cases, and, in most cases, an order of magnitude smaller than the read degradation from fragmentation caused by normal usage. In short, many file systems are exquisitely prone to read aging after a variety of write patterns. We show, however, that aging is not inevitable. BetrFS, a file system based on write-optimized dictionaries, exhibits almost no aging in our experiments. We present a framework for understanding and predicting aging, and identify the key features of BetrFS that avoid aging."
+ },
+ {
+  "title": "Geriatrix: aging what you see and what you don't see a file system aging approach for modern storage systems",
+  "year": 2018,
+  "doi": null,
+  "arxiv": null,
+  "venue": "USENIX Annual Technical Conference",
+  "type": "conference-paper",
+  "lang": "en",
+  "cites": 40,
+  "abstract": "File system performance on modern primary storage devices (Flash-based SSDs) is greatly affected by aging of the free space, much more so than were mechanical disk drives. We introduce Geriatrix, a simple-to-use profile driven file system aging tool that induces target levels of fragmentation in both allocated files (what you see) and remaining free space (what you don't see), unlike previous approaches that focus on just the former. This paper describes and evaluates the effectiveness of Geriatrix, showing that it recreates both fragmentation effects better than previous approaches. Using Geriatrix, we show that measurements presented in many recent file systems papers are higher than should be expected, by up to 30% on mechanical (HDD) and up to 80% on Flash (SSD) disks. Worse, in some cases, the performance rank ordering of file system designs being compared are different from the published results.\r\n\r\nGeriatrix will be released as open source software with eight built-in aging profiles, in the hopes that it can address the need created by the increased performance impact of file system aging in modern SSD-based storage."
+ },
+ {
+  "title": "Countering Fragmentation in an Enterprise Storage System",
+  "year": 2019,
+  "doi": "10.1145/3366173",
+  "arxiv": null,
+  "venue": "ACM Transactions on Storage",
+  "type": "article",
+  "lang": "en",
+  "cites": 10,
+  "abstract": "As a file system ages, it can experience multiple forms of fragmentation. Fragmentation of the free space in the file system can lower write performance and subsequent read performance. Client operations as well as internal operations, such as deduplication, can fragment the layout of an individual file, which also impacts file read performance. File systems that allow sub-block granular addressing can gather intra-block fragmentation, which leads to wasted free space. Similarly, wasted space can also occur when a file system writes a collection of blocks out to object storage as a single large object, because the constituent blocks can become free at different times. The impact of fragmentation also depends on the underlying storage media. This article studies each form of fragmentation in the NetApp ® WAFL ® file system, and explains how the file system leverages a storage virtualization layer for defragmentation techniques that physically relocate blocks efficiently, including those in read-only snapshots. The article analyzes the effectiveness of these techniques at reducing fragmentation and improving overall performance across various storage media."
+ },
+ {
+  "title": "Assessing the fragmentation of hybrids' performance management systems",
+  "year": 2021,
+  "doi": "10.1108/ijpsm-02-2020-0061",
+  "arxiv": null,
+  "venue": "International Journal of Public Sector Management",
+  "type": "article",
+  "lang": "en",
+  "cites": 27,
+  "abstract": "Purpose Fragmentation can inhibit joint goals and performance measures. Therefore, the purpose of this study is to investigate the level of fragmentation between public, private and third sectors in a hybrid organization's performance management systems and the effects of this fragmentation to propose hypotheses and new research methods for future studies. Design/methodology/approach The inductive research design was based on a mixed method approach. As empirical data, a survey, interviews and documents were used in this case study examining a hybrid organization called Welfare Alliance. Findings The results showed low-level fragmentation in the performance management system of the hybrid. Although the level of fragmentation was low-level, it affected the hybrid's ability to implement joint performance goals and measures. Performance management practices suffered as a consequence. Originality/value As a theoretical contribution to research addressing performance management in hybrids, the study proposes new concepts and theoretical hypotheses concerning fragmented performance management systems in hybrids. These theoretical hypotheses propose how performance goals and measures can become fragmented because they isolate service production units and activities from each other. The proposed hypotheses for future studies also attempt to provide explanations for how fragmentation can spread from one management function to another (i.e. from goal setting to performance measurement)."
+ },
+ {
+  "title": "WineFS: a hugepage-aware file system for persistent memory that ages gracefully",
+  "year": 2021,
+  "doi": "10.1145/3477132.3483567",
+  "arxiv": null,
+  "venue": "ACM SIGOPS Symposium on Operating Systems Principles (SOSP)",
+  "type": "conference-paper",
+  "lang": "en",
+  "cites": 58,
+  "abstract": "Modern persistent-memory (PM) file systems perform well in benchmark settings, when the file system is freshly created and empty. But after being aged by usage, as will be the normal mode in practice, their memory-mapped performance degrades significantly. This paper shows that the cause is their inability to use 2MB hugepages to map files when aged, having to use 4KB pages instead and suffering many extra page faults and TLB misses as a result. We introduce WineFS, a novel hugepage-aware PM file system that largely eliminates this effect. WineFS combines a new alignment-aware allocator with fragmentation-avoiding approaches to consistency and concurrency to preserve the ability to use hugepages. Experiments show that WineFS resists the effects of aging and outperforms state-of-the-art PM file systems in both aged and un-aged settings. For example, in an aged setup, the LMDB memory-mapped database obtains 2x higher write throughput on WineFS compared to NOVA, and 70% higher throughput compared to ext4-DAX. When reading a memory-mapped persistent radix tree, WineFS results in 56% lower median latency than NOVA."
+ },
+ {
+  "title": "FragTracer: Real-Time Fragmentation Monitoring Tool for F2FS File System",
+  "year": 2023,
+  "doi": "10.3390/s23094488",
+  "arxiv": null,
+  "venue": "Sensors",
+  "type": "article",
+  "lang": "en",
+  "cites": 1,
+  "abstract": "Emerging hardware devices (e.g., NVMe SSD, RISC-V, etc.) open new opportunities for improving the overall performance of computer systems. In addition, the applications try to fully utilize hardware resources to keep up with those improvements. However, these trends can cause significant file system overheads (i.e., fragmentation issues). In this paper, we first study the reason for the fragmentation issues on an F2FS file system and present a new tool, called FragTracer, which helps to analyze the ratio of fragmentation in real-time. For user-friendly usage, we designed FragTracer with three main modules, monitoring, pre-processing, and visualization, which automatically runs without any user intervention. We also optimized FragTracer in terms of performance to hide its overhead in tracking and analyzing fragmentation issues on-the-fly. We evaluated FragTracer with three real-world databases on the F2FS file system, so as to study the fragmentation characteristics caused by databases, and we compared the overhead of FragTracer. Our evaluation results clearly show that the overhead of FragTracer is negligible when running on commodity computing environments."
+ },
+ {
+  "title": "Anti-Aging LFS: Self-Defragmentation With Fragmentation-Aware Cleaning",
+  "year": 2020,
+  "doi": "10.1109/access.2020.3017240",
+  "arxiv": null,
+  "venue": "IEEE Access",
+  "type": "article",
+  "lang": "en",
+  "cites": 11,
+  "abstract": "For several decades, filesystem aging has been widely studied, but nonetheless, it still remains an unsolved problem. Among various filesystems, log-structured filesystems have been reported to be vulnerable to fragmentation due to their append-only write policy. Fragmentation hinders various I/O activities such as sequential read and trim operations, regardless of the underlying storage types. This paper extensively analyzes the rationale behind performance degradation incurred by fragmentation on various types of storage devices. To eliminate fragmentation without additional I/O overhead, we propose an anti-aging log-structured filesystem, called AALFS. During segment cleaning, AALFS re-arranges the order of valid blocks based on inode number and file offset to eliminate existing fragmentation. To enhance the efficacy of the re-ordering process, the new victim selection policy of AALFS reflects the fragmentation degree of each segment in the selection of victim segments. Our experimental results show that AALFS effectively eliminates fragmentation by up to 99.8% and significantly improves sequential read performance on various types of storage devices. Particularly, AALFS improves the sequential read throughput of IOzone on hard disk drives by up to 22.8 times."
+ },
+ {
+  "title": "SplitFS: reducing software overhead in file systems for persistent memory",
+  "year": 2019,
+  "doi": "10.1145/3341301.3359631",
+  "arxiv": null,
+  "venue": "ACM SIGOPS Symposium on Operating Systems Principles (SOSP)",
+  "type": "conference-paper",
+  "lang": "en",
+  "cites": 225,
+  "abstract": "We present SplitFS, a file system for persistent memory (PM) that reduces software overhead significantly compared to state-of-the-art PM file systems. SplitFS presents a novel split of responsibilities between a user-space library file system and an existing kernel PM file system. The user-space library file system handles data operations by intercepting POSIX calls, memory-mapping the underlying file, and serving the read and overwrites using processor loads and stores. Metadata operations are handled by the kernel PM file system (ext4 DAX). SplitFS introduces a new primitive termed relink to efficiently support file appends and atomic data operations. SplitFS provides three consistency modes, which different applications can choose from, without interfering with each other. SplitFS reduces software overhead by up-to 4x compared to the NOVA PM file system, and 17x compared to ext4 DAX. On a number of micro-benchmarks and applications such as the LevelDB key-value store running the YCSB benchmark, SplitFS increases application performance by up to 2x compared to ext4 DAX and NOVA while providing similar consistency guarantees."
+ },
+ {
+  "title": "Performance Optimization of File Systems for Docker Containers",
+  "year": 2025,
+  "doi": "10.15308/sinteza-2025-117-127",
+  "arxiv": null,
+  "venue": "International Scientific Conference Sinteza",
+  "type": "conference-paper",
+  "lang": "en",
+  "cites": 5,
+  "abstract": "The performance of file systems plays a crucial role in containerized environments, directly affecting the efficiency and scalability of applications deployed using Docker. This paper explores the impact of various file systems on Docker container performance, focusing on metrics such as I/O throughput, latency, and resource usage. Through an experimental evaluation of file systems, including OverlayFS, Advanced Multi-Layered Unification File System (AUFS), and B-Tree File System (Btrfs), their behavior under different workloads is analyzed. Additionally, the techniques to improve file system performance are proposed, leveraging DevOps tools for monitoring and automation. The findings of this research offer actionable insights for system administrators and DevOps engineers seeking to optimize container storage performance in both cloud and on-premises environments."
+ },
+ {
+  "title": "Trade in the Digital Age: Agreements to Mitigate Fragmentation",
+  "year": 2023,
+  "doi": "10.1017/s204425132300036x",
+  "arxiv": null,
+  "venue": "Asian Journal of International Law",
+  "type": "article",
+  "lang": "en",
+  "cites": 28,
+  "abstract": "Cross-border data flow is essential to contemporary international trade. However, transitioning from paper to digital in international trade has benefits and concerns. Concerns have led to an upsurge in data regulation as nations and regions impose restrictions on data flows and storage. This paper argues that, with increasing concerns about data sovereignty, the reconciliation of differing positions will be necessary to ensure that the benefits of digitization can be realized equally. At present, the objective of “data free flow with trust” is aspirational at best, with emerging trade barriers that unfairly threaten opportunities for small to medium enterprises and development within the Global South. This paper supports new knowledge and demonstrates that discriminatory regulation of data flow and disproportionately prioritizing national interests will be a trade barrier that impacts private entities and consumers in all nations. To avoid unintended externalities, cooperation is needed at a global level."
+ },
+ {
+  "title": "Filesystem Fragmentation on Modern Storage Systems",
+  "year": 2023,
+  "doi": "10.1145/3611386",
+  "arxiv": null,
+  "venue": "ACM Transactions on Computer Systems",
+  "type": "article",
+  "lang": "en",
+  "cites": 11,
+  "abstract": "Filesystem fragmentation has been one of the primary reasons for computer systems to get slower over time. However, there have been rapid changes in modern storage systems over the past decades, and modern storage devices such as solid state drives have different mechanisms to access data, compared with traditional rotational ones. In this article, we revisit filesystem fragmentation on modern computer systems from both performance and fairness perspectives. According to our extensive experiments, filesystem fragmentation not only degrades I/O performance of modern storage devices, but also incurs various problems related to I/O fairness, such as performance interference. Unfortunately, conventional defragmentation tools are designed primarily for hard disk drives and thus generate an unnecessarily large amount of I/Os for data migration. To mitigate such problems, this article present FragPicker, a new defragmentation tool for modern storage devices. FragPicker analyzes the I/O behaviors of each target application and defragments only necessary pieces of data whose migration can contribute to performance improvement, thereby effectively minimizing the I/O amount for defragmentation. Our evaluation with YCSB workload-C shows FragPicker reduces the total amount of I/O for defragmentation by around 66% and the elapsed time by around 84%, while showing a similar level of defragmentation effect."
+ },
+ {
+  "title": "Skeletal muscle mitochondrial fragmentation predicts age‐associated decline in physical capacity",
+  "year": 2024,
+  "doi": "10.1111/acel.14386",
+  "arxiv": null,
+  "venue": "Aging Cell",
+  "type": "article",
+  "lang": "en",
+  "cites": 22,
+  "abstract": "Ageing substantially impairs skeletal muscle metabolic and physical function. Skeletal muscle mitochondrial health is also impaired with ageing, but the role of skeletal muscle mitochondrial fragmentation in age-related functional decline remains imprecisely characterized. Here, using a cross-sectional study design, we performed a detailed comparison of skeletal muscle mitochondrial characteristics in relation to in vivo markers of exercise capacity between young and middle-aged individuals. Despite similar overall oxidative phosphorylation capacity (young: 99 ± 17 vs. middle-aged: 99 ± 27 pmol O2.s-1.mg-1, p = 0.95) and intermyofibrillar mitochondrial density (young: 5.86 ± 0.57 vs. middle-aged: 5.68 ± 1.48%, p = 0.25), older participants displayed a more fragmented intermyofibrillar mitochondrial network (young: 1.15 ± 0.17 vs. middle-aged: 1.55 ± 0.15 A.U., p < 0.0001), a lower mitochondrial cristae density (young: 23.40 ± 7.12 vs. middle-aged: 13.55 ± 4.10%, p = 0.002) and a reduced subsarcolemmal mitochondrial density (young: 22.39 ± 6.50 vs. middle-aged: 13.92 ± 4.95%, p = 0.005). Linear regression analysis showed that 87% of the variance associated with maximal oxygen uptake could be explained by skeletal muscle mitochondrial fragmentation and cristae density alone, whereas subsarcolemmal mitochondrial density was positively associated with the capacity for oxygen extraction during exercise. Intramuscular lipid accumulation was positively associated with mitochondrial fragmentation and negatively associated with cristae density. Collectively, our work highlights the critical role of skeletal muscle mitochondria in age-associated declines in physical function."
+ },
+ {
+  "title": "BENCHMARKING FILE SYSTEMS",
+  "year": 2023,
+  "doi": "10.5281/zenodo.7528415",
+  "arxiv": null,
+  "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+  "type": "report",
+  "lang": "en",
+  "cites": 0,
+  "abstract": "The file system technologies in discussion for this project include two installations of Intel DAOS and a CephFS production system. We use a variety of benchmarks, such as IOR and fio, to analyze bandwidth of applying load on the file systems. We show that some benchmarks may not be able to be used with certain storage systems. Additionally, we compare two installations of DAOS."
+ },
+ {
+  "title": "Reducing ER stress with chaperone therapy reverses sleep fragmentation and cognitive decline in aged mice",
+  "year": 2022,
+  "doi": "10.1111/acel.13598",
+  "arxiv": null,
+  "venue": "Aging Cell",
+  "type": "article",
+  "lang": "en",
+  "cites": 40,
+  "abstract": "As the aging population grows, the need to understand age-related changes in health is vital. Two prominent behavioral changes that occur with age are disrupted sleep and impaired cognition. Sleep disruptions lead to perturbations in proteostasis and endoplasmic reticulum (ER) stress in mice. Further, consolidated sleep and protein synthesis are necessary for memory formation. With age, the molecular mechanisms that relieve cellular stress and ensure proper protein folding become less efficient. It is unclear if a causal relationship links proteostasis, sleep quality, and cognition in aging. Here, we used a mouse model of aging to determine if supplementing chaperone levels reduces ER stress and improves sleep quality and memory. We administered the chemical chaperone 4-phenyl butyrate (PBA) to aged and young mice, and monitored sleep and cognitive behavior. We found that chaperone treatment consolidates sleep and wake, and improves learning in aged mice. These data correlate with reduced ER stress in the cortex and hippocampus of aged mice. Chaperone treatment increased p-CREB, which is involved in memory formation and synaptic plasticity, in hippocampi of chaperone-treated aged mice. Hippocampal overexpression of the endogenous chaperone, binding immunoglobulin protein (BiP), improved cognition, reduced ER stress, and increased p-CREB in aged mice, suggesting that supplementing BiP levels are sufficient to restore some cognitive function. Together, these results indicate that restoring proteostasis improves sleep and cognition in a wild-type mouse model of aging. The implications of these results could have an impact on the development of therapies to improve health span across the aging population."
+ },
+ {
+  "title": "TPFS: A High-Performance Tiered File System for Persistent Memories and Disks",
+  "year": 2023,
+  "doi": "10.1145/3580280",
+  "arxiv": null,
+  "venue": "ACM Transactions on Storage",
+  "type": "article",
+  "lang": "en",
+  "cites": 13,
+  "abstract": "Emerging fast, byte-addressable persistent memory (PM) promises substantial storage performance gains compared with traditional disks. We present TPFS, a tiered file system that combines PM and slow disks to create a storage system with near-PM performance and large capacity. TPFS steers incoming file input/output (I/O) to PM, dynamic random access memory (DRAM), or disk depending on the synchronicity, write size, and read frequency. TPFS profiles the application’s access stream online to predict the behavior of file access. In the background, TPFS estimates the “temperature” of file data and migrates the write-cold and read-hot file data from PM to disks. To fully utilize disk bandwidth, TPFS coalesces data blocks into large, sequential writes. Experimental results show that with a small amount of PM and a large solid-state drive (SSD), TPFS achieves up to 7.3× and 7.9× throughput improvement compared with EXT4 and XFS running on an SSD alone, respectively. As the amount of PM grows, TPFS’s performance improves until it matches the performance of a PM-only file system."
+ },
+ {
+  "title": "The Deinstitutionalization and Fragmentation of the Swedish School System",
+  "year": 2022,
+  "doi": "10.1007/978-3-030-93429-3_7",
+  "arxiv": null,
+  "venue": "Springer eBooks",
+  "type": "book-chapter",
+  "lang": "en",
+  "cites": 1,
+  "abstract": "The chapter shows how the educational trend of “post-truth” schooling continued in Sweden into the twenty-first century. It offers a close reading of the national curriculum that was in force at the time of writing (in 2021). The chapter also discusses how the Swedish school system in just a few years went from being very strictly regulated to being the polar opposite. These changes included a radical marketization of primary and secondary schooling that is unparalleled in any wealthy Western country. The chapter analyzes the school choice market in Sweden and describes how it interacts with postmodern social constructivist ideas, to the detriment of the teaching of knowledge in a classical sense."
+ },
+ {
+  "title": "Characterizing Physical Memory Fragmentation",
+  "year": 2024,
+  "doi": "10.48550/arxiv.2401.03523",
+  "arxiv": null,
+  "venue": "arXiv",
+  "type": "preprint",
+  "lang": "en",
+  "cites": 17,
+  "abstract": "External fragmentation of physical memory occurs when adjacent differently sized regions of allocated physical memory are freed at different times, causing free memory to be physically discontiguous. It can significantly degrade system performance and efficiency, such as reducing the ability to use huge pages, a critical optimization on modern large-memory system. For decades system developers have sought to avoid and mitigate fragmentation, but few prior studies quantify and characterize it in production settings. Moreover, prior work often artificially fragments physical memory to create more realistic performance evaluations, but their fragmentation methodologies are ad hoc and unvalidated. Out of 13 papers, we found 11 different methodologies, some of which were subsequently found inadequate. The importance of addressing fragmentation necessitates a validated and principled methodology. Our work fills these gaps in knowledge and methodology. We conduct a study of memory fragmentation in production by observing 248 machines in the Computer Sciences Department at University of Wisconsin - Madison for a week. We identify six key memory usage patterns, and find that Linux's file cache and page reclamation systems are major contributors to fragmentation because they often obliviously break up contiguous memory. Finally, we create andúril, a tool to artificially fragment memory during experimental research evaluations. While andúril ultimately fails as a scientific tool, we discuss its design ideas, merits, and failings in hope that they may inspire future research."
+ },
+ {
+  "title": "Architecture and performance of Perlmutter's 35 PB ClusterStor E1000 all‐flash file system",
+  "year": 2024,
+  "doi": "10.1002/cpe.8143",
+  "arxiv": null,
+  "venue": "Concurrency and Computation Practice and Experience",
+  "type": "article",
+  "lang": "en",
+  "cites": 7,
+  "abstract": "Summary NERSC's newest system, Perlmutter, features a 35 PB all‐flash Lustre file system built on HPE Cray ClusterStor E1000. We present its architecture, early performance figures, and performance considerations unique to this architecture. We demonstrate the performance of E1000 OSSes through low‐level Lustre tests that achieve over 90% of the theoretical bandwidth of the SSDs at the OST and LNet levels. We also show end‐to‐end performance for both traditional dimensions of I/O performance (peak bulk‐synchronous bandwidth) and nonoptimal workloads endemic to production computing (small, incoherent I/Os at random offsets) and compare them to NERSC's previous system, Cori, to illustrate that Perlmutter achieves the performance of a burst buffer and the resilience of a scratch file system. Finally, we discuss performance considerations unique to all‐flash Lustre and present ways in which users and HPC facilities can adjust their I/O patterns and operations to make optimal use of such architectures."
+ },
+ {
+  "title": "Silos, Competition and Fragmentation in New Zealand’s Vocational Education System",
+  "year": 2025,
+  "doi": "10.26686/pq.v21i4.10336",
+  "arxiv": null,
+  "venue": "Policy Quarterly",
+  "type": "article",
+  "lang": "en",
+  "cites": 0,
+  "abstract": "New Zealand persistently underperforms in productivity compared with many comparator nations. Solutions require active upskillingof the nation’s domestic population. Piecemeal funding across competing vocational education providers, and over-reliance on internationally qualified migrants, are contributors to fundamental failures in domestic skills development and employment. Informing this analysis are notable failures in governance and delivery in three high population-growth regions. A cohesive vocational educational system with intentional investment in domestic skills development is critical. Clear, multilevelgovernance, attention to the place of learning, strong regional voice, iwi/Mäori partnership, and industry alignment are requiredif New Zealand is to achieve the productivity gains needed to lift overall economic performance."
+ },
+ {
+  "title": "The impacts of health systems financing fragmentation in low- and middle-income countries: a systematic review protocol",
+  "year": 2021,
+  "doi": "10.1186/s13643-021-01714-5",
+  "arxiv": null,
+  "venue": "Systematic Reviews",
+  "type": "review",
+  "lang": "en",
+  "cites": 57,
+  "abstract": "BACKGROUND: Health systems are often fragmented in low- and middle-income countries (LMICs). This can increase inefficiencies and restrict progress towards universal health coverage. The objective of the systematic review described in this protocol will be to evaluate and synthesize the evidence concerning the impacts of health systems financing fragmentation in LMICs. METHODS: Literature searches will be conducted in multiple electronic databases, from their inception onwards, including MEDLINE, EMBASE, LILACS, CINAHL, Scopus, ScienceDirect, Scielo, Cochrane Library, EconLit, and JSTOR. Gray literature will be also targeted through searching OpenSIGLE, Google Scholar, and institutional websites (e.g., HMIC, The World Bank, WHO, PAHO, OECD). The search strings will include keywords related to LMICs, health system financing fragmentation, and health system goals. Experimental, quasi-experimental, and observational studies conducted in LMICs and examining health financing fragmentation across any relevant metric (e.g., the presence of different health funders/insurers, risk pooling mechanisms, eligibility categories, benefits packages, premiums) will be included. Studies will be eligible if they compare financing fragmentation in alternative settings or at least two-time points. The primary outcomes will be health system-related goals such as health outcomes (e.g., mortality, morbidity, patient-reported outcome measures) and indicators of access, services utilization, equity, and financial risk protection. Additional outcomes will include intermediate health system objectives (e.g., indicators of efficiency and quality). Two reviewers will independently screen all citations, abstract data, and full-text articles. Potential conflicts will be resolved through discussion and, when necessary, resolved by a third reviewer. The methodological quality (or risk of bias) of selected studies will be appraised using established checklists. Data extraction categories will include the studies' objective and design, the fragmentation measurement and domains, and health outcomes linked to the fragmentation. A narrative synthesis will be used to describe the results and characteristics of all included studies and to explore relationships and findings both within and between the studies. DISCUSSION: Evidence on the impacts of health system fragmentation in LMICs is key for identifying evidence gaps and priority areas for intervention. This knowledge will be valuable to health system policymakers aiming to strengthen health systems in LMICs. SYSTEMATIC REVIEW REGISTRATION: PROSPERO CRD42020201467."
+ }
+]

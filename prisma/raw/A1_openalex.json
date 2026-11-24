@@ -1,0 +1,222 @@
+[
+ {
+  "title": "BTRFS vs Ext4: Filesystems Impact on Energy Consumption of eMMC-Based Embedded Computers",
+  "year": 2025,
+  "doi": "10.5753/score.2025.17121",
+  "arxiv": null,
+  "venue": null,
+  "type": "conference-paper",
+  "lang": "en",
+  "cites": 1,
+  "abstract": "Advancements in microelectronics have expanded embedded systems’ capacities, with a significant number now incorporating processing units supporting Linux-based distributions. In energy-constrained environments, selecting an energyefficient filesystem for embedded devices is imperative, yet many performance evaluations focus solely on their time efficiency. To overcome these limitations, this paper proposes a performance evaluation on eMMC-based embedded computers to understand the impact of different filesystems on their energy consumption. We generated a basic Linux image and copied it to the eMMC storage twice. For each copy, we formatted the root filesystem partition with different filesystems (EXT4 and BTRFS) and conducted file operation benchmarks. Measurements of mean power during each benchmark execution were performed by an external microcontrolled device. From the results, it can be inferred that EXT4 is the best overall option for power saving when executing file operations."
+ },
+ {
+  "title": "Performance modeling of file system pairs in hypervisor-based virtual environment applied on KVM hypervisor case study",
+  "year": 2022,
+  "doi": "10.5937/1-42712",
+  "arxiv": null,
+  "venue": "Journal of Computer and Forensic Sciences",
+  "type": "article",
+  "lang": "en",
+  "cites": 1,
+  "abstract": "This paper proposed an approach to mathematical modeling of the file system performance in a hypervisor-based virtual environment, with special focus on the file system pair interactions. The main goal of this research is to conduct an in-depth analysis of the filesystem pair behavior with respect to the performance costs originating from the employed technologies, such as H-Trees, B-Trees and Copy-on-Write/Overwrite update method, and different application workload types. The modeling provides a collection of hypotheses about the expected behavior. The modeling and the hypotheses are validated based on the results obtained for a specific case study. Our study reports on a file system performance comparison in the context of KVM hypervisor-based full hardware virtualization, application-level benchmarking, and 64-bit Linux filesystems Ext4, XFS, and Btrfs. The Filebench benchmark tool is applied for comprehensive testing of the filesystem performance under fair-play conditions. According to the obtained results, we provide a set of recommendations (i.e., a Knowledge Data Base) for optimal filesystem pair selection for the KVM hypervisor. Finally, it is important to note that the proposed modeling is also applicable to other hypervisor-based virtualizations."
+ },
+ {
+  "title": "File System Performance Tuning for Standard Big Data Benchmarks",
+  "year": 2018,
+  "doi": "10.1145/3219788.3219809",
+  "arxiv": null,
+  "venue": "International Conference on Computing and Data Engineering (ICCDE)",
+  "type": "conference-paper",
+  "lang": "en",
+  "cites": 2,
+  "abstract": "Modern file system manages super large data sets to perform data intensive and cost-effective analytical processing. Performance of a file system relies on storages, software, workload characteristic and configurations. Complex techniques have to be used in analysis because the data are often hybrid mix of different formats and different structured datasets. Performance study helps to optimize these factors and improve the design of a file system to meet the requirements of a specific application. A promising approach is to allocate the diverse data of various applications on different file systems according to their individual properties, in order to support the best possible performance to every particular application. Some basis that simulate the characters and scenarios of each step of data execution procedures are addressed in this paper. Based on workload characteristic analysis, administrator can implement tuning methods in the large and high-dimensional configuration parameter settings provided by the platform accordingly. Preliminary results are provided by running standard benchmark TPCx-HS, TPCx-BB, TPC-H and HiBench K-means on Ext4 and Btrfs file systems, and the impactions of workload characteristics to the benchmark performance have been analysed."
+ },
+ {
+  "title": "High-Performance Computing Storage Performance and Design Patterns—Btrfs and ZFS Performance for Different Use Cases",
+  "year": 2024,
+  "doi": "10.3390/computers13060139",
+  "arxiv": null,
+  "venue": "Computers",
+  "type": "article",
+  "lang": "en",
+  "cites": 9,
+  "abstract": "Filesystems are essential components in contemporary computer systems that organize and manage data. Their performance is crucial in various applications, from web servers to data storage systems. This paper helps to pick the suitable filesystem by comparing btrfs with ZFS by considering multiple situations and applications, ranging from sequential and random performance in the most common use cases to extreme use cases like high-performance computing (HPC). It showcases each option’s benefits and drawbacks, considering different usage scenarios. The performance of btrfs and ZFS will be evaluated through rigorous testing. They will assess their capabilities in handling huge files, managing numerous small files, and the speed of data read and write across varied usage levels. The analysis indicates no definitive answer; the selection of the optimal filesystem is contingent upon individual data-access requirements."
+ },
+ {
+  "title": "Billion-files File Systems (BfFS): A Comparison",
+  "year": 2024,
+  "doi": "10.48550/arxiv.2408.01805",
+  "arxiv": null,
+  "venue": "arXiv",
+  "type": "preprint",
+  "lang": "en",
+  "cites": 6,
+  "abstract": "As the volume of data being produced is increasing at an exponential rate that needs to be processed quickly, it is reasonable that the data needs to be available very close to the compute devices to reduce transfer latency. Due to this need, local filesystems are getting close attention to understand their inner workings, performance, and more importantly their limitations. This study analyzes few popular Linux filesystems: EXT4, XFS, BtrFS, ZFS, and F2FS by creating, storing, and then reading back one billion files from the local filesystem. The study also captured and analyzed read/write throughput, storage blocks usage, disk space utilization and overheads, and other metrics useful for system designers and integrators. Furthermore, the study explored other side effects such as filesystem performance degradation during and after these large numbers of files and folders are created."
+ },
+ {
+  "title": "Performance and Efficiency Analysis of NTFS, exFAT, and EXT4 on SSD Using a Multi-Workload Approach",
+  "year": 2026,
+  "doi": "10.58477/cj.v4i2.476",
+  "arxiv": null,
+  "venue": "Computer Journal",
+  "type": "article",
+  "lang": "en",
+  "cites": 0,
+  "abstract": "The increasing adoption of Solid State Drives (SSDs) as primary storage media requires careful selection of file systems that can deliver optimal performance and efficiency. Although numerous studies have compared file system performance, most focus on only two file systems or employ limited testing scenarios. This study evaluated the performance and efficiency of NTFS, exFAT, and EXT4 file systems on SSD using a multi-workload benchmarking approach in an Ubuntu Server 22.04 environment running on Oracle VirtualBox. Testing was conducted across five workload scenarios: Sequential Read, Sequential Write, Random Read, Random Write, and Small File Management, with throughput, latency, IOPS, CPU utilization, and storage overhead as measured parameters. Each scenario was repeated three times and analyzed using descriptive statistics. Results indicated that exFAT tended to produce higher throughput on sequential workloads (544 MB/s on Sequential Read; 495 MB/s on Sequential Write), although differences with EXT4 were marginal. EXT4 showed clearer advantages on random workloads (44,700 IOPS on Random Read; 34,500 IOPS on Random Write) and achieved the fastest completion time of 101.2 seconds on Small File Management. exFAT recorded the lowest storage overhead (0.2%) and CPU utilization (4.6%). The study concluded that no single file system outperformed all others across every workload; therefore, file system selection should be aligned with the dominant workload characteristics of the target system."
+ },
+ {
+  "title": "Performance Optimization of File Systems for Docker Containers",
+  "year": 2025,
+  "doi": "10.15308/sinteza-2025-117-127",
+  "arxiv": null,
+  "venue": "International Scientific Conference Sinteza",
+  "type": "conference-paper",
+  "lang": "en",
+  "cites": 5,
+  "abstract": "The performance of file systems plays a crucial role in containerized environments, directly affecting the efficiency and scalability of applications deployed using Docker. This paper explores the impact of various file systems on Docker container performance, focusing on metrics such as I/O throughput, latency, and resource usage. Through an experimental evaluation of file systems, including OverlayFS, Advanced Multi-Layered Unification File System (AUFS), and B-Tree File System (Btrfs), their behavior under different workloads is analyzed. Additionally, the techniques to improve file system performance are proposed, leveraging DevOps tools for monitoring and automation. The findings of this research offer actionable insights for system administrators and DevOps engineers seeking to optimize container storage performance in both cloud and on-premises environments."
+ },
+ {
+  "title": "PerSeVerE: persistency semantics for verification under ext4",
+  "year": 2021,
+  "doi": "10.1145/3434324",
+  "arxiv": null,
+  "venue": "Proceedings of the ACM on Programming Languages",
+  "type": "article",
+  "lang": "en",
+  "cites": 27,
+  "abstract": "Although ubiquitous, modern filesystems have rather complex behaviours that are hardly understood by programmers and lead to severe software bugs such as data corruption. As a first step to ensure correctness of software performing file I/O, we formalize the semantics of the Linux ext4 filesystem, which we integrate with the weak memory consistency semantics of C/C++. We further develop an effective model checking approach for verifying programs that use the filesystem. In doing so, we discover and report bugs in commonly-used text editors such as vim, emacs and nano."
+ },
+ {
+  "title": "Performance and Resource Utilization of FUSE User-Space File Systems",
+  "year": 2019,
+  "doi": "10.1145/3310148",
+  "arxiv": null,
+  "venue": "ACM Transactions on Storage",
+  "type": "article",
+  "lang": "en",
+  "cites": 33,
+  "abstract": "Traditionally, file systems were implemented as part of operating systems kernels, which provide a limited set of tools and facilities to a programmer. As the complexity of file systems grew, many new file systems began being developed in user space. Low performance is considered the main disadvantage of user-space file systems but the extent of this problem has never been explored systematically. As a result, the topic of user-space file systems remains rather controversial: while some consider user-space file systems a “toy” not to be used in production, others develop full-fledged production file systems in user space. In this article, we analyze the design and implementation of a well-known user-space file system framework, FUSE, for Linux. We characterize its performance and resource utilization for a wide range of workloads. We present FUSE performance and also resource utilization with various mount and configuration options, using 45 different workloads that were generated using Filebench on two different hardware configurations. We instrumented FUSE to extract useful statistics and traces, which helped us analyze its performance bottlenecks and present our analysis results. Our experiments indicate that depending on the workload and hardware used, performance degradation (throughput) caused by FUSE can be completely imperceptible or as high as −83%, even when optimized; and latencies of FUSE file system operations can be increased from none to 4× when compared to Ext4. On the resource utilization side, FUSE can increase relative CPU utilization by up to 31% and underutilize disk bandwidth by as much as −80% compared to Ext4, though for many data-intensive workloads the impact was statistically indistinguishable. Our conclusion is that user-space file systems can indeed be used in production (non-“toy”) settings, but their applicability depends on the expected workloads."
+ },
+ {
+  "title": "Avaliação de Desempenho de Sistemas de Arquivos Linux: Um Estudo Comparativo com Benchmarks",
+  "year": 2025,
+  "doi": "10.5753/ersimt.2025.8895",
+  "arxiv": null,
+  "venue": "Escola Regional de Sistemas de Informação de Mato Grosso (ERSI-MT)",
+  "type": "conference-paper",
+  "lang": "pt",
+  "cites": 2,
+  "abstract": "Os sistemas de arquivos são a base para qual acessamos e organizamos os dados, influenciando desde a velocidade de inicialização de um sistema operacional até o desempenho de aplicações mais complexas em sistemas Linux. Diante dessa realidade, este artigo apresenta um estudo comparativo entre os principais sistemas de arquivos Linux (XFS, ZFS, EXT4, BTRFS e F2FS), utilizando a ferramenta de benchmark Flexible Input/Output Tester (FIO), para avaliar seu desempenho em diferentes cargas de trabalho. A partir dos resultados, foi possível comparar métricas de desempenho sobre esses sistemas de arquivos, como taxa de transferência, latência e operações de entrada/saída por segundo. Assim sendo, espera-se que este estudo possa auxiliar as pessoas na seleção da opção mais adequada de um sistema de arquivo, de acordo com a sua necessidade."
+ },
+ {
+  "title": "File System Performance Comparison With the Hypervisors Esxi and Xen",
+  "year": 2024,
+  "doi": "10.15308/sinteza-2024-10-17",
+  "arxiv": null,
+  "venue": "International Scientific Conference Sinteza",
+  "type": "conference-paper",
+  "lang": "en",
+  "cites": 3,
+  "abstract": "This paper contains a file system performance comparison among type-1 Linux-based hypervisors, with ESXi and Xen chosen as representative examples of such hypervisors.At first glance, both hypervisors may seem to share a similar Linux-based architecture, but upon deeper examination, notable differences emerge.We have used a benchmark called Filebench for experimental measures of file system performance.Filebench is chosen because of its high level of flexibility and adaptability, which enable the emulation of real applications in typical server environments.This paper comprises a mathematical model of the type-1 hypervisor environment, followed by a real file system experiment that serves as a specific case study.The model is employed to interpret the file system performance results obtained from the experimental measures.The guest operating system utilized in our experiments was CentOS 9, selected as a typical representative of Linux distributions.We conducted experimental tests with one, two, and three virtual machines operating simultaneously."
+ },
+ {
+  "title": "Benchmarking LLMs on File System Design and Implementation",
+  "year": 2026,
+  "doi": "10.48550/arxiv.2608.00280",
+  "arxiv": null,
+  "venue": "arXiv",
+  "type": "preprint",
+  "lang": "en",
+  "cites": 0,
+  "abstract": "Large Language Models (LLMs) are fundamentally transforming computer system research and development. As we employ LLMs in file system (fs) development, it is essential to understand their capabilities, limitations, and operational efficiency for domain-specific tasks. We present ϕ-Bench, an LLM benchmarking framework for fs-specific tasks. To facilitate benchmarking, we develop six types of tasks in ϕ-Bench: basic understanding, basic implementation, performance modeling, debugging, optimization, and new feature development. Each type emphasizes different LLM capabilities: instruction following, knowledge recall, reasoning, or coding. To create high-quality tasks while achieving broad coverage with minimal human effort, we develop a new AI-assisted task generation pipeline in addition to expert-written and textbook-adapted tasks. With 505 tasks in ϕ-Bench, we conduct an empirical study with both open source (DeepSeek-V4-Flash, GLM-5.1, and MiniMax-M2.7) and proprietary (Claude-Opus-4.7, GPT-5.2, and Gemini-3.1-Pro) LLMs. Our study discloses the model efficiency for different tasks, causes of failed fs tasks, and techniques for mitigating LLM failures. We will open source ϕ-Bench to facilitate public research on using LLMs for fs development."
+ },
+ {
+  "title": "ANALISIS KINERJA SISTEM BERKAS LINUX PADA LINGKUNGAN DESKTOP DENGAN SUMBER DAYA TERBATAS",
+  "year": 2026,
+  "doi": "10.36040/jati.v10i1.16802",
+  "arxiv": null,
+  "venue": "JATI (Jurnal Mahasiswa Teknik Informatika)",
+  "type": "article",
+  "lang": "id",
+  "cites": 0,
+  "abstract": "Linux dikenal sebagai sistem operasi yang stabil, namun kinerjanya pada lingkungan desktop dengan sumber daya terbatas sering kali terhambat oleh overhead perangkat lunak. Inefisiensi sistem berkas pada perangkat kelas pemula menjadi hambatan utama yang menyebabkan latensi tinggi. Penelitian ini bertujuan menganalisis dan membandingkan kinerja sistem berkas Ext4, XFS, dan Btrfs guna menentukan opsi paling optimal untuk perangkat terbatas. Metodologi melibatkan benchmarking komprehensif (waktu boot, respons aplikasi, latensi I/O, throughput, dan simulasi alur kerja pengembang) pada perangkat keras AMD A4-5100 dengan RAM 8GB. Hasil menunjukkan XFS unggul dalam throughput, sementara Btrfs tercepat dalam waktu boot. Namun, Ext4 memberikan performa paling seimbang, khususnya pada efisiensi CPU dan waktu kompilasi. Implementasi melalui remastering Ubuntu 24.04 berbasis Ext4 dengan teknologi ZRAM dan lingkungan XFCE berhasil menurunkan waktu boot hingga 48% dan meningkatkan responsivitas aplikasi secara signifikan"
+ },
+ {
+  "title": "Sequentialized Virtual File System: A Virtual File System Enabling Address Sequentialization for Flash-Based Solid State Drives",
+  "year": 2024,
+  "doi": "10.3390/computers13110284",
+  "arxiv": null,
+  "venue": "Computers",
+  "type": "article",
+  "lang": "en",
+  "cites": 0,
+  "abstract": "Solid-state drives (SSDs) are widely adopted in mobile devices, desktop PCs, and data centers since they offer higher throughput, lower latency, and lower power consumption to modern computing systems and applications compared with hard disk drives (HDDs). However, the performance of the SSDs can be degraded depending on the I/O access pattern due to the unique characteristics of SSDs. For example, random I/O operation degrades the SSD performance since it reduces the spatial locality and induces garbage collection (GC) overhead. In this paper, we present an address reshaping scheme in a virtual file system (VFS) called sVFS for improving performance and easy deployment. To do this, it first sequentializes a random access pattern in the VFS layer which is an abstract layer on top of a more concrete file system. Thus, our scheme is independent and easily deployed on any concrete file systems, block layer configuration (e.g., RAID), and devices. Second, we adopt a mapping table for managing sequentialized addresses, which guarantees correct read operations. Third, we support transaction processing for updating the mapping table to avoid sacrificing the consistency. We implement our scheme at the VFS layer in Linux kernel 5.15.34. The evaluation results show that our scheme improve the random write throughput by up to 27%, 36%, 34%, and 2.35× using the microbenchmark and 25%, 22%, 20%, and 3.51× using the macrobenchmark compared with the existing scheme in the case of EXT4, F2FS, XFS, and BTRFS, respectively."
+ },
+ {
+  "title": "CFS: Enhancing Metadata Management in Cross-Domain File Systems with CRDTs",
+  "year": 2024,
+  "doi": "10.18293/seke2024-074",
+  "arxiv": null,
+  "venue": "Proceedings/Proceedings of the ... International Conference on Software Engineering and Knowledge Engineering",
+  "type": "conference-paper",
+  "lang": "en",
+  "cites": 0,
+  "abstract": "Traditional local disk file systems like Ext4, XFS, and Btrfs excel in managing file data but struggle with metadata-intensive workloads and small file accesses, especially across distributed and cross-domain environments.In this paper, we present CrossFS (CFS), a new cross-domain file system designed to overcome these challenges.CrossFS leverages Conflict-free Replicated Data Types (CRDTs) for efficient metadata synchronization and merging, enhancing both performance and consistency across systems.We organize metadata into a single sparse table using a Log-Structured Merge Tree (LSMT), minimizing metadata overhead and optimizing access efficiency.Additionally, by stacking another local file system as an object store, our system ensures efficient large file allocation and access, while preserving local performance through FUSE integration and rest rpc framework, for cross-regional capabilities.Experimental evaluations demonstrate significant performance enhancements over existing solutions, with our system achieving up to 2× the performance of traditional local file systems and a 40% improvement over distributed systems."
+ },
+ {
+  "title": "Mathematical Modelling and Case Study with File System Performance Comparison for Linux-based Hypervisors",
+  "year": 2025,
+  "doi": "10.12700/aph.22.1.2025.1.6",
+  "arxiv": null,
+  "venue": "Acta Polytechnica Hungarica",
+  "type": "article",
+  "lang": "en",
+  "cites": 4,
+  "abstract": "This paper concentrates on comparing the file system performance across various type-1 Linux-based hypervisors.The main contribution of this paper is a mathematical model of the hypervisor-based virtual environment, followed by a real experiment presented as a specific case study.We leverage the model for interpreting the results obtained from the experiment.VMware ESXi, Xen, KVM on Debian-12, and Proxmox VE were selected as the designated hypervisors.Our selection for the benchmark program in testing is Filebench.Recognised for its exceptional flexibility, Filebench enables the simulation of authentic application and server behaviours.CentOS 9, representing the Linux family, fulfilled the role of the guest operating system.The tests in our experiment involved the simultaneous operation of one, two, three, and four virtual machines."
+ },
+ {
+  "title": "File System Performance Comparison with KVM and Xen as Type-1 Linux-Based Hypervisors",
+  "year": 2025,
+  "doi": "10.15308/sinteza-2025-97-104",
+  "arxiv": null,
+  "venue": "International Scientific Conference Sinteza",
+  "type": "conference-paper",
+  "lang": "en",
+  "cites": 1,
+  "abstract": "This study compares FS (file systen performance between bare-metal hypervisors built on the Linux architecture, focusing on KVM and Xen. While both divide Linux-based and QEMU-based architectures, detailed analysis reveals important differences. Filebench was chosen as the benchmarking tool for its adaptability in emulating real-world applications within authentic server environments. CentOS 9, a representative Linux distribution, served as the guest OS. Performance was assessed while running one, two, and three VM (virtual machine) concurrently, highlighting scalability under varying loads. The study introduces a mathematical model of the bare-metal virtualized environment to establish a theoretical framework for performance analysis. Empirical experiments complement the model, serving as specific case studies. By combining theoretical modeling with practical experimentation, the research provides a deeper understanding of the factors influencing FS performance in virtualized environments."
+ },
+ {
+  "title": "File System Aging",
+  "year": 2024,
+  "doi": "10.48550/arxiv.2401.08858",
+  "arxiv": null,
+  "venue": "arXiv",
+  "type": "preprint",
+  "lang": "en",
+  "cites": 3,
+  "abstract": "File systems must allocate space for files without knowing what will be added or removed in the future. Over the life of a file system, this may cause suboptimal file placement decisions that eventually lead to slower performance, or aging. Conventional wisdom suggests that file system aging is a solved problem in the common case; heuristics to avoid aging, such as colocating related files and data blocks, are effective until a storage device fills up, at which point space pressure exacerbates fragmentation-based aging. However, this article describes both realistic and synthetic workloads that can cause these heuristics to fail, inducing large performance declines due to aging, even when the storage device is nearly empty. We argue that these slowdowns are caused by poor layout. We demonstrate a correlation between the read performance of a directory scan and the locality within a file system's access patterns, using a dynamic layout score. We complement these results with microbenchmarks that show that space pressure can cause a substantial amount of inter-file and intra-file fragmentation. However, our results suggest that the effect of free-space fragmentation on read performance is best described as accelerating the file system aging process. The effect on write performance is non-existent in some cases, and, in most cases, an order of magnitude smaller than the read degradation from fragmentation caused by normal usage. In short, many file systems are exquisitely prone to read aging after a variety of write patterns. We show, however, that aging is not inevitable. BetrFS, a file system based on write-optimized dictionaries, exhibits almost no aging in our experiments. We present a framework for understanding and predicting aging, and identify the key features of BetrFS that avoid aging."
+ },
+ {
+  "title": "Replication-aware file-system crash consistency",
+  "year": 2024,
+  "doi": null,
+  "arxiv": null,
+  "venue": "Illinois Digital Environment for Access to Learning and Scholarship (University of Illinois at Urbana-Champaign)",
+  "type": "article",
+  "lang": "en",
+  "cites": 0,
+  "abstract": "Block stores are at the heart of today’s cloud environments. Several systems including file systems in VMs and distributed file services depend upon block stores for storing their data. All major cloud providers, as a result, offer block storage services: Azure Managed Disk, Google Cloud Persistent Disk, AWS Elastic Block Storage, IBM Cloud Block Storage, and Alibaba Cloud Block Storage. Several open-source block stores (e.g., Ceph Block Device, Sheepdog Block Device, Gluster Block Device, and OpenStack Cinder) exist as well. A defining attribute of block stores is their thin interface with limited and simple commands such as read, write, and flush. While the simplicity has made the block interface stable (it hasn’t really changed in 40 years), it leads to inefficiencies. In particular, block stores understand little about the higher layers such as file systems, and how those layers use the block store. Our thesis is that by making the block store aware of the semantics of its clients (especially file systems), the inherent redundancy in the system can be used to make strong crash consistency more performant and resource-efficient. To this end, we introduce Replication-Aware File-System Crash Consistency (RepCC), a new technique that achieves data-journaling level crash consistency (the strongest possible crash consistency) at nearly the cost of ext4’s ordered journaling, a mode that provides weaker crash consistency guarantees. We implement RepCC on an open-source block store called Sheepdog and evaluate it using filebench macrobenchmarks and YCSB atop two real applications SQLite and RocksDB. Our evaluation shows that RepCC provides strong consistency guarantees of data journaling at better performance, storage bandwidth utilization, and network bandwidth utilization than data journaling, and at a small performance overhead over ordered journaling. Concretely, we find that RepCC increases throughput over ext4’s data journaling mode by 2.01% to 29.65% for the evaluated real applications and by 1.47× to 4.47× for the microbenchmarks. Additionally, RepCC reduces storage bandwidth utilization by 35.11% to 72.24%, and network bandwidth utilization by 15.80% to 74.94%. Finally, we find that RepCC imposes only a 0.2% to 22.32% throughput penalty over ext4’s ordered journaling mode."
+ },
+ {
+  "title": "Influence of Different Hypervisor Versions on File System Performance: Case Study With VMware Workstation",
+  "year": 2024,
+  "doi": "10.15308/sinteza-2024-2-9",
+  "arxiv": null,
+  "venue": "International Scientific Conference Sinteza",
+  "type": "conference-paper",
+  "lang": "en",
+  "cites": 2,
+  "abstract": "In this paper, main idea and contributions is performance comparison of different generations of the same hypervisor. The main problem that is solved by this is the examination of how new generations of hypervisor software affect performance, because new generations do not guarantee an increase in performance, and the main reason is an increase in security. The problem is significant and permanent, because new software versions are constantly appearing. Our methodology is as follows: as first, we incorporate a mathematical model of the virtual environment, followed by a real experiment presented as a specific case study. We leverage our model for interpreting the results obtained from the experiment. VMware Workstation was selected as the designated hypervisor, and for the study, the 15th, 16th, and 17th generations were chosen, each represented by a specific version. For comparative analysis, our selection for the benchmark program is Filebench. Recognized for its exceptional flexibility, Filebench enables the simulation of authentic server behaviours. The role of the guest operating system was fulfilled by Centos 9, representing the Linux family. Our tests involved the simultaneous operation of one, two, and three virtual machines."
+ }
+]
