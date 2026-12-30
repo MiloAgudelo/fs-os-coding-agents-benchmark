@@ -1,3 +1,9 @@
+"""ARCHIVED EXPLORATORY DRAFT — SUPERSEDED BY search2.py AND queries.json.
+
+Retained solely for historical provenance. The published PRISMA 2020 search
+reported in the manuscript (Table 1, 767 identified records) was executed using
+`search2.py` with the exact queries and arXiv Boolean equations in `queries.json`.
+"""
 import json, time, urllib.request, urllib.parse, sys, os, re
 import xml.etree.ElementTree as ET
 OUT = r"D:\tmp\prisma-busqueda-articulo-fs\raw"

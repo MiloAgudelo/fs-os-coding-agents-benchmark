@@ -1,10 +1,15 @@
-import json,glob,os,re,sys
+"""Recomputes PRISMA 2020 identification, deduplication, and automated screening counts from prisma/raw/."""
+import json, os, re, sys
+from pathlib import Path
+
 sys.stdout.reconfigure(encoding="utf-8")
-R=r"D:\tmp\prisma-busqueda-articulo-fs\raw"
-Q=json.load(open(r"D:\tmp\prisma-busqueda-articulo-fs\scripts\queries.json",encoding="utf-8"))
-recs=[]; per={}
-s2log={}
-for line in open(r"D:\tmp\prisma-busqueda-articulo-fs\log_s2.txt",encoding="utf-8"):
+PRISMA_DIR = Path(__file__).resolve().parent.parent
+SCRIPTS_DIR = Path(__file__).resolve().parent
+R = PRISMA_DIR / "raw"
+Q = json.load(open(SCRIPTS_DIR / "queries.json", encoding="utf-8"))
+recs = []; per = {}
+s2log = {}
+for line in open(PRISMA_DIR / "log_s2.txt", encoding="utf-8"):
     p=line.split()
     if p and p[0]=="s2": s2log[p[1]]=p[2]
 for k in Q:
@@ -53,8 +58,7 @@ def nonacad(g):
         if d.startswith("10.5281/zenodo") : return True
         if (r.get("type") or "") in ("book","book-chapter","dataset","dissertation","other","paratext"): return True
     return False
-shortlist=set(l.strip().split("|")[2].lower() for l in open(r"D:\tmp\prisma-busqueda-articulo-fs\scripts\cands.txt"))
-alias={"10.1007/s10664-024-10497-x":"2405.00796","2505.04834":"10.1007/s10664-025-10789-w","10.52202/079017-1601":"2405.15793"}
+shortlist = set(l.strip().split("|")[2].lower() for l in open(SCRIPTS_DIR / "cands.txt", encoding="utf-8"))
 def in_short(g):
     for r in g:
         for k in keys(r):
@@ -74,7 +78,7 @@ for g in uniq:
     else: r="E1 fuera de tema (título/resumen)"
     cnt[r]+=1; rows.append((g[0].get("title"),r))
 print("screened",len(uniq)); print(json.dumps(cnt,ensure_ascii=False,indent=1)); print("assessed (eligibility)",assessed)
-json.dump({"per_query":{f"{k}|{e}":v for (k,e),v in per.items()},"s2_status":s2log,"identified":ident,"unique":len(uniq),"excluded_screening":cnt,"assessed":assessed},open(r"D:\tmp\prisma-busqueda-articulo-fs\prisma_counts.json","w",encoding="utf-8"),ensure_ascii=False,indent=1)
-with open(r"D:\tmp\prisma-busqueda-articulo-fs\cribado_registros.tsv","w",encoding="utf-8") as f:
+json.dump({"per_query":{f"{k}|{e}":v for (k,e),v in per.items()},"s2_status":s2log,"identified":ident,"unique":len(uniq),"excluded_screening":cnt,"assessed":assessed},open(PRISMA_DIR / "prisma_counts.json","w",encoding="utf-8"),ensure_ascii=False,indent=1)
+with open(PRISMA_DIR / "cribado_registros.tsv","w",encoding="utf-8") as f:
     for t,r in rows: f.write(f"{t}\t{r}\n")
 for k in Q: print(k, per[(k,"openalex")], per[(k,"arxiv")], per[(k,"s2")], s2log.get(k))

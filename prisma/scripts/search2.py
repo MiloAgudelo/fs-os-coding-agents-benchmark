@@ -1,9 +1,20 @@
+"""Replicable PRISMA 2020 search runner (OpenAlex, arXiv, Semantic Scholar).
+
+Usage:
+    python prisma/scripts/search2.py openalex
+    python prisma/scripts/search2.py arxiv
+    python prisma/scripts/search2.py s2
+"""
 import json, time, urllib.request, urllib.parse, sys, os
 import xml.etree.ElementTree as ET
-OUT = r"D:\tmp\prisma-busqueda-articulo-fs\raw"
+from pathlib import Path
+
+PRISMA_DIR = Path(__file__).resolve().parent.parent
+OUT = PRISMA_DIR / "raw"
+OUT.mkdir(parents=True, exist_ok=True)
 UA = {"User-Agent": "prisma-literature-search/1.0"}
 N = 20
-Q = json.load(open(r"D:\tmp\prisma-busqueda-articulo-fs\scripts\queries.json",encoding="utf-8"))
+Q = json.load(open(Path(__file__).resolve().parent / "queries.json", encoding="utf-8"))
 eng = sys.argv[1]
 def get(url, tries=4, base=3):
     for i in range(tries):
